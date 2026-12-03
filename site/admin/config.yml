@@ -6,7 +6,7 @@
 # accesso con GitHub tramite il provider OAuth di Netlify (base_url)
 backend:
   name: github
-  repo: gambassimichael-sketch/marylongo2
+  repo: marylongoweddingplanner-afk/marylongo2
   branch: main
   base_url: 'https://api.netlify.com'
   commit_messages:

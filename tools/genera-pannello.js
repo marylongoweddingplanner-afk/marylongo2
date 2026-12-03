@@ -7,7 +7,7 @@ const yaml = require("js-yaml");
 const { FILES, IMAGES_DIR, IMAGES_PUBLIC } = require("../lib/testi.js");
 const { TIPI } = require("../lib/contenuti.js");
 
-const REPO = "gambassimichael-sketch/marylongo2";
+const REPO = "marylongoweddingplanner-afk/marylongo2";
 const SITE_URL = "https://marylongo2.netlify.app"; // da cambiare in https://www.marylongoweddingplanner.it quando il dominio punta a Netlify
 
 const MESI = ["Gennaio", "Febbraio", "Marzo", "Aprile", "Maggio", "Giugno", "Luglio", "Agosto", "Settembre", "Ottobre", "Novembre", "Dicembre"];

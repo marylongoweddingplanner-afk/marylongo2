@@ -44,7 +44,7 @@ In locale: `node build.js`, poi `node serve.js` (http://localhost:4321).
 
 ## Accesso (OAuth)
 
-- Backend `github`, repo `gambassimichael-sketch/marylongo2`, branch `main`, `base_url: https://api.netlify.com`.
+- Backend `github`, repo `marylongoweddingplanner-afk/marylongo2`, branch `main`, `base_url: https://api.netlify.com`.
 - GitHub OAuth App: Homepage URL `https://marylongo2.netlify.app`, callback `https://api.netlify.com/auth/done`.
 - Netlify: Project configuration → Access & security → OAuth → Install provider → GitHub (Client ID e Secret dell'OAuth App).
 - Repo **pubblico** (sul piano Free di Netlify i commit di collaboratori su repo privato bloccano il deploy).
