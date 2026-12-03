@@ -8,6 +8,15 @@
 
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+  /* ---------- Sfondi più in basso: si scaricano poco prima di arrivarci ---------- */
+  var lazyBg = $$(".lazybg");
+  if ("IntersectionObserver" in window) {
+    var bgIo = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("is-bg"); bgIo.unobserve(e.target); } });
+    }, { rootMargin: "900px 0px" });
+    lazyBg.forEach(function (el) { bgIo.observe(el); });
+  } else lazyBg.forEach(function (el) { el.classList.add("is-bg"); });
+
   /* ---------- Hero: le animazioni partono a fine intro (o subito, se l'intro non c'è) ---------- */
   var heroGo = function () { if (!root.classList.contains("hero-go")) root.classList.add("hero-go"); };
   var hero = $(".hero");
@@ -306,7 +315,7 @@
     var lbImg = $("img", lb), lbCount = $(".lb__count", lb), lbCap = $(".lb__cap", lb), cur = 0;
     var show = function (i) {
       cur = (i + pics.length) % pics.length;
-      lbImg.src = pics[cur].getAttribute("data-full") || pics[cur].src;
+      lbImg.src = (window.innerWidth <= 900 && pics[cur].getAttribute("data-full-m")) || pics[cur].getAttribute("data-full") || pics[cur].src;
       lbImg.alt = pics[cur].alt;
       lbCount.textContent = (cur + 1) + " / " + pics.length;
       if (lbCap) { lbCap.textContent = pics[cur].getAttribute("data-cap") || ""; lb.classList.toggle("has-cap", !!lbCap.textContent); }
@@ -335,8 +344,23 @@
   }
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") setMenu(false); });
 
-  /* ---------- Form contatti (Netlify Forms) ---------- */
+  /* ---------- Form contatti: Google Fogli + email (data-endpoint) oppure Netlify Forms ----------
+     Antispam: t = momento in cui la pagina è pronta, k = gettone calcolato qui (chi invia senza la pagina non lo ha);
+     lo script Google scarta gli invii più veloci di 3 secondi, senza gettone o con il campo trappola compilato. */
   $$("form.form").forEach(function (f) {
+    var stamp = function () {
+      var now = Date.now();
+      if (f.t) f.t.value = now;
+      if (f.k) f.k.value = "ml-" + now.toString(36);
+      if (f.pagina) f.pagina.value = location.pathname;
+    };
+    stamp();
+    // telefono: si accetta qualsiasi formato (+39, 0039, spazi, trattini); si tolgono solo lettere e simboli strani
+    var tel = $('input[name="telefono"]', f);
+    if (tel) tel.addEventListener("input", function () {
+      var v = tel.value.replace(/[^\d+()\-.\s\/]/g, "").replace(/(?!^)\+/g, "");
+      if (v !== tel.value) tel.value = v;
+    });
     f.addEventListener("submit", function (e) {
       e.preventDefault();
       var d = MSG;
@@ -352,15 +376,19 @@
       var btn = $('button[type="submit"]', f);
       btn.disabled = true;
       st.textContent = d["form.sending"];
-      fetch("/", {
+      var endpoint = f.getAttribute("data-endpoint");
+      fetch(endpoint || "/", {
         method: "POST",
         headers: { "Content-Type": "application/x-www-form-urlencoded" },
         body: new URLSearchParams(new FormData(f)).toString(),
       }).then(function (r) {
         if (!r.ok) throw new Error(r.status);
+        return endpoint ? r.json().then(function (j) { if (!j.ok) throw new Error(j.errore || "ko"); }) : null;
+      }).then(function () {
         st.textContent = d["form.ok"];
         f.reset();
         $$('input[name="lingua"]', f).forEach(function (i) { i.value = root.lang; });
+        stamp();
       }).catch(function () {
         st.textContent = d["form.fail"];
         st.classList.add("is-err");

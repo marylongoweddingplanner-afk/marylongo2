@@ -205,6 +205,11 @@ p { margin: 0 0 1.1em; }
   transition: opacity 1.6s ease, transform 8s linear;
 }
 .hero__slide.is-on { opacity: 1; transform: scale(1); }
+/* Sfondi: versione grande sul computer, media (più leggera) sul telefono;
+   quelli più in basso nella pagina si scaricano solo quando ci si avvicina (main.js) */
+[style*="--bg:"] { background-image: var(--bg); }
+@media (max-width: 900px) { [style*="--bg:"] { background-image: var(--bg-m); } }
+.js .lazybg:not(.is-bg) { background-image: none; }
 .hero__veil {
   background:
     linear-gradient(180deg, rgba(255,255,255,.34) 0%, rgba(255,255,255,0) 26%),
@@ -443,6 +448,9 @@ p { margin: 0 0 1.1em; }
 .rwh__text .h-display { font-size: clamp(2rem, 3.4vw, 3rem); }
 .rwh__nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
 .rwh__back { align-self: flex-start; font: 400 .66rem/1 var(--sans); text-transform: uppercase; letter-spacing: .22em; color: var(--rose-ink); margin-bottom: 18px; }
+.rwh__credits { font: 400 .72rem/1.5 var(--sans); letter-spacing: .08em; color: var(--muted); margin: -4px 0 18px; }
+/* tabelle delle guide scritte in Markdown: la prima colonna fa da intestazione di riga */
+.legal__body .cmp tbody td:first-child { font-weight: 500; color: var(--ink); white-space: nowrap; }
 .rwh__back:hover { color: var(--ink); }
 .rwh__nav a { width: 46px; height: 46px; display: grid; place-items: center; border: 1px solid rgba(164,105,90,.3); font: 400 1.05rem/1 var(--upright); letter-spacing: .08em; color: var(--ink); transition: background .3s, color .3s; }
 .rwh__nav a:hover, .rwh__nav a.is-active { background: var(--dark); border-color: var(--dark); color: #fff; }

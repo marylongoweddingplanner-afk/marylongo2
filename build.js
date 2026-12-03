@@ -1,9 +1,14 @@
-/* Genera le pagine HTML del sito in ./site partendo dalle traduzioni in site/assets/js/i18n.js.
+/* Genera le pagine HTML del sito in ./site.
    Uso: node build.js — una pagina vera per lingua: italiano alla radice (stessi URL del vecchio sito),
-   inglese, francese e spagnolo in /en/, /fr/, /es/, collegate con hreflang. */
+   inglese, francese e spagnolo in /en/, /fr/, /es/, collegate con hreflang.
+   Contenuti modificabili dal pannello /admin (Sveltia CMS): content/dati/*.json (testi, contatti, FAQ,
+   recensioni, immagini delle pagine), content/matrimoni/<cartella>/ e content/guide/<cartella>/.
+   Letti e controllati da lib/contenuti.js; site/assets/js/i18n.js resta per menu, pulsanti e scritte fisse. */
 const fs = require("fs");
 const path = require("path");
 const I18N = require("./site/assets/js/i18n.js");
+const { loadAll } = require("./lib/contenuti.js");
+const { srcsets } = require("./lib/media.js");
 
 const OUT = path.join(__dirname, "site");
 const EN = I18N.dict.en;
@@ -17,8 +22,10 @@ const LOCALE = { it: "it_IT", en: "en_GB", fr: "fr_FR", es: "es_ES" };
 let L = "it"; // lingua della pagina in costruzione
 
 /* ---------- helpers ---------- */
+const MISSING = new Set();
 function t(k) {
-  if (!(k in EN)) throw new Error("Chiave di traduzione mancante: " + k);
+  // un testo mancante non blocca mai la pubblicazione: avviso e testo vuoto
+  if (!(k in EN)) { if (!MISSING.has(k)) { MISSING.add(k); console.warn("Testo mancante: " + k); } return ""; }
   const v = I18N.dict[L][k];
   return v == null || v === "" ? EN[k] : v;
 }
@@ -32,26 +39,23 @@ const img = (f) => `/assets/img/${f}`;
    così a ogni modifica i browser scaricano subito la versione nuova */
 const asset = (f) => `/assets/${f}?v=${require("crypto").createHash("md5").update(fs.readFileSync(path.join(OUT, "assets", f))).digest("hex").slice(0, 8)}`;
 
-/* Foto: catalogo generato da tools/images.js (id numerico → file ottimizzato) */
-const PHOTOS = require("./tools/photos.json");
-const photo = (id) => {
-  const p = PHOTOS.find((x) => x.id === id);
-  if (!p) throw new Error("Foto inesistente: " + id);
-  return p;
-};
-const sm = (id) => `/assets/img/foto/${photo(id).file}-sm.webp`;  // miniatura (lato lungo 900px)
-const ph = (id) => `/assets/img/foto/${photo(id).file}.webp`;     // risoluzione nativa (max 2048px)
-const hd = (id) => `/assets/img/foto/${photo(id).file}${photo(id).hd ? "@2x" : ""}.webp`; // sfondi grandi e lightbox
-const ratio = (id) => photo(id).w / photo(id).h;
+/* Foto: oggetti preparati da lib/media.js ({ url, md, sm, hd, w, h }) */
+const sm = (o) => o.sm;    // miniatura (lato lungo 900px)
+const ph = (o) => o.url;   // risoluzione nativa (max 2048px)
+const hd = (o) => o.hd;    // versione grande: lightbox e anteprime social
+const bg = (o) => `--bg:url('${o.url}');--bg-m:url('${o.md}')`; // sfondi: grande sul computer, media sul telefono (vedi style.css)
+const ratio = (o) => (o.w && o.h ? o.w / o.h : 1.5);
 
-const PHONE = "+39 338 7441562";
-const TEL = "tel:+393387441562";
-const MAIL = "info@marylongoweddingplanner.it";
-const WA = "https://api.whatsapp.com/send?phone=393387441562";
-const IG = "https://www.instagram.com/mary_longo_wp/";
-const FB = "https://www.facebook.com/marylongowp";
-const MC = "https://www.matrimonio.com/wedding-planner/love-is-love--e167505";
-const ADDRESS = "Via Pistoia 8, 73100 Lecce";
+/* contenuti dal pannello: valorizzati da main() prima di costruire le pagine */
+let C;                       // { SITE, extra, weddings, guides }
+const SI = (file, field) => C.SITE[file][field];
+/* schede servizi (home e Wedding): dal pannello; se l'elenco manca, quelle di riserva del dizionario */
+const CARDS = () => (C.extra.cards.length ? C.extra.cards : [1, 2, 3].map((i) => {
+  let n = 0;
+  while (I18N.dict.it[`svc.c${i}.i${n + 1}`] != null) n++;
+  return { k: `svc.c${i}`, n };
+})); // immagine o dato di content/dati/<file>.json
+let PHONE, TEL, MAIL, WA, IG, FB, MC, ADDRESS, VAT;
 
 const ICON = {
   globe: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3Z"/></svg>',
@@ -167,7 +171,7 @@ function footer() {
     <div class="ft__bottom">
       <span>&copy; ${YEAR} Mary Longo Wedding Planner · <span data-i18n="foot.rights">${t("foot.rights")}</span></span>
       <span class="ft__legal"><a href="/privacy" data-i18n="foot.privacy">${t("foot.privacy")}</a> · <a href="/cookie-policy" data-i18n="foot.cookie">${t("foot.cookie")}</a> · <button type="button" class="linkbtn" data-cc-open data-i18n="cc.open">${t("cc.open")}</button></span>
-      <span><span data-i18n="foot.vat">${t("foot.vat")}</span> 03623540755 · ${ADDRESS}</span>
+      <span><span data-i18n="foot.vat">${t("foot.vat")}</span> ${VAT} · ${ADDRESS}</span>
     </div>
   </footer>
 
@@ -216,7 +220,8 @@ const intro = () => `
   </div>`;
 
 /* attributi HTML: escape minimo per i testi messi dentro content="" */
-const faqText = (s) => String(s).replace(/<[^>]+>/g, "");
+/* testo semplice (per dati strutturati e meta): senza tag e con i caratteri speciali decodificati */
+const faqText = (s) => String(s).replace(/<[^>]+>/g, "").replace(/&#39;/g, "'").replace(/&quot;/g, "\"").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
 const attr = (s) => String(s).replace(/<[^>]+>/g, "").replace(/&(?!\w+;)/g, "&amp;").replace(/"/g, "&quot;");
 const ldScript = (o) => `\n  <script type="application/ld+json">${JSON.stringify(o).replace(/</g, "\\u003c")}</script>`;
 
@@ -227,7 +232,7 @@ function layout({ page, slug, alt, title, desc, image, active, bodyClass = "", h
   const T = title || t(page + ".metaTitle");
   const DSC = desc || t(page + ".metaDesc");
   const canon = SITE + LANG_ALT[L];
-  const ogImg = SITE + (image || hd(42));
+  const ogImg = SITE + (image || hd(SI("seo", "social")));
   const MSG = Object.fromEntries(["form.err", "form.sending", "form.ok", "form.fail"].map((k) => [k, t(k)]));
   return `<!doctype html>
 <html lang="${L}">
@@ -260,7 +265,7 @@ ${LANGS.filter((l) => l !== L).map((l) => `  <meta property="og:locale:alternate
   <link rel="preload" href="/assets/fonts/cormorant-upright-300-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="${asset("css/fonts.css")}">
   <link rel="stylesheet" href="${asset("css/style.css")}">${head}${ld.map(ldScript).join("")}
-  <script>window.ML_MSG=${JSON.stringify(MSG)}</script>
+  <script>document.documentElement.classList.add("js");window.ML_MSG=${JSON.stringify(MSG)}</script>
 </head>
 <body class="${bodyClass}">${pre}
 ${header(active)}
@@ -300,7 +305,7 @@ const btn = (href, key, cls = "btn", ext = false) =>
 
 const pageHero = (image, kicker, title, pos = "center") => `
     <section class="phero">
-      <div class="phero__bg" style="background-image:url('${hd(image)}');background-position:${pos}"></div>
+      <div class="phero__bg" style="${bg(image)};background-position:${pos}"></div>
       <div class="phero__in">
         ${tag("span", kicker, 'class="kicker kicker--light"')}
         ${tag("h1", title, 'class="phero__title"')}
@@ -309,7 +314,7 @@ const pageHero = (image, kicker, title, pos = "center") => `
 
 const ctaBand = (image, titleKey, textKey) => `
     <section class="band">
-      <div class="band__bg" style="background-image:url('${hd(image)}')"></div>
+      <div class="band__bg lazybg" style="${bg(image)}"></div>
       <div class="band__in reveal">
         <span class="orn orn--light" aria-hidden="true"></span>
         ${tag("span", "cta.contactMe", 'class="kicker kicker--light"')}
@@ -322,17 +327,27 @@ const ctaBand = (image, titleKey, textKey) => `
       </div>
     </section>`;
 
+/* Modulo contatti → Google Fogli + email a Mary (script in tools/modulo-contatti/Codice.gs).
+   Incolla qui l'URL dell'app web che finisce con /exec; finché è vuoto il modulo usa Netlify Forms. */
+const MODULO_URL = "https://script.google.com/macros/s/AKfycbyzPzQxo2T-ZYWaOto8847ad80WEv22GDcyarGgMM_hM-0KyJhszDFmWj2F-Ebkx7qt2w/exec";
+
 function contactForm() {
+  const dest = MODULO_URL
+    ? `action="${MODULO_URL}" data-endpoint="${MODULO_URL}"`
+    : `action="/contatti" data-netlify="true" netlify-honeypot="bot-field"`;
   return `
-        <form class="form" name="contatti" method="POST" action="/contatti" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+        <form class="form" name="contatti" method="POST" ${dest} novalidate>
           <input type="hidden" name="form-name" value="contatti">
           <input type="hidden" name="lingua" value="${L}">
-          <p class="hp"><label>Bot <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+          <input type="hidden" name="pagina" value="">
+          <input type="hidden" name="t" value="">
+          <input type="hidden" name="k" value="">
+          <p class="hp" aria-hidden="true"><label>Bot <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
           <div class="form__row">
             <div class="f"><input id="f-nome" name="nome" type="text" autocomplete="name" placeholder=" " required><label for="f-nome"><span data-i18n="form.name">${t("form.name")}</span> *</label></div>
             <div class="f"><input id="f-email" name="email" type="email" autocomplete="email" placeholder=" " required><label for="f-email"><span data-i18n="form.email">${t("form.email")}</span> *</label></div>
           </div>
-          <div class="f"><input id="f-tel" name="telefono" type="tel" autocomplete="tel" placeholder=" "><label for="f-tel" data-i18n="form.phone">${t("form.phone")}</label></div>
+          <div class="f"><input id="f-tel" name="telefono" type="tel" inputmode="tel" autocomplete="tel" maxlength="30" placeholder=" "><label for="f-tel" data-i18n="form.phone">${t("form.phone")}</label></div>
           <div class="f f--area"><textarea id="f-msg" name="messaggio" rows="4" required data-i18n-attr="placeholder:form.msgPh" placeholder="${t("form.msgPh")}"></textarea><label for="f-msg"><span data-i18n="form.msg">${t("form.msg")}</span> *</label></div>
           <label class="check"><input name="privacy" type="checkbox" required><span><span data-i18n="form.privacy">${t("form.privacy")}</span> *</span></label>
           <div class="form__foot">
@@ -351,35 +366,23 @@ const quickContacts = () => `
             <li>${ICON.pin}<div>${tag("span", "contact.address", 'class="k"')}<span class="v">${ADDRESS}</span></div></li>
           </ul>`;
 
-/* Matrimoni: ogni foto appartiene al proprio matrimonio; la prima è la copertina.
-   L'ordine dell'elenco è quello di visualizzazione (e dei numeri romani); n resta fisso perché è nell'URL. */
-const PROJECTS = [
-  { n: 7, isNew: true, strip: [142, 141, 148, 154], key: "rw.masseria", text: "rw.masseria.text", pos: "center 55%", photos: [151, 150, 131, 134, 138, 132, 136, 135, 137, 133, 139, 130, 143, 129, 140, 142, 152, 141, 153, 144, 145, 148, 146, 149, 147, 154] },
-  { n: 8, isNew: true, strip: [159, 162, 169, 167], key: "rw.church", text: "rw.church.text", pos: "center 40%", photos: [155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 174, 166, 167, 168, 169, 170, 171, 172, 173, 165, 175, 176, 177] },
-  { n: 1, key: "rw.salento", text: "rw.salento.text", pos: "center 62%", photos: [121, 64, 62, 63, 61, 65, 68, 87, 67, 72, 76, 86, 66, 69, 88, 70, 93, 95, 84, 71, 89, 73, 96, 92, 74, 75, 94, 77, 80, 99, 78, 79, 91, 81, 90, 85, 117, 109, 128, 105, 119, 114, 122, 110, 98, 97, 101, 106, 107, 115, 102, 103, 108, 104, 113, 124, 100, 111, 82, 112, 116, 123, 118] },
-  { n: 2, key: "rw.w1", text: "rw.w1.text", pos: "center 40%", photos: [17, 18, 20, 16, 22, 25, 28, 14, 31, 24, 27, 15, 8, 13] },
-  { n: 3, key: "rw.w2", text: "rw.w2.text", pos: "center 60%", photos: [6, 36, 40, 42, 26, 10, 30, 29, 37, 32, 2, 35, 21, 23, 19, 33, 12, 5, 9, 11, 34, 7] },
-  { n: 4, key: "rw.w3", text: "rw.w3.text", pos: "center 35%", photos: [38, 43, 45, 41, 44, 46, 48, 47] },
-  { n: 5, key: "rw.w4", text: "rw.w4.text", pos: "center 50%", photos: [51, 53, 50, 54, 49, 55, 56, 39, 52, 4] },
-  { n: 6, key: "rw.w5", text: "rw.w5.text", pos: "center 45%", photos: [58, 59, 57, 60] },
-];
-const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"];
-PROJECTS.forEach((p, i) => (p.roman = ROMAN[i]));
-const MARY = 178; // ritratto di Mary Longo
-/* didascalie delle foto (content/captions.js): [it, en, fr, es] */
-const CAPTIONS = require("./content/captions.js");
-const cap = (id) => (CAPTIONS[id] ? CAPTIONS[id][LANGS.indexOf(L)] : "");
+/* Matrimoni: dal pannello (content/matrimoni), già ordinati; n è il numero nell'indirizzo /real-wedding-<n>
+   (i nuovi matrimoni usano il nome della cartella). I numeri romani seguono l'ordine di visualizzazione. */
+let PROJECTS = [];
+const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV", "XV", "XVI", "XVII", "XVIII", "XIX", "XX"];
+/* didascalia della foto nella lingua della pagina */
+const cap = (o) => (o && o.cap ? o.cap[L] || o.cap.it || "" : "");
 const ALT = "Real Wedding — Mary Longo Wedding Planner";
 
 /* Griglia portfolio (3 colonne, la prima copertina occupa 2x2): l'ultima si allarga
    quanto serve per chiudere la riga — nessuna casella vuota */
-const pfFill = (3 - ((4 + PROJECTS.length - 1) % 3)) % 3;
-const pfCls = (i) => (i === 0 ? " pf__item--big" : i === PROJECTS.length - 1 && pfFill ? ` pf__item--x${pfFill + 1}` : "");
+const pfFill = () => (3 - ((4 + PROJECTS.length - 1) % 3)) % 3;
+const pfCls = (i) => (i === 0 ? " pf__item--big" : i === PROJECTS.length - 1 && pfFill() ? ` pf__item--x${pfFill() + 1}` : "");
 const portfolioGrid = () => `
         <div class="pf">
           ${PROJECTS.map((p, i) => `
           <a class="pf__item${pfCls(i)} reveal d${(i % 3) + 1}" href="/real-wedding-${p.n}">
-            <img src="${i === 0 ? ph(p.photos[0]) : sm(p.photos[0])}" alt="${ALT} — ${t(p.key)}" loading="lazy" decoding="async" style="object-position:${p.pos}">
+            <img src="${i === 0 ? ph(p.cover) : sm(p.cover)}" alt="${ALT} — ${t(p.key)}" loading="lazy" decoding="async" style="object-position:${p.pos}">
             <span class="pf__cap">
               <span class="pf__k">${p.isNew ? `<em class="pf__new">${t("rw.new")}</em>` : ""}Real Wedding · ${p.roman}</span>
               ${tag("span", p.key, 'class="pf__t"')}
@@ -388,9 +391,14 @@ const portfolioGrid = () => `
           </a>`).join("")}
         </div>`;
 
-/* ---------- Guide (content/guide.js): pagine-risposta per Google e assistenti AI ---------- */
-const GUIDE = require("./content/guide.js");
+/* ---------- Guide (content/guide/<cartella>/index.md): pagine-risposta per Google e assistenti AI ---------- */
+const GUIDE_UI = require("./lib/guide-ui.js");
+let GUIDE = { guides: [] };
 const G = (o) => o[L] || o.en;
+const fmtDate = (d) => {
+  if (!d) return "";
+  try { return new Intl.DateTimeFormat({ it: "it-IT", en: "en-GB", fr: "fr-FR", es: "es-ES" }[L], { day: "numeric", month: "long", year: "numeric" }).format(new Date(d + "T12:00:00")); } catch (e) { return d; }
+};
 const guideAlt = (g) => Object.fromEntries(LANGS.map((l) => [l, pre(l) + g.slug[l]]));
 const guideById = (id) => GUIDE.guides.find((g) => g.id === id);
 const guideBody = (g) => G(g.body).replace(/\{\{g:(\w+)\}\}/g, (m, id) => guideById(id).slug[L]);
@@ -399,52 +407,52 @@ const guideCards = (list) => `
         <div class="gcards">
           ${list.map((g, i) => `
           <a class="gcard reveal d${(i % 3) + 1}" href="${g.slug[L]}">
-            <span class="gcard__media"><img src="${sm(g.img)}" alt="" loading="lazy" decoding="async"><span class="gcard__no">${String(GUIDE.guides.indexOf(g) + 1).padStart(2, "0")}</span></span>
+            <span class="gcard__media"><img src="${sm(g.img)}" alt="${attr(G(g.imgAlt))}" loading="lazy" decoding="async"><span class="gcard__no">${String(GUIDE.guides.indexOf(g) + 1).padStart(2, "0")}</span></span>
             <span class="gcard__t"><span>${G(g.title)}</span></span>
             <span class="gcard__d">${G(g.desc)}</span>
-            <span class="gcard__l">${G(GUIDE.hub.read)} ${ICON.arrow}</span>
+            <span class="gcard__l">${G(GUIDE_UI.read)} ${ICON.arrow}</span>
           </a>`).join("")}
         </div>`;
 
 const guideTeaser = () => `
     <section class="sec">
       <div class="wrap">
-        <div class="shead reveal"><span class="orn" aria-hidden="true"></span><span class="kicker">${G(GUIDE.hub.kicker)}</span><h2 class="stitle">${G(GUIDE.hub.teaserTitle)}</h2></div>
+        <div class="shead reveal"><span class="orn" aria-hidden="true"></span><span class="kicker">${G(GUIDE_UI.kicker)}</span><h2 class="stitle">${t("guide.teaserTitle")}</h2></div>
         ${guideCards(GUIDE.guides.slice(0, 3))}
-        <div class="center reveal" style="margin-top:22px"><a class="btn" href="/guide">${G(GUIDE.hub.teaserBtn)}</a></div>
+        <div class="center reveal" style="margin-top:22px"><a class="btn" href="/guide">${G(GUIDE_UI.teaserBtn)}</a></div>
       </div>
     </section>`;
 
 function guidePages() {
   const out = {};
-  const H = GUIDE.hub;
+  const H = GUIDE_UI;
   out["guide.html"] = layout({
     page: "guide",
     slug: "/guide",
-    title: G(H.title),
-    desc: G(H.desc),
+    title: t("guide.title"),
+    desc: t("guide.desc"),
     active: "guide",
     ld: [
       CRUMBS([[t("nav.guide"), "/guide"]]),
-      { "@context": "https://schema.org", "@type": "CollectionPage", name: faqText(G(H.h1)), description: G(H.desc), inLanguage: L,
+      { "@context": "https://schema.org", "@type": "CollectionPage", name: faqText(t("guide.h1")), description: t("guide.desc"), inLanguage: L,
         hasPart: GUIDE.guides.map((g) => ({ "@type": "Article", headline: G(g.title), url: SITE + pre() + g.slug[L] })) },
     ],
     body: `
     <section class="phero">
-      <div class="phero__bg" style="background-image:url('${hd(155)}');background-position:center 40%"></div>
+      <div class="phero__bg" style="${bg(SI("guide-pagina", "testata"))};background-position:center 40%"></div>
       <div class="phero__in">
         <span class="kicker kicker--light">${G(H.kicker)}</span>
-        <h1 class="phero__title">${G(H.h1)}</h1>
+        <h1 class="phero__title">${t("guide.h1")}</h1>
       </div>
     </section>
 
     <section class="sec">
       <div class="wrap">
-        <p class="lead center reveal">${G(H.lead)}</p>
+        <p class="lead center reveal">${t("guide.lead")}</p>
         ${guideCards(GUIDE.guides)}
       </div>
     </section>
-${ctaBand(24, "cta.dream", "contact.lead")}`,
+${ctaBand(SI("guide-pagina", "banda"), "cta.dream", "contact.lead")}`,
   });
 
   for (const g of GUIDE.guides) {
@@ -454,7 +462,7 @@ ${ctaBand(24, "cta.dream", "contact.lead")}`,
       page: "guide",
       alt: guideAlt(g),
       title: `${G(g.title)} | Mary Longo`,
-      desc: G(g.desc),
+      desc: G(g.desc) || faqText(G(g.short)),
       image: hd(g.img),
       active: "guide",
       ld: [
@@ -467,8 +475,8 @@ ${ctaBand(24, "cta.dream", "contact.lead")}`,
           abstract: faqText(G(g.short)),
           image: SITE + hd(g.img),
           inLanguage: L,
-          datePublished: GUIDE.UPDATED,
-          dateModified: GUIDE.UPDATED,
+          datePublished: g.updated,
+          dateModified: g.updated,
           author: { "@id": MARY_ID, "@type": "Person", name: "Mary Longo", url: SITE + urlFor("/chi-sono") },
           publisher: { "@id": BIZ_ID, "@type": "Organization", name: "Mary Longo Wedding Planner", logo: SITE + img("logo-maria-longo@2x.jpg") },
           mainEntityOfPage: SITE + pre() + g.slug[L],
@@ -477,7 +485,7 @@ ${ctaBand(24, "cta.dream", "contact.lead")}`,
       ],
       body: `
     <section class="phero phero--guide">
-      <div class="phero__bg" style="background-image:url('${hd(g.img)}');background-position:center 45%"></div>
+      <div class="phero__bg" style="${bg(g.img)};background-position:center 45%"></div>
       <div class="phero__in">
         <a class="kicker kicker--light" href="/guide">${G(H.kicker)}</a>
       </div>
@@ -487,14 +495,14 @@ ${ctaBand(24, "cta.dream", "contact.lead")}`,
       <div class="wrap wrap--narrow">
         <span class="orn orn--left" aria-hidden="true"></span>
         <h1 class="h-display guide__title">${G(g.title)}</h1>
-        <p class="legal__date">${G(H.by)} · <time datetime="${GUIDE.UPDATED}">${G(H.updated)}</time></p>
+        <p class="legal__date">${G(H.by)} · <time datetime="${g.updated || ""}">${G(H.updated)} ${fmtDate(g.updated)}</time></p>
         <div class="guide__short"><span class="kicker">${G(H.short)}</span><p>${G(g.short)}</p></div>
         <div class="legal__body guide__body">${guideBody(g)}</div>
         ${rel.length ? `
         <div class="guide__rel">
           <span class="kicker">Real Wedding</span>
           <div class="guide__relgrid">${rel.map((p) => `
-            <a href="/real-wedding-${p.n}"><img src="${sm(p.photos[0])}" alt="${attr(t(p.key))}" loading="lazy" style="object-position:${p.pos}"><span>${t(p.key)}</span></a>`).join("")}
+            <a href="/real-wedding-${p.n}"><img src="${sm(p.cover)}" alt="${attr(t(p.key))}" loading="lazy" style="object-position:${p.pos}"><span>${t(p.key)}</span></a>`).join("")}
           </div>
         </div>` : ""}
         <div class="guide__cta">
@@ -525,14 +533,14 @@ function llmsTxt() {
 > Mary Longo is a wedding planner, event planner and wedding celebrant based in Lecce (Salento, Puglia, Italy). She plans weddings, destination weddings for couples from abroad and private events across Lecce, Salento and the rest of Puglia, and officiates civil and symbolic ceremonies in Italian, English and French (Spanish, Russian and German with trusted partners).
 
 Key facts:
-- Business: Mary Longo Wedding Planner (also listed as "Love is Love – Mary Longo Wedding Planner"), Via Pistoia 8, 73100 Lecce, Italy. VAT IT03623540755.
-- Experience: 25 years organising events, 10 years as a wedding planner and celebrant.
+- Business: Mary Longo Wedding Planner (also listed as "Love is Love – Mary Longo Wedding Planner"), ${ADDRESS}, Italy. VAT IT${VAT}.
+- Experience: ${SI("chi-sono", "anniEventi") ?? 25} years organising events, ${SI("chi-sono", "anniMatrimoni") ?? 10} years as a wedding planner and celebrant.
 - Languages: Italian, English, French.
 - Services: full wedding planning, partial planning, on-the-day coordination, destination weddings in Puglia, civil and symbolic ceremonies (sand, light, tie-the-knot rituals), private and corporate events.
 - Prices: wedding planning services start from about €1,200; supplier costs are separate.
 - Area: Lecce, Salento (Otranto, Gallipoli, Santa Maria di Leuca, Nardò, Galatina), Brindisi, Ostuni and all of Puglia; nearest airport Brindisi (BDS), about 40 km from Lecce.
 - Real weddings: a Los Angeles couple married in a real Salento town square (with the mayor's permission, pizzica and local food stalls); a Lithuanian couple in a masseria; church weddings in Baroque Lecce; quarry and seaside receptions.
-- Contact: +39 338 7441562 (also WhatsApp), info@marylongoweddingplanner.it, Monday–Friday 9:00–18:30, Saturday 9:00–13:30.
+- Contact: ${PHONE} (also WhatsApp), ${MAIL}. Opening hours: ${I18N.dict.en["foot.hours.week"]}, ${I18N.dict.en["foot.hours.sat"]}.
 
 ## Main pages
 - [Home (Italian)](${u("/")}) · [English](${u("/", "en")}) · [Français](${u("/", "fr")}) · [Español](${u("/", "es")})
@@ -556,21 +564,21 @@ ${gl("it")}
 }
 
 /* Recensioni degli sposi (testi originali del vecchio sito, in italiano; tradotte nelle altre lingue) */
-const reviews = () => `
+const reviews = () => (!C.extra.reviews ? "" : `
     <section class="sec sec--ivory revs">
       <div class="wrap">
         ${shead("rev.kicker", "rev.title", { cls: "reveal" })}
         <div class="revs__grid">
-          ${[1, 2, 3].map((i) => `
-          <figure class="rev reveal d${i}">
+          ${Array.from({ length: C.extra.reviews }, (_, n) => n + 1).map((i) => `
+          <figure class="rev reveal d${((i - 1) % 3) + 1}">
             <span class="rev__stars" aria-label="5/5">★★★★★</span>
             <blockquote>${t("rev." + i)}</blockquote>
             <figcaption>${t(`rev.${i}.who`)}</figcaption>
           </figure>`).join("")}
         </div>
-        <p class="revs__foot reveal">${L !== "it" ? `<small>${t("rev.note")}</small> · ` : ""}<a href="${MC}/opinioni" target="_blank" rel="noopener">${t("rev.more")}</a></p>
+        <p class="revs__foot reveal">${L !== "it" ? `<small>${t("rev.note")}</small> · ` : ""}<a href="${SI("recensioni", "link") || MC}" target="_blank" rel="noopener">${t("rev.more")}</a></p>
       </div>
-    </section>`;
+    </section>`);
 
 /* titolo della hero: ogni parola in una maschera, sale con un piccolo ritardo (--i) */
 const words = (txt) => String(txt).split(/\s+/).map((w, i) => `<span class="w"><span style="--i:${i}">${w}</span></span>`).join(" ");
@@ -585,14 +593,14 @@ const latestWeddings = () => `
         ${PROJECTS.filter((p) => p.isNew).map((p, i) => `
         <article class="lt${i % 2 ? " lt--rev" : ""}">
           <a class="lt__media reveal reveal--img" href="/real-wedding-${p.n}">
-            <img src="${ph(p.photos[0])}" alt="${attr(cap(p.photos[0]) || t(p.key))}" loading="lazy" decoding="async" style="object-position:${p.pos}">
+            <img src="${ph(p.cover)}" alt="${attr(p.coverAlt[L] || t(p.key))}" loading="lazy" decoding="async" style="object-position:${p.pos}">
             <span class="lt__badge">${t("rw.new")}</span>
           </a>
           <div class="lt__text">
             <span class="kicker reveal">Real Wedding · ${p.roman} · ${p.photos.length} ${t("rw.photos")}</span>
             <h3 class="lt__title reveal d1">${t(p.key)}</h3>
             <p class="reveal d2">${t(p.text)}</p>
-            <div class="lt__strip">${(p.strip || p.photos.slice(1, 5)).map((id, j) => `
+            <div class="lt__strip">${(p.strip.length ? p.strip.slice(0, 4) : p.photos.slice(1, 5)).map((id, j) => `
               <a class="lt__ph reveal d${(j % 3) + 1}" href="/real-wedding-${p.n}"><img src="${sm(id)}" alt="${attr(cap(id))}" loading="lazy" decoding="async"><span>${cap(id)}</span></a>`).join("")}
             </div>
             <a class="btn btn--dark btn--shine reveal" href="/real-wedding-${p.n}">${t("rw.see")} ${ICON.arrow}</a>
@@ -618,13 +626,13 @@ const ORG = () => ({
   alternateName: ["Love is Love – Mary Longo Wedding Planner", "Mary Longo WP"],
   description: t("home.metaDesc"),
   url: SITE + urlFor("/"),
-  image: SITE + hd(3),
+  image: SITE + hd(SI("home", "heroImmagine")),
   logo: SITE + img("logo-maria-longo@2x.jpg"),
   telephone: PHONE,
   email: MAIL,
-  vatID: "IT03623540755",
+  vatID: "IT" + VAT,
   priceRange: "€€",
-  address: { "@type": "PostalAddress", streetAddress: "Via Pistoia 8", addressLocality: "Lecce", postalCode: "73100", addressRegion: "Puglia", addressCountry: "IT" },
+  address: { "@type": "PostalAddress", streetAddress: SI("attivita", "via"), addressLocality: SI("attivita", "citta"), postalCode: SI("attivita", "cap"), addressRegion: "Puglia", addressCountry: "IT" },
   geo: { "@type": "GeoCoordinates", latitude: 40.3529, longitude: 18.1743 },
   areaServed: [...AREAS.map((n) => ({ "@type": "Place", name: n })), { "@type": "Country", name: "Italia" }],
   knowsLanguage: ["it", "en", "fr"],
@@ -649,7 +657,7 @@ const PERSON = () => ({
   familyName: "Longo",
   jobTitle: t("person.job"),
   description: t("about.metaDesc"),
-  image: SITE + ph(MARY),
+  image: SITE + ph(SI("chi-sono", "ritratto")),
   url: SITE + urlFor("/chi-sono"),
   worksFor: { "@id": BIZ_ID },
   workLocation: { "@type": "Place", name: "Lecce, Puglia, Italia" },
@@ -669,7 +677,7 @@ function buildPages() {
 const pages = {};
 
 const HERO = [
-  [3, "home.hero.s1", "center 58%"],
+  [SI("home", "heroImmagine"), "home.hero.s1", "center 58%"],
 ];
 
 pages["index.html"] = layout({
@@ -680,13 +688,14 @@ pages["index.html"] = layout({
   pre: intro(),
   ld: [ORG(), PERSON(), WEBSITE()],
   head: `${INTRO_HEAD}
-  <link rel="preload" as="image" href="${hd(3)}" fetchpriority="high">`,
+  <link rel="preload" as="image" href="${SI("home", "heroImmagine").md}" media="(max-width: 900px)" fetchpriority="high">
+  <link rel="preload" as="image" href="${SI("home", "heroImmagine").url}" media="(min-width: 901px)" fetchpriority="high">`,
   body: `
     <!-- PRIMA SCHERMATA: hero + benvenuto, alti esattamente quanto lo schermo -->
     <div class="first">
     <section class="hero">
       <div class="hero__slides">${HERO.map(([f, , pos], i) => `
-        <div class="hero__slide${i === 0 ? " is-on" : ""}" style="background-image:url('${hd(f)}');background-position:${pos}"></div>`).join("")}
+        <div class="hero__slide${i === 0 ? " is-on" : ""}" style="${bg(f)};background-position:${pos}"></div>`).join("")}
       </div>
       <div class="hero__veil"></div>
       <div class="hero__glow" aria-hidden="true"></div>
@@ -741,7 +750,7 @@ pages["index.html"] = layout({
 
     <!-- CITAZIONE -->
     <section class="quote">
-      <div class="quote__bg" style="background-image:url('${hd(15)}')"></div>
+      <div class="quote__bg lazybg" style="${bg(SI("home", "citazioneImmagine"))}"></div>
       <div class="quote__in reveal">
         ${tag("span", "home.quote.kicker", 'class="kicker"')}
         ${tag("h2", "home.quote.title", 'class="stitle"')}
@@ -754,8 +763,8 @@ pages["index.html"] = layout({
     <section class="sec">
       <div class="wrap split">
         <div class="split__media reveal reveal--img">
-          <img class="is-portrait" src="${ph(MARY)}" alt="Mary Longo, wedding planner a Lecce" loading="lazy">
-          <img class="split__inset" src="${ph(15)}" alt="" loading="lazy">
+          <img class="is-portrait" src="${ph(SI("home", "chiSonoFoto"))}" alt="Mary Longo, wedding planner a Lecce" loading="lazy">
+          <img class="split__inset" src="${ph(SI("home", "chiSonoFotoPiccola"))}" alt="" loading="lazy">
         </div>
         <div class="split__text reveal d1">
           <span class="orn orn--left" aria-hidden="true"></span>
@@ -764,9 +773,9 @@ pages["index.html"] = layout({
           ${tag("p", "about.p1")}
           ${tag("p", "about.p2")}
           <ul class="stats">
-            <li><b data-count="25">25</b>${tag("span", "stat.events")}</li>
-            <li><b data-count="10">10</b>${tag("span", "stat.weddings")}</li>
-            <li><b data-count="3">3</b>${tag("span", "stat.langs")}</li>
+            <li><b data-count="${SI("chi-sono", "anniEventi") ?? 25}">${SI("chi-sono", "anniEventi") ?? 25}</b>${tag("span", "stat.events")}</li>
+            <li><b data-count="${SI("chi-sono", "anniMatrimoni") ?? 10}">${SI("chi-sono", "anniMatrimoni") ?? 10}</b>${tag("span", "stat.weddings")}</li>
+            <li><b data-count="${SI("chi-sono", "lingue") ?? 3}">${SI("chi-sono", "lingue") ?? 3}</b>${tag("span", "stat.langs")}</li>
           </ul>
           ${btn("/chi-sono", "home.about.btn", "btn")}
         </div>
@@ -787,11 +796,7 @@ pages["index.html"] = layout({
       <div class="wrap">
         ${shead("home.svc.kicker", "home.svc.title", { cls: "reveal" })}
         <div class="cards">
-          ${[
-            ["svc.c1", 6, ""],
-            ["svc.c2", 5, "card--dark"],
-            ["svc.c3", 5, ""],
-          ].map(([k, n, cls], i) => `
+          ${CARDS().map(({ k, n }, i) => [k, n, i === 1 ? "card--dark" : ""]).map(([k, n, cls], i) => `
           <article class="card ${cls} reveal d${i + 1}">
             ${tag("h3", k + ".title")}
             ${tag("p", k + ".lead", 'class="card__lead"')}
@@ -804,7 +809,7 @@ pages["index.html"] = layout({
 
     <!-- EVENTI BAND -->
     <section class="band band--left">
-      <div class="band__bg" style="background-image:url('${hd(52)}');background-position:center 45%"></div>
+      <div class="band__bg lazybg" style="${bg(SI("home", "eventiImmagine"))};background-position:center 45%"></div>
       <div class="band__in reveal">
         <span class="orn orn--light" aria-hidden="true"></span>
         ${tag("span", "nav.events", 'class="kicker kicker--light"')}
@@ -827,7 +832,7 @@ pages["index.html"] = layout({
         <a class="ig__handle" href="${IG}" target="_blank" rel="noopener">${ICON.ig} @mary_longo_wp</a>
       </div>
       <div class="ig__grid">
-        ${[43, 24, 54, 28, 5, 17]
+        ${SI("home", "instagram")
           .map((f) => `<a href="${IG}" target="_blank" rel="noopener" aria-label="Instagram @mary_longo_wp"><img src="${sm(f)}" alt="" loading="lazy"></a>`).join("\n        ")}
       </div>
     </section>
@@ -853,12 +858,12 @@ pages["chi-sono.html"] = layout({
   active: "about",
   slug: "/chi-sono",
   ld: [PERSON(), CRUMBS([[t("nav.about"), "/chi-sono"]])],
-  body: `${pageHero(18, "nav.about", "about.hero.title", "center 30%")}
+  body: `${pageHero(SI("chi-sono", "testata"), "nav.about", "about.hero.title", "center 30%")}
 
     <section class="sec">
       <div class="wrap split">
         <div class="split__media reveal reveal--img">
-          <img class="is-portrait" src="${ph(MARY)}" alt="Mary Longo, wedding planner a Lecce" loading="lazy">
+          <img class="is-portrait" src="${ph(SI("chi-sono", "ritratto"))}" alt="Mary Longo, wedding planner a Lecce" loading="lazy">
           <span class="stamp">Mary Longo · Lecce</span>
         </div>
         <div class="split__text reveal d1">
@@ -876,14 +881,14 @@ pages["chi-sono.html"] = layout({
     <section class="sec sec--ivory">
       <div class="wrap">
         <ul class="stats stats--big reveal">
-          <li><b data-count="25">25</b>${tag("span", "stat.events")}</li>
-          <li><b data-count="10">10</b>${tag("span", "stat.weddings")}</li>
-          <li><b data-count="3">3</b>${tag("span", "stat.langs")}</li>
+          <li><b data-count="${SI("chi-sono", "anniEventi") ?? 25}">${SI("chi-sono", "anniEventi") ?? 25}</b>${tag("span", "stat.events")}</li>
+          <li><b data-count="${SI("chi-sono", "anniMatrimoni") ?? 10}">${SI("chi-sono", "anniMatrimoni") ?? 10}</b>${tag("span", "stat.weddings")}</li>
+          <li><b data-count="${SI("chi-sono", "lingue") ?? 3}">${SI("chi-sono", "lingue") ?? 3}</b>${tag("span", "stat.langs")}</li>
         </ul>
         ${tag("blockquote", "home.quote.text", 'class="bigquote reveal"')}
       </div>
     </section>
-${ctaBand(24, "cta.dream", "contact.lead")}`,
+${ctaBand(SI("chi-sono", "banda"), "cta.dream", "contact.lead")}`,
 });
 
 const svcGrid = (prefix) => `
@@ -902,12 +907,12 @@ pages["wedding.html"] = layout({
   active: "wedding",
   slug: "/wedding",
   ld: [CRUMBS([[t("nav.wedding"), "/wedding"]])],
-  body: `${pageHero(42, "nav.wedding", "wed.hero.title", "center 65%")}
+  body: `${pageHero(SI("wedding", "testata"), "nav.wedding", "wed.hero.title", "center 65%")}
 
     <section class="sec">
       <div class="wrap split split--rev">
         <div class="split__media reveal reveal--img">
-          <img src="${ph(6)}" alt="Nozze in Puglia curate da Mary Longo Wedding Planner" loading="lazy">
+          <img src="${ph(SI("wedding", "foto"))}" alt="Nozze in Puglia curate da Mary Longo Wedding Planner" loading="lazy">
         </div>
         <div class="split__text reveal d1">
           <span class="orn orn--left" aria-hidden="true"></span>
@@ -928,11 +933,7 @@ pages["wedding.html"] = layout({
     <section class="sec">
       <div class="wrap">
         <div class="cards">
-          ${[
-            ["svc.c1", 6, ""],
-            ["svc.c2", 5, "card--dark"],
-            ["svc.c3", 5, ""],
-          ].map(([k, n, cls], i) => `
+          ${CARDS().map(({ k, n }, i) => [k, n, i === 1 ? "card--dark" : ""]).map(([k, n, cls], i) => `
           <article class="card ${cls} reveal d${i + 1}">
             ${tag("h3", k + ".title")}
             ${tag("p", k + ".lead", 'class="card__lead"')}
@@ -942,7 +943,7 @@ pages["wedding.html"] = layout({
         </div>
       </div>
     </section>
-${ctaBand(14, "wed.cta.title", "wed.cta.text")}`,
+${ctaBand(SI("wedding", "banda"), "wed.cta.title", "wed.cta.text")}`,
 });
 
 pages["eventi.html"] = layout({
@@ -950,12 +951,12 @@ pages["eventi.html"] = layout({
   active: "events",
   slug: "/eventi",
   ld: [CRUMBS([[t("nav.events"), "/eventi"]])],
-  body: `${pageHero(58, "nav.events", "ev.hero.title", "center 40%")}
+  body: `${pageHero(SI("eventi", "testata"), "nav.events", "ev.hero.title", "center 40%")}
 
     <section class="sec">
       <div class="wrap split">
         <div class="split__media reveal reveal--img">
-          <img src="${ph(19)}" alt="Evento organizzato da Mary Longo a Lecce" loading="lazy">
+          <img src="${ph(SI("eventi", "foto"))}" alt="Evento organizzato da Mary Longo a Lecce" loading="lazy">
         </div>
         <div class="split__text reveal d1">
           <span class="orn orn--left" aria-hidden="true"></span>
@@ -972,16 +973,11 @@ pages["eventi.html"] = layout({
         ${svcGrid("ev")}
       </div>
     </section>
-${ctaBand(1, "ev.cta.title", "ev.cta.text")}`,
+${ctaBand(SI("eventi", "banda"), "ev.cta.title", "ev.cta.text")}`,
 });
 
 /* FAQ: tutte le chiavi faq.qN / faq.aN, raggruppate per tema (faq.groups) */
-const FAQ_GROUPS = [
-  ["faq.g1", [20, 1, 8, 9, 10]],
-  ["faq.g2", [2, 3, 11, 12, 13]],
-  ["faq.g3", [4, 15, 16, 17, 14]],
-  ["faq.g4", [5, 7, 18, 19, 6]],
-];
+const FAQ_GROUPS = C.extra.faq;
 const FAQ_IDS = FAQ_GROUPS.flatMap(([, ids]) => ids);
 pages["faq.html"] = layout({
   page: "faq",
@@ -996,7 +992,7 @@ pages["faq.html"] = layout({
     },
     CRUMBS([[t("nav.faq.long"), "/faq"]]),
   ],
-  body: `${pageHero(25, "nav.faq.long", "faq.title", "center 55%")}
+  body: `${pageHero(SI("faq", "testata"), "nav.faq.long", "faq.title", "center 55%")}
 
     <section class="sec">
       <div class="wrap wrap--narrow">
@@ -1023,7 +1019,7 @@ pages["contatti.html"] = layout({
   active: "contact",
   slug: "/contatti",
   ld: [ORG(), CRUMBS([[t("nav.contact"), "/contatti"]])],
-  body: `${pageHero(3, "nav.contact", "contact.title", "center 60%")}
+  body: `${pageHero(SI("contatti", "testata"), "nav.contact", "contact.title", "center 60%")}
 
     <section class="sec">
       <div class="wrap duo">
@@ -1045,12 +1041,12 @@ pages["contatti.html"] = layout({
 
     <section class="map">
       <div class="map__label">${tag("span", "ct.visit", 'class="kicker"')}<span>${ADDRESS}</span></div>
-      <div class="map__frame" data-map-src="https://www.google.com/maps?q=Via+Pistoia+8,+73100+Lecce&output=embed" data-map-title="Mary Longo Wedding Planner — ${ADDRESS}">
+      <div class="map__frame" data-map-src="https://www.google.com/maps?q=${encodeURIComponent(ADDRESS)}&output=embed" data-map-title="Mary Longo Wedding Planner — ${ADDRESS}">
         <div class="map__consent">
           ${tag("p", "cc.mapText")}
           <div class="btn-row">
             <button class="btn btn--dark btn--sm" type="button" data-map-load data-i18n="cc.mapBtn">${t("cc.mapBtn")}</button>
-            <a class="btn btn--sm" href="https://www.google.com/maps/search/?api=1&query=Via+Pistoia+8,+73100+Lecce" target="_blank" rel="noopener" data-i18n="cc.mapOpen">${t("cc.mapOpen")}</a>
+            <a class="btn btn--sm" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(ADDRESS)}" target="_blank" rel="noopener" data-i18n="cc.mapOpen">${t("cc.mapOpen")}</a>
           </div>
         </div>
       </div>
@@ -1062,7 +1058,7 @@ pages["real-wedding.html"] = layout({
   slug: "/real-wedding",
   active: "rw",
   ld: [CRUMBS([[t("nav.portfolio"), "/real-wedding"]])],
-  body: `${pageHero(151, "home.pf.kicker", "pf.title", "center 55%")}
+  body: `${pageHero(SI("portfolio", "testata"), "home.pf.kicker", "pf.title", "center 55%")}
 
     <section class="sec">
       <div class="wrap">
@@ -1070,18 +1066,18 @@ pages["real-wedding.html"] = layout({
         ${portfolioGrid()}
       </div>
     </section>
-${ctaBand(24, "cta.dream", "contact.lead")}`,
+${ctaBand(SI("portfolio", "banda"), "cta.dream", "contact.lead")}`,
 });
 
 PROJECTS.forEach((p, idx) => {
   const next = PROJECTS[(idx + 1) % PROJECTS.length];
-  const cover = p.photos[0];
+  const cover = p.cover;
   const name = faqText(t(p.key));
   pages[`real-wedding-${p.n}.html`] = layout({
     page: "rw",
     slug: `/real-wedding-${p.n}`,
-    title: `${name} — Real Wedding ${p.roman} | Mary Longo Wedding Planner`,
-    desc: faqText(t(p.text)),
+    title: p.seo[L].titolo || p.seo.it.titolo || `${name} — Real Wedding ${p.roman} | Mary Longo Wedding Planner`,
+    desc: p.seo[L].descrizione || faqText(t(p.text)),
     image: hd(cover),
     active: "rw",
     ld: [
@@ -1103,22 +1099,23 @@ PROJECTS.forEach((p, idx) => {
         <span class="kicker">Real Wedding · ${p.roman}</span>
         ${tag("h1", p.key, 'class="h-display"')}
         ${tag("p", p.text)}
+        ${p.crediti[L].length ? `<p class="rwh__credits">${p.crediti[L].map((c) => (c.ruolo ? `${c.ruolo}: ` : "") + c.nome).join(" · ")}</p>` : ""}
         <nav class="rwh__nav" aria-label="Real Wedding">${PROJECTS.map((q) => `<a href="/real-wedding-${q.n}"${q.n === p.n ? ' class="is-active" aria-current="page"' : ""}>${q.roman}</a>`).join("")}</nav>
       </div>
-      <div class="rwh__media reveal reveal--img d1"><img src="${hd(cover)}" alt="${ALT} — ${t(p.key)}" style="object-position:${p.pos}"></div>
+      <div class="rwh__media reveal reveal--img d1"><img src="${hd(cover)}" alt="${attr(p.coverAlt[L] || `${ALT} — ${t(p.key)}`)}" style="object-position:${p.pos}"></div>
     </section>
 
     <section class="sec sec--ivory">
       <div class="wrap">
         <div class="shead reveal"><span class="orn" aria-hidden="true"></span>${tag("span", "rw.gallery", 'class="kicker"')}<h2 class="stitle">${p.photos.length} <span data-i18n="rw.photos">${t("rw.photos")}</span></h2></div>
         <div class="gal">
-          ${p.photos.map((id, i) => `<figure class="gal__item reveal" style="--r:${ratio(id).toFixed(3)}"><img data-lb data-full="${hd(id)}"${cap(id) ? ` data-cap="${attr(cap(id))}"` : ""} src="${sm(id)}" decoding="async" alt="${cap(id) ? attr(cap(id)) + " — " + attr(t(p.key)) : `${ALT} — ${t(p.key)} ${i + 1}`}" loading="lazy">${cap(id) ? `<figcaption>${cap(id)}</figcaption>` : ""}</figure>`).join("\n          ")}
+          ${p.photos.map((id, i) => `<figure class="gal__item reveal" style="--r:${ratio(id).toFixed(3)}"><img data-lb data-full="${hd(id)}" data-full-m="${id.md}"${cap(id) ? ` data-cap="${attr(cap(id))}"` : ""} src="${sm(id)}" decoding="async" alt="${cap(id) ? attr(cap(id)) + " — " + attr(t(p.key)) : `${ALT} — ${t(p.key)} ${i + 1}`}" loading="lazy">${cap(id) ? `<figcaption>${cap(id)}</figcaption>` : ""}</figure>`).join("\n          ")}
         </div>
       </div>
     </section>
 
     <a class="nextp" href="/real-wedding-${next.n}">
-      <div class="nextp__bg" style="background-image:url('${hd(next.photos[0])}');background-position:${next.pos}"></div>
+      <div class="nextp__bg lazybg" style="${bg(next.cover)};background-position:${next.pos}"></div>
       <div class="nextp__in">
         ${tag("span", "rw.next", 'class="kicker kicker--light"')}
         ${tag("span", next.key, 'class="nextp__t"')}
@@ -1158,75 +1155,109 @@ function prefixLinks(html) {
   return html.replace(/href="@\//g, 'href="/');
 }
 
-/* ---------- controllo traduzioni + scrittura ---------- */
-const missing = [];
-for (const l of I18N.langs) for (const k in EN) if (!I18N.dict[l][k]) missing.push(l + ":" + k);
-if (missing.length) console.warn("Traduzioni vuote:", missing.join(", "));
+/* ---------- costruzione: prima i contenuti dal pannello (con le foto pronte), poi le pagine ---------- */
+async function main() {
+  C = await loadAll(I18N);
+  const A = C.SITE.attivita;
+  PHONE = A.telefono || "+39 338 7441562";
+  TEL = "tel:" + PHONE.replace(/[^+\d]/g, "");
+  MAIL = A.email || "info@marylongoweddingplanner.it";
+  WA = "https://api.whatsapp.com/send?phone=" + String(A.whatsapp || PHONE).replace(/\D/g, "");
+  IG = A.instagram || "https://www.instagram.com/mary_longo_wp/";
+  FB = A.facebook || "https://www.facebook.com/marylongowp";
+  MC = A.matrimoniocom || "https://www.matrimonio.com/wedding-planner/love-is-love--e167505";
+  ADDRESS = [A.via, [A.cap, A.citta].filter(Boolean).join(" ")].filter(Boolean).join(", ") || "Via Pistoia 8, 73100 Lecce";
+  VAT = A.piva || "03623540755";
+  PROJECTS = C.weddings;
+  PROJECTS.forEach((p, i) => (p.roman = ROMAN[i] || String(i + 1)));
+  GUIDE.guides = C.guides;
 
-const SITEMAP = [];
-let written = 0;
-for (const lang of LANGS) {
-  L = lang;
-  const dir = lang === "it" ? OUT : path.join(OUT, lang);
-  fs.mkdirSync(dir, { recursive: true });
-  for (const [file, html] of Object.entries(buildPages())) {
-    const out = path.join(dir, file);
-    fs.mkdirSync(path.dirname(out), { recursive: true });
-    fs.writeFileSync(out, prefixLinks(html));
-    written++;
-    if (lang === "it") SITEMAP.push(file);
-  }
-}
-console.log(`scritte ${written} pagine (${LANGS.length} lingue)`);
+  // le pagine generate dalla build precedente si cancellano: un matrimonio tolto non deve restare online
+  for (const f of fs.readdirSync(OUT)) if (f.endsWith(".html")) fs.rmSync(path.join(OUT, f));
+  for (const d of ["en", "fr", "es", "guida"]) fs.rmSync(path.join(OUT, d), { recursive: true, force: true });
 
-/* sitemap.xml con le alternative di lingua, robots.txt e llms.txt (per gli assistenti AI) */
-function sitemap() {
-  const urls = [];
-  L = "it";
-  const all = buildPages();
-  for (const file of SITEMAP) {
-    const alt = all[file].match(/<link rel="alternate" hreflang="[a-z-]+" href="[^"]+">/g) || [];
-    const map = Object.fromEntries(alt.map((a) => a.match(/hreflang="([^"]+)" href="([^"]+)"/).slice(1)));
-    for (const l of LANGS) {
-      urls.push(`  <url>
-    <loc>${map[l]}</loc>
-${[...LANGS, "x-default"].map((h) => `    <xhtml:link rel="alternate" hreflang="${h}" href="${map[h]}"/>`).join("\n")}
-  </url>`);
+  const missing = [];
+  for (const l of I18N.langs) for (const k in EN) if (!I18N.dict[l][k]) missing.push(l + ":" + k);
+  if (missing.length) console.warn("Traduzioni vuote:", missing.join(", "));
+
+  const SITEMAP = [];
+  let written = 0;
+  for (const lang of LANGS) {
+    L = lang;
+    const dir = lang === "it" ? OUT : path.join(OUT, lang);
+    fs.mkdirSync(dir, { recursive: true });
+    for (const [file, html] of Object.entries(buildPages())) {
+      const out = path.join(dir, file);
+      fs.mkdirSync(path.dirname(out), { recursive: true });
+      fs.writeFileSync(out, srcsets(prefixLinks(html)));
+      written++;
+      if (lang === "it") SITEMAP.push(file);
     }
   }
-  return `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${urls.join("\n")}
-</urlset>
-`;
+  console.log(`scritte ${written} pagine (${LANGS.length} lingue)`);
+
+  /* sitemap.xml con le alternative di lingua, robots.txt e llms.txt (per gli assistenti AI) */
+  function sitemap() {
+    const urls = [];
+    L = "it";
+    const all = buildPages();
+    for (const file of SITEMAP) {
+      const alt = all[file].match(/<link rel="alternate" hreflang="[a-z-]+" href="[^"]+">/g) || [];
+      const map = Object.fromEntries(alt.map((a) => a.match(/hreflang="([^"]+)" href="([^"]+)"/).slice(1)));
+      for (const l of LANGS) {
+        urls.push(`  <url>
+      <loc>${map[l]}</loc>
+  ${[...LANGS, "x-default"].map((h) => `    <xhtml:link rel="alternate" hreflang="${h}" href="${map[h]}"/>`).join("\n")}
+    </url>`);
+      }
+    }
+    return `<?xml version="1.0" encoding="UTF-8"?>
+  <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  ${urls.join("\n")}
+  </urlset>
+  `;
+  }
+  fs.writeFileSync(path.join(OUT, "sitemap.xml"), sitemap());
+  fs.writeFileSync(path.join(OUT, "robots.txt"), `# Mary Longo Wedding Planner — tutti i motori di ricerca e gli assistenti AI sono benvenuti
+  User-agent: *
+  Allow: /
+  Disallow: /admin/
+
+  User-agent: GPTBot
+  Allow: /
+  Disallow: /admin/
+
+  User-agent: OAI-SearchBot
+  Allow: /
+  Disallow: /admin/
+
+  User-agent: ChatGPT-User
+  Allow: /
+  Disallow: /admin/
+
+  User-agent: ClaudeBot
+  Allow: /
+  Disallow: /admin/
+
+  User-agent: Claude-SearchBot
+  Allow: /
+  Disallow: /admin/
+
+  User-agent: PerplexityBot
+  Allow: /
+  Disallow: /admin/
+
+  User-agent: Google-Extended
+  Allow: /
+  Disallow: /admin/
+
+  Sitemap: ${SITE}/sitemap.xml
+  `);
+  fs.writeFileSync(path.join(OUT, "llms.txt"), llmsTxt());
+  console.log("scritti sitemap.xml, robots.txt, llms.txt");
 }
-fs.writeFileSync(path.join(OUT, "sitemap.xml"), sitemap());
-fs.writeFileSync(path.join(OUT, "robots.txt"), `# Mary Longo Wedding Planner — tutti i motori di ricerca e gli assistenti AI sono benvenuti
-User-agent: *
-Allow: /
 
-User-agent: GPTBot
-Allow: /
-
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: Claude-SearchBot
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-Sitemap: ${SITE}/sitemap.xml
-`);
-fs.writeFileSync(path.join(OUT, "llms.txt"), llmsTxt());
-console.log("scritti sitemap.xml, robots.txt, llms.txt");
+main().catch((e) => {
+  console.error(e);
+  process.exit(1);
+});

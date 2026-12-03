@@ -11,3 +11,15 @@ _work/
 # sistema
 .DS_Store
 Thumbs.db
+
+# pagine e immagini generate da "node build.js" (Netlify le rigenera a ogni pubblicazione):
+# non stanno nel repo, così i salvataggi dal pannello non entrano mai in conflitto con file generati
+site/*.html
+site/en/
+site/fr/
+site/es/
+site/guida/
+site/sitemap.xml
+site/robots.txt
+site/llms.txt
+site/assets/img/gen/

@@ -1,4 +1,7 @@
-/* Mary Longo Wedding Planner — traduzioni.
+/* NOTA: i testi che Mary modifica dal pannello /admin stanno in content/ (dati, matrimoni, guide) e qui
+   sono solo il testo di riserva, usato se un campo è vuoto. Qui restano menu, pulsanti e scritte fisse.
+
+   Mary Longo Wedding Planner — traduzioni.
    Ogni chiave: [ English, Italiano, Français ]; lo spagnolo è nel blocco ES più sotto. L'inglese è la lingua di default. */
 (function (root) {
   var LANGS = ["en", "it", "fr"];
@@ -427,6 +430,12 @@
     "rw.w3":              ["A & M · Garden wedding", "A & M · Nozze in giardino", "A & M · Mariage au jardin"],
     "rw.w4":              ["I do by the sea", "Il sì in riva al mare", "Un oui au bord de la mer"],
     "rw.w5":              ["Lights under the stars", "Luci sotto le stelle", "Lumières sous les étoiles"],
+    /* pagina Guide (testi di riserva: quelli veri stanno in content/dati/guide-pagina.json) */
+    "guide.h1": ["Guides to<br><em>marrying in Puglia</em>", "Guide per<br><em>sposarsi in Puglia</em>", "Guides pour<br><em>se marier dans les Pouilles</em>"],
+    "guide.lead": ["Answers to the questions couples ask me most often, gathered in ten years of weddings in Lecce and Salento: costs, paperwork, ceremonies, seasons and venues.", "Le risposte alle domande che gli sposi mi fanno più spesso, raccolte in dieci anni di matrimoni a Lecce e nel Salento: costi, documenti, cerimonie, stagioni e location.", "Les réponses aux questions que les couples me posent le plus souvent, réunies en dix ans de mariages à Lecce et dans le Salento : coûts, démarches, cérémonies, saisons et lieux."],
+    "guide.teaserTitle": ["Before you start: the guides", "Prima di iniziare: le guide", "Avant de commencer : les guides"],
+    "guide.title": ["Guides to getting married in Puglia and Salento | Mary Longo Wedding Planner", "Guide per sposarsi in Puglia e nel Salento | Mary Longo Wedding Planner", "Guides pour se marier dans les Pouilles et le Salento | Mary Longo Wedding Planner"],
+    "guide.desc": ["Costs, legal requirements for foreigners, symbolic and civil ceremonies, the best season and venues: Mary Longo's guides to planning your wedding in Puglia and Salento.", "Costi, documenti per stranieri, rito simbolico e civile, periodo migliore e location: le guide di Mary Longo, wedding planner a Lecce, per organizzare il matrimonio in Puglia.", "Coûts, documents pour les étrangers, cérémonie symbolique et civile, meilleure saison et lieux : les guides de Mary Longo pour organiser votre mariage dans les Pouilles."],
     "rw.all":             ["All real weddings", "Tutti i Real Wedding", "Tous les Real Weddings"],
     "rw.new":             ["New", "Novità", "Nouveau"],
     "rw.see":             ["See the whole gallery", "Guarda tutta la galleria", "Voir toute la galerie"],
@@ -599,6 +608,8 @@
     "rev.3": "¡Una boda de cuento sin salirnos del presupuesto! Vivimos en EE. UU. y Mary organizó nuestra boda a distancia en solo 4 meses. Un gusto excepcional, un gran conocimiento de proveedores y artistas, y siempre dentro de nuestro presupuesto. ¡Incluso organizó la llegada de la novia por mar!",
     "rev.1.who": "Nunzia P. · boda en el Salento", "rev.2.who": "Celeste L. · boda y bautizo", "rev.3.who": "Aldo S. · destination wedding desde EE. UU.",
     "rev.note": "Reseñas escritas originalmente en italiano.", "rev.more": "Leer las reseñas en Matrimonio.com",
+    "guide.h1": "Guías para<br><em>casarse en Apulia</em>", "guide.lead": "Las respuestas a las preguntas que más me hacen los novios, reunidas en diez años de bodas en Lecce y el Salento: costes, trámites, ceremonias, estaciones y lugares.", "guide.teaserTitle": "Antes de empezar: las guías",
+    "guide.title": "Guías para casarse en Apulia y el Salento | Mary Longo Wedding Planner", "guide.desc": "Costes, documentos para extranjeros, ceremonia simbólica y civil, mejor época y lugares: las guías de Mary Longo para organizar vuestra boda en Apulia.",
     "rw.new": "Novedad", "rw.see": "Ver toda la galería",
     "home.latest.kicker": "Recién casados", "home.latest.title": "Mis últimas bodas",
     "home.latest.lead": "Dos historias muy distintas, contadas en sus momentos más bonitos: una boda íntima entre las rosas de una masseria y un «sí» tradicional en una iglesia barroca, seguido de una noche de luces.",

@@ -1,0 +1,82 @@
+{
+  "it": {
+    "occhiello": "Dicono di me",
+    "titolo": "Le parole dei miei sposi",
+    "recensioni": [
+      {
+        "testo": "Professionalità e disponibilità. Mary e il suo staff hanno organizzato alla perfezione il nostro matrimonio, sollevandoci da ogni tipo di preoccupazione o intoppo. Ci ha seguito e consigliato dalla scelta del tema per la giornata alla mise en place, senza mai far prevaricare le proprie idee sulle nostre. Risultato finale: tutto perfetto! Consigliatissima!",
+        "chi": "Nunzia P. · matrimonio nel Salento"
+      },
+      {
+        "testo": "Non avendo tempo a disposizione e un bimbo piccolo da accudire, ho affidato completamente il mio matrimonio e il battesimo del mio bambino nelle sue mani. Una grande professionista con un grande cuore: è riuscita a realizzare tutto quello che desideravo e mi ha permesso di vivere il mio sogno.",
+        "chi": "Celeste L. · matrimonio e battesimo"
+      },
+      {
+        "testo": "Un matrimonio da favola restando nel budget! Viviamo negli USA e Mary ci ha aiutato a organizzare un fantastico matrimonio a distanza in soli 4 mesi. Gusto estetico eccezionale, vasta conoscenza di fornitori e artisti, ed è sempre rimasta nel budget e nelle nostre priorità. Ha persino organizzato l'arrivo della sposa via mare!",
+        "chi": "Aldo S. · destination wedding dagli USA"
+      }
+    ],
+    "link": "https://www.matrimonio.com/wedding-planner/love-is-love--e167505/opinioni",
+    "linkTesto": "Leggi le recensioni su Matrimonio.com"
+  },
+  "en": {
+    "occhiello": "Kind words",
+    "titolo": "What my couples say",
+    "recensioni": [
+      {
+        "testo": "Professionalism and availability. Mary and her team organised our wedding perfectly, sparing us every worry and hitch. She guided us from choosing the theme of the day to the table setting, without ever imposing her ideas over ours. The result: everything perfect! Highly recommended.",
+        "chi": "Nunzia P. · wedding in Salento"
+      },
+      {
+        "testo": "With no free time and a little boy to look after, I placed my wedding and my son's christening entirely in her hands. A great professional with a big heart: she made everything I wished for come true and let me live my dream.",
+        "chi": "Celeste L. · wedding and christening"
+      },
+      {
+        "testo": "A fairy-tale wedding within budget! We live in the USA and Mary organised our wedding remotely in just 4 months. Outstanding taste, a deep knowledge of suppliers and artists, and she always stayed within our budget and priorities. She even arranged for the bride to arrive by sea!",
+        "chi": "Aldo S. · destination wedding from the USA"
+      }
+    ],
+    "link": "https://www.matrimonio.com/wedding-planner/love-is-love--e167505/opinioni",
+    "linkTesto": "Read the reviews on Matrimonio.com"
+  },
+  "fr": {
+    "occhiello": "Ils parlent de moi",
+    "titolo": "Les mots de mes mariés",
+    "recensioni": [
+      {
+        "testo": "Professionnalisme et disponibilité. Mary et son équipe ont organisé notre mariage à la perfection, en nous épargnant tout souci et tout imprévu. Elle nous a guidés du choix du thème jusqu'à la mise en place, sans jamais imposer ses idées aux nôtres. Résultat : tout était parfait ! Vivement recommandée.",
+        "chi": "Nunzia P. · mariage dans le Salento"
+      },
+      {
+        "testo": "N'ayant pas de temps et un petit garçon à m'occuper, je lui ai entièrement confié mon mariage et le baptême de mon fils. Une grande professionnelle au grand cœur : elle a réalisé tout ce que je désirais et m'a permis de vivre mon rêve.",
+        "chi": "Celeste L. · mariage et baptême"
+      },
+      {
+        "testo": "Un mariage de conte de fées sans dépasser le budget ! Nous vivons aux États-Unis et Mary a organisé notre mariage à distance en seulement 4 mois. Un goût exceptionnel, une grande connaissance des prestataires et des artistes, et toujours dans notre budget. Elle a même organisé l'arrivée de la mariée par la mer !",
+        "chi": "Aldo S. · destination wedding depuis les États-Unis"
+      }
+    ],
+    "link": "https://www.matrimonio.com/wedding-planner/love-is-love--e167505/opinioni",
+    "linkTesto": "Lire les avis sur Matrimonio.com"
+  },
+  "es": {
+    "occhiello": "Dicen de mí",
+    "titolo": "Las palabras de mis novios",
+    "recensioni": [
+      {
+        "testo": "Profesionalidad y disponibilidad. Mary y su equipo organizaron nuestra boda a la perfección, librándonos de cualquier preocupación o contratiempo. Nos guió desde la elección del tema hasta el montaje de las mesas, sin imponer nunca sus ideas a las nuestras. Resultado final: ¡todo perfecto! Muy recomendable.",
+        "chi": "Nunzia P. · boda en el Salento"
+      },
+      {
+        "testo": "Sin tiempo y con un niño pequeño que cuidar, puse por completo en sus manos mi boda y el bautizo de mi hijo. Una gran profesional con un gran corazón: hizo realidad todo lo que deseaba y me permitió vivir mi sueño.",
+        "chi": "Celeste L. · boda y bautizo"
+      },
+      {
+        "testo": "¡Una boda de cuento sin salirnos del presupuesto! Vivimos en EE. UU. y Mary organizó nuestra boda a distancia en solo 4 meses. Un gusto excepcional, un gran conocimiento de proveedores y artistas, y siempre dentro de nuestro presupuesto. ¡Incluso organizó la llegada de la novia por mar!",
+        "chi": "Aldo S. · destination wedding desde EE. UU."
+      }
+    ],
+    "link": "https://www.matrimonio.com/wedding-planner/love-is-love--e167505/opinioni",
+    "linkTesto": "Leer las reseñas en Matrimonio.com"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "it": {
+    "titolo": {
+      "prima": "Eventi",
+      "seconda": "indimenticabili"
+    },
+    "testata": "/immagini/la-tensostruttura-con-lampadari-di-cristallo.webp",
+    "foto": "/immagini/candele-e-fiori-sui-tavoli.webp",
+    "introOcchiello": "Event planner",
+    "introTesto": "Come event planner progetto e seguo cerimonie di ogni tipo, feste private, feste di compleanno e celebrazioni per eventi speciali. Dagli anniversari alle serate di gala, curo ogni dettaglio con lo stesso amore che dedico ai matrimoni.",
+    "serviziOcchiello": "Servizi eventi",
+    "serviziTitolo": "Cosa organizzo",
+    "servizi": [
+      {
+        "titolo": "Feste private",
+        "testo": "Party a tema, feste ed eventi personalizzati, pensati intorno a voi.",
+        "etichetta": "A tema"
+      },
+      {
+        "titolo": "Ricevimenti",
+        "testo": "Ristoranti, ville e location selezionate per banchetti raffinati e gustosi.",
+        "etichetta": "Catering"
+      },
+      {
+        "titolo": "Musica",
+        "testo": "Animazione con musica ed effetti visivi. Scopri tutte le idee!",
+        "etichetta": "Entertainment"
+      },
+      {
+        "titolo": "Flower design",
+        "testo": "La bellezza di un allestimento floreale: colori, profumi ed emozioni.",
+        "etichetta": "Allestimenti"
+      }
+    ],
+    "finaleTitolo": "Ogni occasione merita di essere unica",
+    "finaleTesto": "Raccontatemi la vostra idea: la trasformeremo in un evento memorabile.",
+    "banda": "/immagini/allestimento-evento.webp"
+  },
+  "en": {
+    "titolo": {
+      "prima": "Unforgettable",
+      "seconda": "events"
+    },
+    "testata": "/immagini/la-tensostruttura-con-lampadari-di-cristallo.webp",
+    "foto": "/immagini/candele-e-fiori-sui-tavoli.webp",
+    "introOcchiello": "Event planner",
+    "introTesto": "As an event planner I design and manage ceremonies of every kind, private parties, birthday parties and celebrations for special occasions. From anniversaries to gala evenings, I take care of every detail with the same love I devote to weddings.",
+    "serviziOcchiello": "Event services",
+    "serviziTitolo": "What I organise",
+    "servizi": [
+      {
+        "titolo": "Private parties",
+        "testo": "Themed parties, celebrations and personalised events, designed around you.",
+        "etichetta": "Themed"
+      },
+      {
+        "titolo": "Receptions",
+        "testo": "Restaurants, villas and hand-picked venues for refined, delicious banquets.",
+        "etichetta": "Catering"
+      },
+      {
+        "titolo": "Music",
+        "testo": "Entertainment with music and visual effects. Discover all the ideas!",
+        "etichetta": "Entertainment"
+      },
+      {
+        "titolo": "Flower design",
+        "testo": "The beauty of floral styling: colours, scents and emotions.",
+        "etichetta": "Styling"
+      }
+    ],
+    "finaleTitolo": "Every occasion deserves to be unique",
+    "finaleTesto": "Tell me your idea: together we will turn it into a memorable event.",
+    "banda": "/immagini/allestimento-evento.webp"
+  },
+  "fr": {
+    "titolo": {
+      "prima": "Des événements",
+      "seconda": "inoubliables"
+    },
+    "testata": "/immagini/la-tensostruttura-con-lampadari-di-cristallo.webp",
+    "foto": "/immagini/candele-e-fiori-sui-tavoli.webp",
+    "introOcchiello": "Event planner",
+    "introTesto": "En tant qu'event planner, je conçois et suis des cérémonies de toutes sortes, des fêtes privées, des fêtes d'anniversaire et des célébrations pour des occasions spéciales. Des anniversaires de mariage aux soirées de gala, je soigne chaque détail avec le même amour que je consacre aux mariages.",
+    "serviziOcchiello": "Services événements",
+    "serviziTitolo": "Ce que j'organise",
+    "servizi": [
+      {
+        "titolo": "Fêtes privées",
+        "testo": "Soirées à thème, fêtes et événements personnalisés, pensés autour de vous.",
+        "etichetta": "À thème"
+      },
+      {
+        "titolo": "Réceptions",
+        "testo": "Restaurants, villas et lieux sélectionnés pour des banquets raffinés et savoureux.",
+        "etichetta": "Traiteur"
+      },
+      {
+        "titolo": "Musique",
+        "testo": "Animation avec musique et effets visuels. Découvrez toutes les idées !",
+        "etichetta": "Animation"
+      },
+      {
+        "titolo": "Design floral",
+        "testo": "La beauté d'une composition florale : couleurs, parfums et émotions.",
+        "etichetta": "Décoration"
+      }
+    ],
+    "finaleTitolo": "Chaque occasion mérite d'être unique",
+    "finaleTesto": "Racontez-moi votre idée : nous la transformerons en un événement mémorable.",
+    "banda": "/immagini/allestimento-evento.webp"
+  },
+  "es": {
+    "titolo": {
+      "prima": "Eventos",
+      "seconda": "inolvidables"
+    },
+    "testata": "/immagini/la-tensostruttura-con-lampadari-di-cristallo.webp",
+    "foto": "/immagini/candele-e-fiori-sui-tavoli.webp",
+    "introOcchiello": "Event planner",
+    "introTesto": "Como event planner diseño y coordino ceremonias de todo tipo, fiestas privadas, cumpleaños y celebraciones para ocasiones especiales. De los aniversarios a las cenas de gala, cuido cada detalle con el mismo amor que dedico a las bodas.",
+    "serviziOcchiello": "Servicios de eventos",
+    "serviziTitolo": "Lo que organizo",
+    "servizi": [
+      {
+        "titolo": "Fiestas privadas",
+        "testo": "Fiestas temáticas, celebraciones y eventos personalizados, pensados para vosotros.",
+        "etichetta": "Temáticas"
+      },
+      {
+        "titolo": "Recepciones",
+        "testo": "Restaurantes, villas y lugares seleccionados para banquetes refinados y deliciosos.",
+        "etichetta": "Catering"
+      },
+      {
+        "titolo": "Música",
+        "testo": "Animación con música y efectos visuales. ¡Descubre todas las ideas!",
+        "etichetta": "Entretenimiento"
+      },
+      {
+        "titolo": "Diseño floral",
+        "testo": "La belleza de una decoración floral: colores, aromas y emociones.",
+        "etichetta": "Ambientación"
+      }
+    ],
+    "finaleTitolo": "Cada ocasión merece ser única",
+    "finaleTesto": "Contadme vuestra idea: la convertiremos en un evento memorable.",
+    "banda": "/immagini/allestimento-evento.webp"
+  }
+}

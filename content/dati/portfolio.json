@@ -1,0 +1,38 @@
+{
+  "it": {
+    "titolo": {
+      "prima": "Real",
+      "seconda": "Wedding"
+    },
+    "testata": "/immagini/la-navata-sotto-il-pergolato-di-rose-rosse.webp",
+    "testo": "Scoprirai le emozioni che può dare un matrimonio organizzato a regola d'arte: la tranquillità di arrivare alla data fatidica, senza stress né ansie, con allestimenti personalizzati per un evento di nozze esclusivo. Buona visione.",
+    "banda": "/immagini/la-chiesa-e-le-palme-sotto-il-cielo-del-salento.webp"
+  },
+  "en": {
+    "titolo": {
+      "prima": "Real",
+      "seconda": "Weddings"
+    },
+    "testata": "/immagini/la-navata-sotto-il-pergolato-di-rose-rosse.webp",
+    "testo": "You will discover the emotions a perfectly organised wedding can bring: the peace of mind of reaching the big day without stress or worry, with bespoke styling for an exclusive wedding. Enjoy!",
+    "banda": "/immagini/la-chiesa-e-le-palme-sotto-il-cielo-del-salento.webp"
+  },
+  "fr": {
+    "titolo": {
+      "prima": "Real",
+      "seconda": "Weddings"
+    },
+    "testata": "/immagini/la-navata-sotto-il-pergolato-di-rose-rosse.webp",
+    "testo": "Vous découvrirez les émotions que peut offrir un mariage organisé dans les règles de l'art : la sérénité d'arriver au grand jour sans stress ni angoisse, avec des mises en scène personnalisées pour un mariage exclusif. Bonne visite !",
+    "banda": "/immagini/la-chiesa-e-le-palme-sotto-il-cielo-del-salento.webp"
+  },
+  "es": {
+    "titolo": {
+      "prima": "Real",
+      "seconda": "Weddings"
+    },
+    "testata": "/immagini/la-navata-sotto-il-pergolato-di-rose-rosse.webp",
+    "testo": "Descubriréis las emociones que puede regalar una boda organizada a la perfección: la tranquilidad de llegar al gran día sin estrés ni preocupaciones, con ambientaciones personalizadas para una boda exclusiva. ¡Disfrutad!",
+    "banda": "/immagini/la-chiesa-e-le-palme-sotto-il-cielo-del-salento.webp"
+  }
+}

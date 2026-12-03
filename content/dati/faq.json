@@ -1,0 +1,446 @@
+{
+  "it": {
+    "titolo": {
+      "prima": "Tutto quello che",
+      "seconda": "c'è da sapere"
+    },
+    "testata": "/immagini/la-sposa-sulla-scogliera.webp",
+    "introduzione": "Costi, tempistiche, destination wedding e celebrazioni: le risposte alle domande che gli sposi mi fanno più spesso.",
+    "altreDomande": "Hai altre domande?",
+    "domande": [
+      {
+        "gruppo": "costi",
+        "domanda": "Chi è Mary Longo e dove si trova?",
+        "risposta": "Mary Longo è una wedding & event planner e celebrante di matrimoni con sede a Lecce, in Puglia (Via Pistoia 8). Organizza eventi da 25 anni e matrimoni da 10, a Lecce, in tutto il Salento e nel resto della Puglia. Parla italiano, inglese e francese e lavora sia con coppie italiane sia con coppie che arrivano dall'estero."
+      },
+      {
+        "gruppo": "costi",
+        "domanda": "Quanto costa un wedding planner a Lecce?",
+        "risposta": "I miei servizi di wedding planning partono da circa 1.200 €; il compenso finale dipende dal tipo di servizio — dal coordinamento del giorno delle nozze all'organizzazione completa — e da numero di invitati, location e quanti fornitori coordino. Dopo un primo appuntamento gratuito preparo un preventivo personalizzato e trasparente, senza costi nascosti. I costi dei fornitori (location, catering, fiori, fotografo…) si pagano a parte."
+      },
+      {
+        "gruppo": "costi",
+        "domanda": "Che differenza c'è tra organizzazione completa, parziale e coordinamento del giorno?",
+        "risposta": "Con l'organizzazione completa vi seguo dalla prima idea: budget, location, fornitori, allestimenti, tempi e il giorno stesso. L'organizzazione parziale è per chi ha già scelto alcuni fornitori e ha bisogno di aiuto per il resto. Con il coordinamento del giorno subentro nelle ultime settimane, verifico ogni fornitore e dirigo la giornata, così voi pensate solo a goderla."
+      },
+      {
+        "gruppo": "costi",
+        "domanda": "Fiori e fornitori sono compresi nel tuo compenso?",
+        "risposta": "No: il mio compenso riguarda l'organizzazione, il coordinamento e il tempo che vi dedico. Location, catering, addobbi floreali, fotografo, musica e gli altri fornitori si pagano a parte. Li scegliamo insieme, confronto i preventivi e mi assicuro che ogni costo sia chiaro in anticipo."
+      },
+      {
+        "gruppo": "costi",
+        "domanda": "Quanto costa in tutto un matrimonio nel Salento?",
+        "risposta": "Dipende soprattutto da numero di invitati e location: un ricevimento al ristorante ha costi molto diversi da una masseria in esclusiva per tutto il weekend. Il catering si calcola di solito a persona; a questo si aggiungono fiori e allestimenti, foto e video, musica, abiti ed extra come trasporti e diritti SIAE. Nel primo incontro costruiamo insieme un budget realistico e vi aiuto a capire dove investire e dove risparmiare."
+      },
+      {
+        "gruppo": "estero",
+        "domanda": "In quali zone della Puglia organizzi matrimoni?",
+        "risposta": "Organizzo matrimoni ed eventi a Lecce, in tutto il Salento e nel resto della Puglia, oltre che in ambito nazionale. Collaboro con masserie, ville, dimore storiche e location sul mare in tutta la regione."
+      },
+      {
+        "gruppo": "estero",
+        "domanda": "Organizzi destination wedding per coppie dall'estero?",
+        "risposta": "Sì. Seguo coppie che vivono all'estero e desiderano sposarsi in Puglia, occupandomi di ogni fase a distanza: dalla scelta della location alle pratiche, fino al coordinamento del giorno. Ho organizzato anche matrimoni a distanza dagli Stati Uniti in pochi mesi."
+      },
+      {
+        "gruppo": "estero",
+        "domanda": "Possiamo organizzare tutto dall'estero senza venire in Italia?",
+        "risposta": "Sì. Ci incontriamo in videochiamata (anche in inglese o francese), vi invio proposte, preventivi e video delle location e mi occupo io di sopralluoghi e appuntamenti qui in Puglia. Un viaggio prima delle nozze è utile ma non indispensabile: una coppia dagli USA ha organizzato con me tutto il matrimonio a distanza in soli 4 mesi."
+      },
+      {
+        "gruppo": "estero",
+        "domanda": "Qual è l'aeroporto più vicino a Lecce e al Salento?",
+        "risposta": "L'aeroporto di Brindisi (BDS) dista circa 40 km da Lecce, più o meno 35-40 minuti di auto. L'aeroporto di Bari (BRI) è a circa due ore di auto e ha più collegamenti internazionali. Lecce ha anche una stazione ferroviaria collegata con Bari, Roma e Milano."
+      },
+      {
+        "gruppo": "estero",
+        "domanda": "Puoi organizzare esperienze salentine per i nostri ospiti?",
+        "risposta": "Sì, è una delle cose che amo di più. Per una coppia di Los Angeles ho allestito una vera piazza salentina — con l'autorizzazione del sindaco — con la pizzica e le bancarelle dei prodotti tipici, perché gli ospiti vivessero la nostra terra e non si limitassero a vederla. Cene di benvenuto, degustazioni e musica tradizionale possono far parte del vostro weekend di nozze."
+      },
+      {
+        "gruppo": "legale",
+        "domanda": "Sei anche celebrante? In quali lingue?",
+        "risposta": "Sì, sono celebrante di riti civili e simbolici. Celebro personalmente in italiano, inglese e francese; in spagnolo, russo e tedesco con collaboratrici. I riti simbolici includono rito della sabbia, della luce e tie-the-knot."
+      },
+      {
+        "gruppo": "legale",
+        "domanda": "Il rito simbolico ha valore legale?",
+        "risposta": "No. Il rito simbolico non ha effetti legali, ed è proprio per questo che può svolgersi ovunque — in spiaggia, in masseria, in giardino — ed essere completamente personalizzato. Molte coppie firmano la parte legale in Comune (in Italia o nel proprio Paese) e poi celebrano il rito simbolico con gli ospiti."
+      },
+      {
+        "gruppo": "legale",
+        "domanda": "Possiamo fare un matrimonio civile valido in masseria o sul mare?",
+        "risposta": "Solo se la location è stata individuata ufficialmente dal Comune come sede per la celebrazione dei matrimoni civili (il cosiddetto ufficio separato di stato civile). Alcune masserie e dimore storiche in Puglia lo sono; molte spiagge e giardini privati no. Lo verifico con il Comune prima della prenotazione e, dove non è possibile, abbiniamo un breve rito civile a un rito simbolico in location."
+      },
+      {
+        "gruppo": "legale",
+        "domanda": "Quali documenti servono agli stranieri per sposarsi in Italia?",
+        "risposta": "Ogni sposo deve presentare il nulla osta al matrimonio (o il documento equivalente rilasciato dal proprio Paese), un passaporto valido e, secondo il Paese, l'estratto di nascita con apostille e traduzione ufficiale in italiano. Ai cittadini statunitensi, per esempio, servono di solito l'Atto Notorio e la Dichiarazione Giurata; ai britannici il Certificate of No Impediment. I requisiti cambiano secondo nazionalità e Comune: li verifico con voi e con il Comune con largo anticipo."
+      },
+      {
+        "gruppo": "legale",
+        "domanda": "Organizzi matrimoni e unioni civili per coppie dello stesso sesso?",
+        "risposta": "Sì, perché l'amore è amore. In Italia le coppie dello stesso sesso possono costituire un'unione civile riconosciuta dalla legge (L. 76/2016) in Comune, e possono celebrare anche un rito simbolico dove desiderano. Mi occupo sia dell'organizzazione sia della cerimonia, con la stessa cura di ogni matrimonio."
+      },
+      {
+        "gruppo": "tempi",
+        "domanda": "Quanto tempo prima conviene contattarti?",
+        "risposta": "Idealmente da 12 a 18 mesi prima, soprattutto per le location più richieste e per i destination wedding. Sono comunque in grado di organizzare matrimoni in tempi più brevi, anche in pochi mesi, con lo stesso livello di cura."
+      },
+      {
+        "gruppo": "tempi",
+        "domanda": "Come si svolge il primo appuntamento?",
+        "risposta": "Il primo incontro è dedicato a conoscervi e ad ascoltare la vostra idea di matrimonio o evento. Da lì definiamo stile, budget indicativo e servizi, e preparo una proposta su misura. Potete richiederlo per telefono, WhatsApp o tramite il modulo di contatto."
+      },
+      {
+        "gruppo": "tempi",
+        "domanda": "Qual è il periodo migliore per sposarsi nel Salento?",
+        "risposta": "Maggio, giugno e settembre sono i mesi preferiti: giornate calde, serate più fresche e tramonti lunghi. Luglio e agosto sono perfetti per ricevimenti serali sul mare, ma sono caldi e molto richiesti, quindi location e alberghi vanno prenotati con largo anticipo. Fine settembre e inizio ottobre sono ideali per matrimoni più intimi, con prezzi più morbidi."
+      },
+      {
+        "gruppo": "tempi",
+        "domanda": "Cosa succede se piove il giorno del matrimonio?",
+        "risposta": "C'è sempre un piano B. Per cerimonie e ricevimenti all'aperto scelgo location con spazi coperti o predispongo per tempo una tensostruttura, e nell'ultima settimana controllo le previsioni con la location perché la decisione si prenda con calma e in tempo."
+      },
+      {
+        "gruppo": "tempi",
+        "domanda": "Ti occupi anche di eventi diversi dai matrimoni?",
+        "risposta": "Sì. Come event planner organizzo feste private, ricevimenti, compleanni, anniversari, serate di gala, manifestazioni e meeting aziendali, curando location, catering, musica e allestimenti floreali."
+      }
+    ]
+  },
+  "en": {
+    "titolo": {
+      "prima": "Everything",
+      "seconda": "you need to know"
+    },
+    "testata": "/immagini/la-sposa-sulla-scogliera.webp",
+    "introduzione": "Costs, timing, destination weddings and ceremonies: answers to the questions couples ask me most often.",
+    "altreDomande": "Still have questions?",
+    "domande": [
+      {
+        "gruppo": "costi",
+        "domanda": "Who is Mary Longo and where is she based?",
+        "risposta": "Mary Longo is a wedding and event planner and wedding celebrant based in Lecce, Puglia (Via Pistoia 8). She has been organising events for 25 years and weddings for 10, across Lecce, Salento and the rest of Puglia. She speaks Italian, English and French and works with Italian couples and with couples coming from abroad."
+      },
+      {
+        "gruppo": "costi",
+        "domanda": "How much does a wedding planner in Lecce cost?",
+        "risposta": "My wedding planning services start from around €1,200; the final fee depends on the type of service — from on-the-day coordination to full planning — and on the number of guests, the venue and how many suppliers I coordinate. After a free first meeting I prepare a personalised, transparent quote with no hidden costs. Supplier costs (venue, catering, flowers, photographer…) are paid separately."
+      },
+      {
+        "gruppo": "costi",
+        "domanda": "What is the difference between full planning, partial planning and on-the-day coordination?",
+        "risposta": "With full planning I follow you from the very first idea: budget, venue, suppliers, styling, timeline and the day itself. Partial planning is for couples who have already chosen some suppliers and need help with the rest. On-the-day coordination means I take over in the final weeks, check every supplier and run the day so that you can simply enjoy it."
+      },
+      {
+        "gruppo": "costi",
+        "domanda": "Are flowers and other suppliers included in your fee?",
+        "risposta": "No: my fee covers planning, coordination and the time I dedicate to you. Venue, catering, floral design, photographer, music and the other suppliers are paid separately. I select them with you, compare quotes and make sure every cost is clear in advance."
+      },
+      {
+        "gruppo": "costi",
+        "domanda": "How much does a wedding in Salento cost overall?",
+        "risposta": "It depends above all on the number of guests and on the venue: a reception in a restaurant costs very differently from an exclusive masseria booked for the whole weekend. Catering is usually priced per guest; on top of that come flowers and styling, photo and video, music, attire and extras such as transport and music rights. In the first meeting we build a realistic budget together and I help you decide where to invest and where to save."
+      },
+      {
+        "gruppo": "estero",
+        "domanda": "Which areas of Puglia do you organise weddings in?",
+        "risposta": "I organise weddings and events in Lecce, throughout Salento and the rest of Puglia, as well as across Italy. I work with masserie, villas, historic residences and seaside venues all over the region."
+      },
+      {
+        "gruppo": "estero",
+        "domanda": "Do you organise destination weddings for couples from abroad?",
+        "risposta": "Yes. I work with couples living abroad who wish to get married in Puglia, taking care of every stage remotely: from choosing the venue to the paperwork, right through to on-the-day coordination. I have even organised weddings remotely from the United States in just a few months."
+      },
+      {
+        "gruppo": "estero",
+        "domanda": "Can we plan everything from abroad without travelling to Italy?",
+        "risposta": "Yes. We meet by video call (in English or French too), I send you proposals, quotes and video tours of the venues, and I take care of site visits and appointments here in Puglia. A trip before the wedding is welcome but not essential: one couple from the USA planned their whole wedding with me remotely in just 4 months."
+      },
+      {
+        "gruppo": "estero",
+        "domanda": "Which airport is closest to Lecce and Salento?",
+        "risposta": "Brindisi Airport (BDS) is about 40 km from Lecce, roughly a 35–40 minute drive. Bari Airport (BRI) is about two hours by car and offers more international connections. Lecce also has a railway station linked to Bari, Rome and Milan."
+      },
+      {
+        "gruppo": "estero",
+        "domanda": "Can you create Salento experiences for our guests?",
+        "risposta": "Yes, it is one of the things I love most. For a couple from Los Angeles I set up a real Salento town square — with permission from the mayor — with pizzica dancing and stalls of local specialities, so that their guests could live our land and not just see it. Welcome dinners, tastings and traditional music can all be part of your wedding weekend."
+      },
+      {
+        "gruppo": "legale",
+        "domanda": "Are you also a celebrant? In which languages?",
+        "risposta": "Yes, I am a celebrant of civil and symbolic ceremonies. I personally officiate in Italian, English and French; in Spanish, Russian and German with trusted partners. Symbolic rites include the sand ceremony, the light ceremony and tie-the-knot."
+      },
+      {
+        "gruppo": "legale",
+        "domanda": "Is a symbolic ceremony legally valid?",
+        "risposta": "No. A symbolic ceremony has no legal effect, which is exactly why it can take place anywhere — on the beach, in a masseria, in a garden — and be fully personalised. Many couples sign the legal part at the town hall (in Italy or at home) and then celebrate the symbolic ceremony with their guests."
+      },
+      {
+        "gruppo": "legale",
+        "domanda": "Can we have a legally valid civil wedding in a masseria or by the sea?",
+        "risposta": "Only if the venue has been officially designated by the local town council as a place for civil weddings (a so-called separate registry office). Some masserie and historic residences in Puglia have this status; many beaches and private gardens do not. I check this with the town hall before you book, and where it is not possible we combine a short civil ceremony with a symbolic one at the venue."
+      },
+      {
+        "gruppo": "legale",
+        "domanda": "What documents do foreigners need to get married in Italy?",
+        "risposta": "Each spouse needs a declaration that there is no impediment to the marriage (the “nulla osta” or its equivalent issued by their country), a valid passport and, depending on the country, birth certificates with apostille and an official Italian translation. US citizens, for example, usually need an “Atto Notorio” and a “Dichiarazione Giurata”; British citizens a Certificate of No Impediment. Requirements change by nationality and town hall: I check them with you and with the town hall well in advance."
+      },
+      {
+        "gruppo": "legale",
+        "domanda": "Do you organise weddings and civil unions for same-sex couples?",
+        "risposta": "Yes — love is love. In Italy same-sex couples can enter a legally recognised civil union (Law 76/2016) at the town hall, and they can also celebrate a symbolic ceremony wherever they wish. I take care of both the organisation and the ceremony, with the same care as for every wedding."
+      },
+      {
+        "gruppo": "tempi",
+        "domanda": "How far in advance should we contact you?",
+        "risposta": "Ideally 12 to 18 months before, especially for the most sought-after venues and for destination weddings. That said, I can also organise weddings at shorter notice, even in just a few months, with the same level of care."
+      },
+      {
+        "gruppo": "tempi",
+        "domanda": "How does the first meeting work?",
+        "risposta": "The first meeting is all about getting to know you and listening to your idea of a wedding or event. From there we define the style, an indicative budget and the services, and I prepare a tailor-made proposal. You can book it by phone, WhatsApp or through the contact form."
+      },
+      {
+        "gruppo": "tempi",
+        "domanda": "What is the best time of year to get married in Salento?",
+        "risposta": "May, June and September are the favourite months: warm days, cooler evenings and long sunsets. July and August are perfect for evening receptions by the sea but are hot and very busy, so venues and hotels must be booked well ahead. Late September and early October are lovely for more intimate weddings, with milder prices."
+      },
+      {
+        "gruppo": "tempi",
+        "domanda": "What happens if it rains on our wedding day?",
+        "risposta": "There is always a plan B. For outdoor ceremonies and receptions I choose venues with covered spaces or prepare a marquee in advance, and in the last week I monitor the forecast with the venue so that the decision is taken calmly and in time."
+      },
+      {
+        "gruppo": "tempi",
+        "domanda": "Do you also organise events other than weddings?",
+        "risposta": "Yes. As an event planner I organise private parties, receptions, birthdays, anniversaries, gala evenings, shows and corporate meetings, taking care of venue, catering, music and floral styling."
+      }
+    ]
+  },
+  "fr": {
+    "titolo": {
+      "prima": "Tout ce qu'il faut",
+      "seconda": "savoir"
+    },
+    "testata": "/immagini/la-sposa-sulla-scogliera.webp",
+    "introduzione": "Coûts, délais, destination weddings et cérémonies : les réponses aux questions que les futurs mariés me posent le plus souvent.",
+    "altreDomande": "D'autres questions ?",
+    "domande": [
+      {
+        "gruppo": "costi",
+        "domanda": "Qui est Mary Longo et où est-elle basée ?",
+        "risposta": "Mary Longo est wedding & event planner et officiante de mariages, basée à Lecce dans les Pouilles (Via Pistoia 8). Elle organise des événements depuis 25 ans et des mariages depuis 10 ans, à Lecce, dans tout le Salento et le reste des Pouilles. Elle parle italien, anglais et français et travaille avec des couples italiens comme avec des couples venant de l'étranger."
+      },
+      {
+        "gruppo": "costi",
+        "domanda": "Combien coûte une wedding planner à Lecce ?",
+        "risposta": "Mes services de wedding planning commencent à environ 1 200 € ; le tarif final dépend du type de service — de la coordination le jour J à l'organisation complète — ainsi que du nombre d'invités, du lieu et du nombre de prestataires que je coordonne. Après un premier rendez-vous gratuit, je prépare un devis personnalisé et transparent, sans frais cachés. Les prestataires (lieu, traiteur, fleurs, photographe…) sont réglés à part."
+      },
+      {
+        "gruppo": "costi",
+        "domanda": "Quelle différence entre organisation complète, partielle et coordination du jour J ?",
+        "risposta": "Avec l'organisation complète, je vous accompagne dès la première idée : budget, lieu, prestataires, décoration, planning et le jour même. L'organisation partielle s'adresse aux couples qui ont déjà choisi certains prestataires. Avec la coordination du jour J, je prends le relais dans les dernières semaines, je vérifie chaque prestataire et je dirige la journée pour que vous puissiez simplement en profiter."
+      },
+      {
+        "gruppo": "costi",
+        "domanda": "Les fleurs et les prestataires sont-ils inclus dans vos honoraires ?",
+        "risposta": "Non : mes honoraires couvrent l'organisation, la coordination et le temps que je vous consacre. Lieu, traiteur, fleurs, photographe, musique et autres prestataires sont réglés à part. Je les sélectionne avec vous, je compare les devis et je veille à ce que chaque coût soit clair à l'avance."
+      },
+      {
+        "gruppo": "costi",
+        "domanda": "Combien coûte au total un mariage dans le Salento ?",
+        "risposta": "Cela dépend surtout du nombre d'invités et du lieu : une réception au restaurant n'a pas le même coût qu'une masseria privatisée tout le week-end. Le traiteur est généralement calculé par personne ; s'y ajoutent fleurs et décoration, photo et vidéo, musique, tenues et extras comme les transports et les droits musicaux (SIAE). Lors du premier rendez-vous, nous construisons ensemble un budget réaliste."
+      },
+      {
+        "gruppo": "estero",
+        "domanda": "Dans quelles régions des Pouilles organisez-vous des mariages ?",
+        "risposta": "J'organise des mariages et des événements à Lecce, dans tout le Salento et le reste des Pouilles, ainsi que dans toute l'Italie. Je collabore avec des masserie, des villas, des demeures historiques et des lieux en bord de mer dans toute la région."
+      },
+      {
+        "gruppo": "estero",
+        "domanda": "Organisez-vous des destination weddings pour des couples venant de l'étranger ?",
+        "risposta": "Oui. J'accompagne des couples vivant à l'étranger qui souhaitent se marier dans les Pouilles, en m'occupant de chaque étape à distance : du choix du lieu aux démarches, jusqu'à la coordination du jour J. J'ai même organisé des mariages à distance depuis les États-Unis en quelques mois."
+      },
+      {
+        "gruppo": "estero",
+        "domanda": "Pouvons-nous tout organiser depuis l'étranger sans venir en Italie ?",
+        "risposta": "Oui. Nous nous retrouvons en visioconférence (en français ou en anglais), je vous envoie propositions, devis et visites vidéo des lieux, et je m'occupe des repérages et des rendez-vous ici dans les Pouilles. Un voyage avant le mariage est utile mais pas indispensable : un couple venu des États-Unis a tout organisé avec moi à distance en seulement 4 mois."
+      },
+      {
+        "gruppo": "estero",
+        "domanda": "Quel est l'aéroport le plus proche de Lecce et du Salento ?",
+        "risposta": "L'aéroport de Brindisi (BDS) se trouve à environ 40 km de Lecce, soit 35 à 40 minutes de route. L'aéroport de Bari (BRI) est à environ deux heures de voiture et propose davantage de liaisons internationales. Lecce dispose aussi d'une gare reliée à Bari, Rome et Milan."
+      },
+      {
+        "gruppo": "estero",
+        "domanda": "Pouvez-vous organiser des expériences salentines pour nos invités ?",
+        "risposta": "Oui, c'est ce que je préfère. Pour un couple de Los Angeles, j'ai installé une véritable place du Salento — avec l'autorisation du maire — avec la pizzica et des stands de produits typiques, pour que les invités vivent notre terre et ne se contentent pas de la voir. Dîners de bienvenue, dégustations et musique traditionnelle peuvent faire partie de votre week-end de mariage."
+      },
+      {
+        "gruppo": "legale",
+        "domanda": "Êtes-vous aussi officiante ? En quelles langues ?",
+        "risposta": "Oui, je suis officiante de cérémonies civiles et symboliques. J'officie personnellement en italien, anglais et français ; en espagnol, russe et allemand avec des collaboratrices. Les rites symboliques comprennent la cérémonie du sable, de la lumière et le tie-the-knot."
+      },
+      {
+        "gruppo": "legale",
+        "domanda": "La cérémonie symbolique a-t-elle une valeur légale ?",
+        "risposta": "Non. La cérémonie symbolique n'a pas d'effet légal, et c'est justement pour cela qu'elle peut avoir lieu n'importe où — sur la plage, dans une masseria, dans un jardin — et être entièrement personnalisée. Beaucoup de couples signent la partie légale en mairie (en Italie ou dans leur pays) puis célèbrent la cérémonie symbolique avec leurs invités."
+      },
+      {
+        "gruppo": "legale",
+        "domanda": "Pouvons-nous nous marier civilement en masseria ou au bord de la mer ?",
+        "risposta": "Seulement si le lieu a été officiellement désigné par la commune pour la célébration des mariages civils (un bureau d'état civil détaché). Certaines masserie et demeures historiques des Pouilles le sont ; beaucoup de plages et de jardins privés non. Je le vérifie avec la mairie avant la réservation et, sinon, nous associons une courte cérémonie civile à une cérémonie symbolique sur place."
+      },
+      {
+        "gruppo": "legale",
+        "domanda": "Quels documents faut-il aux étrangers pour se marier en Italie ?",
+        "risposta": "Chaque époux doit présenter une déclaration d'absence d'empêchement au mariage (le « nulla osta » ou l'équivalent délivré par son pays), un passeport valide et, selon le pays, un acte de naissance apostillé avec traduction officielle en italien. Les citoyens américains ont par exemple besoin d'un « Atto Notorio » et d'une « Dichiarazione Giurata », les Britanniques d'un Certificate of No Impediment. Les exigences varient selon la nationalité et la commune : je les vérifie avec vous bien à l'avance."
+      },
+      {
+        "gruppo": "legale",
+        "domanda": "Organisez-vous des mariages et unions civiles pour les couples de même sexe ?",
+        "risposta": "Oui, car l'amour est l'amour. En Italie, les couples de même sexe peuvent conclure une union civile reconnue par la loi (loi 76/2016) en mairie, et célébrer aussi une cérémonie symbolique où ils le souhaitent. Je m'occupe de l'organisation comme de la cérémonie, avec le même soin que pour chaque mariage."
+      },
+      {
+        "gruppo": "tempi",
+        "domanda": "Combien de temps à l'avance faut-il vous contacter ?",
+        "risposta": "Idéalement 12 à 18 mois avant, surtout pour les lieux les plus demandés et pour les destination weddings. Je suis toutefois en mesure d'organiser des mariages dans des délais plus courts, même en quelques mois, avec le même soin."
+      },
+      {
+        "gruppo": "tempi",
+        "domanda": "Comment se déroule le premier rendez-vous ?",
+        "risposta": "Le premier rendez-vous est consacré à faire votre connaissance et à écouter votre idée du mariage ou de l'événement. À partir de là, nous définissons le style, un budget indicatif et les services, et je prépare une proposition sur mesure. Vous pouvez le demander par téléphone, WhatsApp ou via le formulaire de contact."
+      },
+      {
+        "gruppo": "tempi",
+        "domanda": "Quelle est la meilleure période pour se marier dans le Salento ?",
+        "risposta": "Mai, juin et septembre sont les mois préférés : journées chaudes, soirées plus fraîches et longs couchers de soleil. Juillet et août sont parfaits pour des réceptions du soir au bord de la mer, mais il fait chaud et la demande est forte : lieux et hôtels se réservent longtemps à l'avance. Fin septembre et début octobre conviennent aux mariages plus intimes, avec des prix plus doux."
+      },
+      {
+        "gruppo": "tempi",
+        "domanda": "Que se passe-t-il s'il pleut le jour du mariage ?",
+        "risposta": "Il y a toujours un plan B. Pour les cérémonies et réceptions en plein air, je choisis des lieux avec des espaces couverts ou je prévois une structure, et la dernière semaine je surveille la météo avec le lieu pour décider sereinement et à temps."
+      },
+      {
+        "gruppo": "tempi",
+        "domanda": "Organisez-vous aussi d'autres événements que des mariages ?",
+        "risposta": "Oui. En tant qu'event planner, j'organise des fêtes privées, des réceptions, des anniversaires, des anniversaires de mariage, des soirées de gala, des manifestations et des réunions d'entreprise, en m'occupant du lieu, du traiteur, de la musique et des compositions florales."
+      }
+    ]
+  },
+  "es": {
+    "titolo": {
+      "prima": "Todo lo que",
+      "seconda": "hay que saber"
+    },
+    "testata": "/immagini/la-sposa-sulla-scogliera.webp",
+    "introduzione": "Costes, plazos, destination weddings y ceremonias: las respuestas a las preguntas que más me hacen los novios.",
+    "altreDomande": "¿Tienes más preguntas?",
+    "domande": [
+      {
+        "gruppo": "costi",
+        "domanda": "¿Quién es Mary Longo y dónde está?",
+        "risposta": "Mary Longo es wedding & event planner y oficiante de bodas con sede en Lecce, Apulia (Via Pistoia 8). Organiza eventos desde hace 25 años y bodas desde hace 10, en Lecce, en todo el Salento y en el resto de Apulia. Habla italiano, inglés y francés y trabaja tanto con parejas italianas como con parejas que llegan del extranjero."
+      },
+      {
+        "gruppo": "costi",
+        "domanda": "¿Cuánto cuesta una wedding planner en Lecce?",
+        "risposta": "Mis servicios de wedding planning parten de unos 1.200 €; la tarifa final depende del tipo de servicio — desde la coordinación del día de la boda hasta la organización completa — y del número de invitados, el lugar y cuántos proveedores coordino. Tras una primera cita gratuita preparo un presupuesto personalizado y transparente, sin costes ocultos. Los proveedores (lugar, catering, flores, fotógrafo…) se pagan aparte."
+      },
+      {
+        "gruppo": "costi",
+        "domanda": "¿Qué diferencia hay entre organización completa, parcial y coordinación del día?",
+        "risposta": "Con la organización completa os acompaño desde la primera idea: presupuesto, lugar, proveedores, decoración, cronograma y el propio día. La organización parcial es para quien ya ha elegido algunos proveedores y necesita ayuda con el resto. Con la coordinación del día tomo el relevo en las últimas semanas, verifico cada proveedor y dirijo la jornada para que vosotros solo la disfrutéis."
+      },
+      {
+        "gruppo": "costi",
+        "domanda": "¿Las flores y los proveedores están incluidos en tus honorarios?",
+        "risposta": "No: mis honorarios cubren la organización, la coordinación y el tiempo que os dedico. Lugar, catering, flores, fotógrafo, música y los demás proveedores se pagan aparte. Los elegimos juntos, comparo los presupuestos y me aseguro de que cada coste quede claro de antemano."
+      },
+      {
+        "gruppo": "costi",
+        "domanda": "¿Cuánto cuesta en total una boda en el Salento?",
+        "risposta": "Depende sobre todo del número de invitados y del lugar: un banquete en un restaurante cuesta muy distinto que una masseria en exclusiva todo el fin de semana. El catering suele calcularse por persona; a eso se suman flores y decoración, foto y vídeo, música, vestidos y extras como transportes y derechos musicales (SIAE). En la primera cita construimos juntos un presupuesto realista."
+      },
+      {
+        "gruppo": "estero",
+        "domanda": "¿En qué zonas de Apulia organizas bodas?",
+        "risposta": "Organizo bodas y eventos en Lecce, en todo el Salento y en el resto de Apulia, además de en toda Italia. Colaboro con masserie, villas, residencias históricas y lugares junto al mar en toda la región."
+      },
+      {
+        "gruppo": "estero",
+        "domanda": "¿Organizas destination weddings para parejas del extranjero?",
+        "risposta": "Sí. Acompaño a parejas que viven en el extranjero y desean casarse en Apulia, ocupándome de cada fase a distancia: desde la elección del lugar hasta los trámites y la coordinación del día. Incluso he organizado bodas a distancia desde Estados Unidos en pocos meses."
+      },
+      {
+        "gruppo": "estero",
+        "domanda": "¿Podemos organizarlo todo desde el extranjero sin viajar a Italia?",
+        "risposta": "Sí. Nos reunimos por videollamada (también en inglés o francés), os envío propuestas, presupuestos y vídeos de los lugares, y me ocupo yo de las visitas y citas aquí en Apulia. Un viaje antes de la boda es útil pero no imprescindible: una pareja de EE. UU. organizó conmigo toda su boda a distancia en solo 4 meses."
+      },
+      {
+        "gruppo": "estero",
+        "domanda": "¿Cuál es el aeropuerto más cercano a Lecce y al Salento?",
+        "risposta": "El aeropuerto de Brindisi (BDS) está a unos 40 km de Lecce, unos 35-40 minutos en coche. El aeropuerto de Bari (BRI) está a unas dos horas en coche y tiene más conexiones internacionales. Lecce cuenta también con estación de tren conectada con Bari, Roma y Milán."
+      },
+      {
+        "gruppo": "estero",
+        "domanda": "¿Puedes organizar experiencias salentinas para nuestros invitados?",
+        "risposta": "Sí, es lo que más me gusta. Para una pareja de Los Ángeles preparé una auténtica plaza salentina — con permiso del alcalde — con pizzica y puestos de productos típicos, para que los invitados vivieran nuestra tierra y no solo la vieran. Cenas de bienvenida, catas y música tradicional pueden formar parte de vuestro fin de semana de boda."
+      },
+      {
+        "gruppo": "legale",
+        "domanda": "¿Eres también oficiante? ¿En qué idiomas?",
+        "risposta": "Sí, soy oficiante de ceremonias civiles y simbólicas. Oficio personalmente en italiano, inglés y francés; en español, ruso y alemán con colaboradoras. Los ritos simbólicos incluyen la ceremonia de la arena, de la luz y el tie-the-knot."
+      },
+      {
+        "gruppo": "legale",
+        "domanda": "¿La ceremonia simbólica tiene validez legal?",
+        "risposta": "No. La ceremonia simbólica no tiene efectos legales, y precisamente por eso puede celebrarse en cualquier lugar — en la playa, en una masseria, en un jardín — y personalizarse por completo. Muchas parejas firman la parte legal en el ayuntamiento (en Italia o en su país) y luego celebran la ceremonia simbólica con sus invitados."
+      },
+      {
+        "gruppo": "legale",
+        "domanda": "¿Podemos tener una boda civil válida en una masseria o junto al mar?",
+        "risposta": "Solo si el ayuntamiento ha designado oficialmente el lugar como sede para celebrar matrimonios civiles (una oficina de registro civil separada). Algunas masserie y residencias históricas de Apulia lo son; muchas playas y jardines privados no. Lo compruebo con el ayuntamiento antes de reservar y, si no es posible, combinamos una breve ceremonia civil con una simbólica en el lugar."
+      },
+      {
+        "gruppo": "legale",
+        "domanda": "¿Qué documentos necesitan los extranjeros para casarse en Italia?",
+        "risposta": "Cada contrayente necesita una declaración de que no existen impedimentos para el matrimonio (el «nulla osta» o el documento equivalente de su país), un pasaporte válido y, según el país, el acta de nacimiento apostillada con traducción oficial al italiano. Los ciudadanos estadounidenses, por ejemplo, suelen necesitar un «Atto Notorio» y una «Dichiarazione Giurata»; los británicos, un Certificate of No Impediment. Los requisitos cambian según la nacionalidad y el ayuntamiento: los compruebo con vosotros con mucha antelación."
+      },
+      {
+        "gruppo": "legale",
+        "domanda": "¿Organizas bodas y uniones civiles para parejas del mismo sexo?",
+        "risposta": "Sí, porque el amor es amor. En Italia las parejas del mismo sexo pueden constituir una unión civil reconocida por la ley (Ley 76/2016) en el ayuntamiento, y también celebrar una ceremonia simbólica donde deseen. Me ocupo tanto de la organización como de la ceremonia, con el mismo cuidado que en cada boda."
+      },
+      {
+        "gruppo": "tempi",
+        "domanda": "¿Con cuánta antelación conviene contactarte?",
+        "risposta": "Lo ideal es entre 12 y 18 meses antes, sobre todo para los lugares más solicitados y para los destination weddings. Aun así, puedo organizar bodas en plazos más cortos, incluso en pocos meses, con el mismo nivel de cuidado."
+      },
+      {
+        "gruppo": "tempi",
+        "domanda": "¿Cómo es la primera cita?",
+        "risposta": "El primer encuentro está dedicado a conoceros y a escuchar vuestra idea de boda o evento. A partir de ahí definimos el estilo, un presupuesto orientativo y los servicios, y preparo una propuesta a medida. Podéis pedirla por teléfono, WhatsApp o mediante el formulario de contacto."
+      },
+      {
+        "gruppo": "tempi",
+        "domanda": "¿Cuál es la mejor época para casarse en el Salento?",
+        "risposta": "Mayo, junio y septiembre son los meses preferidos: días cálidos, noches más frescas y atardeceres largos. Julio y agosto son perfectos para banquetes nocturnos junto al mar, pero hace calor y hay mucha demanda, así que lugares y hoteles deben reservarse con mucha antelación. Finales de septiembre y principios de octubre son ideales para bodas más íntimas, con precios más suaves."
+      },
+      {
+        "gruppo": "tempi",
+        "domanda": "¿Qué pasa si llueve el día de la boda?",
+        "risposta": "Siempre hay un plan B. Para ceremonias y banquetes al aire libre elijo lugares con espacios cubiertos o preparo con tiempo una carpa, y la última semana sigo la previsión con el lugar para decidir con calma y a tiempo."
+      },
+      {
+        "gruppo": "tempi",
+        "domanda": "¿Organizas también eventos distintos de las bodas?",
+        "risposta": "Sí. Como event planner organizo fiestas privadas, recepciones, cumpleaños, aniversarios, cenas de gala, espectáculos y reuniones de empresa, cuidando el lugar, el catering, la música y la decoración floral."
+      }
+    ]
+  }
+}

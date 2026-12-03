@@ -1,0 +1,214 @@
+{
+  "it": {
+    "titolo": {
+      "prima": "Il matrimonio",
+      "seconda": "dei vostri sogni"
+    },
+    "testata": "/immagini/una-corsa-tra-il-grano-al-tramonto.webp",
+    "foto": "/immagini/gli-sposi-nella-grotta-illuminata-della-cava.webp",
+    "esperienzaOcchiello": "10 anni di esperienza",
+    "esperienzaTesto": "Con dieci anni di impegno e passione, sono una wedding planner altamente specializzata: un servizio che comprende tutte le forniture e le scadenze — addobbi floreali, oggettistica, menù, intrattenimento, parrucchiere, sartoria, servizi fotografici e riprese video.",
+    "serviziOcchiello": "Servizi wedding",
+    "servizi": [
+      {
+        "titolo": "Wedding",
+        "testo": "Consulenza a 360°: location, decorazioni, allestimenti, menù, intrattenimento, bomboniere, catering.",
+        "etichetta": "Full planning"
+      },
+      {
+        "titolo": "Celebrazioni",
+        "testo": "Celebrante di riti civili in italiano, inglese e francese; spagnolo, russo e tedesco con collaboratrici.",
+        "etichetta": "Multilingua"
+      },
+      {
+        "titolo": "Destination Wedding",
+        "testo": "Organizzazione completa per chi arriva dall'estero e sceglie la Puglia per il proprio sì.",
+        "etichetta": "Dall'estero"
+      },
+      {
+        "titolo": "Dettagli di stile",
+        "testo": "Musica, servizi fotografici, riprese video, sartoria e parrucchiere: un servizio a regola d'arte.",
+        "etichetta": "Su misura"
+      }
+    ],
+    "schede": [
+      {
+        "titolo": "Un matrimonio da sogno",
+        "sottotitolo": "Consulenza a 360°",
+        "voci": "Location e allestimenti\nDecorazioni e addobbi floreali\nMenù e catering\nMusica e intrattenimento\nBomboniere e oggettistica\nFoto, video, sartoria e parrucchiere"
+      },
+      {
+        "titolo": "Una celebrazione da sogno",
+        "sottotitolo": "Celebrante multilingua",
+        "voci": "Riti civili e simbolici\nIn italiano, inglese e francese\nSpagnolo, russo e tedesco con collaboratrici\nRito della sabbia e della luce\nTie-the-knot"
+      },
+      {
+        "titolo": "Una destinazione da sogno",
+        "sottotitolo": "Destination wedding",
+        "voci": "Per chi arriva dall'estero\nScelta della location in Puglia\nPratiche e documenti\nOrganizzazione a distanza\nCoordinamento del giorno"
+      }
+    ],
+    "finaleTitolo": "Scopri le proposte esclusive",
+    "finaleTesto": "Location di nozze, banchetti e allestimenti personalizzati per rendere il vostro matrimonio magnifico.",
+    "banda": "/immagini/in-auto-verso-la-chiesa.webp"
+  },
+  "en": {
+    "titolo": {
+      "prima": "Your",
+      "seconda": "dream wedding"
+    },
+    "testata": "/immagini/una-corsa-tra-il-grano-al-tramonto.webp",
+    "foto": "/immagini/gli-sposi-nella-grotta-illuminata-della-cava.webp",
+    "esperienzaOcchiello": "10 years of experience",
+    "esperienzaTesto": "With ten years of commitment and passion, I am a highly specialised wedding planner: a service that covers every supplier and every deadline — floral decorations, décor, menus, entertainment, hair styling, tailoring, photography and videography.",
+    "serviziOcchiello": "Wedding services",
+    "servizi": [
+      {
+        "titolo": "Wedding",
+        "testo": "360° consultancy: venue, decorations, styling, menu, entertainment, wedding favours, catering.",
+        "etichetta": "Full planning"
+      },
+      {
+        "titolo": "Ceremonies",
+        "testo": "Civil ceremony celebrant in Italian, English and French; Spanish, Russian and German with trusted partners.",
+        "etichetta": "Multilingual"
+      },
+      {
+        "titolo": "Destination Wedding",
+        "testo": "Complete planning for couples coming from abroad who choose Puglia to say “I do”.",
+        "etichetta": "From abroad"
+      },
+      {
+        "titolo": "Style details",
+        "testo": "Music, photography, videography, tailoring and hair styling: a flawless service.",
+        "etichetta": "Bespoke"
+      }
+    ],
+    "schede": [
+      {
+        "titolo": "A dream wedding",
+        "sottotitolo": "360° consultancy",
+        "voci": "Venue & styling\nDecorations & floral design\nMenu & catering\nMusic & entertainment\nWedding favours & details\nPhoto, video, tailoring & hair"
+      },
+      {
+        "titolo": "A dream ceremony",
+        "sottotitolo": "Multilingual celebrant",
+        "voci": "Civil & symbolic ceremonies\nIn Italian, English and French\nSpanish, Russian and German with trusted partners\nSand and light ceremonies\nTie-the-knot"
+      },
+      {
+        "titolo": "A dream destination",
+        "sottotitolo": "Destination wedding",
+        "voci": "For couples coming from abroad\nChoosing your venue in Puglia\nPaperwork & documents\nPlanning from a distance\nOn-the-day coordination"
+      }
+    ],
+    "finaleTitolo": "Discover the exclusive proposals",
+    "finaleTesto": "Wedding venues, banquets and bespoke styling to make your wedding magnificent.",
+    "banda": "/immagini/in-auto-verso-la-chiesa.webp"
+  },
+  "fr": {
+    "titolo": {
+      "prima": "Le mariage",
+      "seconda": "de vos rêves"
+    },
+    "testata": "/immagini/una-corsa-tra-il-grano-al-tramonto.webp",
+    "foto": "/immagini/gli-sposi-nella-grotta-illuminata-della-cava.webp",
+    "esperienzaOcchiello": "10 ans d'expérience",
+    "esperienzaTesto": "Forte de dix ans d'engagement et de passion, je suis une wedding planner hautement spécialisée : un service qui comprend tous les fournisseurs et toutes les échéances — décorations florales, objets, menus, animation, coiffure, couture, photographie et vidéo.",
+    "serviziOcchiello": "Services mariage",
+    "servizi": [
+      {
+        "titolo": "Mariage",
+        "testo": "Un accompagnement à 360° : lieu, décoration, mise en scène, menu, animation, dragées, traiteur.",
+        "etichetta": "Organisation complète"
+      },
+      {
+        "titolo": "Cérémonies",
+        "testo": "Officiante de cérémonies civiles en italien, anglais et français ; espagnol, russe et allemand avec des collaboratrices.",
+        "etichetta": "Multilingue"
+      },
+      {
+        "titolo": "Destination Wedding",
+        "testo": "Une organisation complète pour les couples venant de l'étranger qui choisissent les Pouilles pour se dire « oui ».",
+        "etichetta": "Depuis l'étranger"
+      },
+      {
+        "titolo": "Détails de style",
+        "testo": "Musique, photographie, vidéo, couture et coiffure : un service dans les règles de l'art.",
+        "etichetta": "Sur mesure"
+      }
+    ],
+    "schede": [
+      {
+        "titolo": "Un mariage de rêve",
+        "sottotitolo": "Accompagnement à 360°",
+        "voci": "Lieu & mise en scène\nDécoration & compositions florales\nMenu & traiteur\nMusique & animation\nDragées & objets souvenirs\nPhoto, vidéo, couture & coiffure"
+      },
+      {
+        "titolo": "Une cérémonie de rêve",
+        "sottotitolo": "Officiante multilingue",
+        "voci": "Cérémonies civiles et symboliques\nEn italien, anglais et français\nEspagnol, russe et allemand avec des collaboratrices\nCérémonie du sable et de la lumière\nTie-the-knot"
+      },
+      {
+        "titolo": "Une destination de rêve",
+        "sottotitolo": "Destination wedding",
+        "voci": "Pour les couples venant de l'étranger\nChoix du lieu dans les Pouilles\nDémarches & documents\nOrganisation à distance\nCoordination le jour J"
+      }
+    ],
+    "finaleTitolo": "Découvrez les propositions exclusives",
+    "finaleTesto": "Lieux de réception, banquets et mises en scène personnalisées pour rendre votre mariage magnifique.",
+    "banda": "/immagini/in-auto-verso-la-chiesa.webp"
+  },
+  "es": {
+    "titolo": {
+      "prima": "La boda",
+      "seconda": "de vuestros sueños"
+    },
+    "testata": "/immagini/una-corsa-tra-il-grano-al-tramonto.webp",
+    "foto": "/immagini/gli-sposi-nella-grotta-illuminata-della-cava.webp",
+    "esperienzaOcchiello": "10 años de experiencia",
+    "esperienzaTesto": "Con diez años de compromiso y pasión, soy una wedding planner altamente especializada: un servicio que incluye todos los proveedores y plazos — arreglos florales, objetos decorativos, menús, entretenimiento, peluquería, costura, fotografía y vídeo.",
+    "serviziOcchiello": "Servicios de boda",
+    "servizi": [
+      {
+        "titolo": "Boda",
+        "testo": "Asesoramiento integral: lugar, decoración, ambientación, menú, entretenimiento, detalles para los invitados, catering.",
+        "etichetta": "Organización completa"
+      },
+      {
+        "titolo": "Ceremonias",
+        "testo": "Oficiante de ceremonias civiles en italiano, inglés y francés; español, ruso y alemán con colaboradoras.",
+        "etichetta": "Multilingüe"
+      },
+      {
+        "titolo": "Destination Wedding",
+        "testo": "Organización completa para quienes llegan del extranjero y eligen Apulia para darse el “sí, quiero”.",
+        "etichetta": "Desde el extranjero"
+      },
+      {
+        "titolo": "Detalles de estilo",
+        "testo": "Música, fotografía, vídeo, costura y peluquería: un servicio impecable.",
+        "etichetta": "A medida"
+      }
+    ],
+    "schede": [
+      {
+        "titolo": "Una boda de ensueño",
+        "sottotitolo": "Asesoramiento integral",
+        "voci": "Lugar y ambientación\nDecoración y arreglos florales\nMenú y catering\nMúsica y entretenimiento\nDetalles y recuerdos para invitados\nFoto, vídeo, costura y peluquería"
+      },
+      {
+        "titolo": "Una ceremonia de ensueño",
+        "sottotitolo": "Oficiante multilingüe",
+        "voci": "Ceremonias civiles y simbólicas\nEn italiano, inglés y francés\nEspañol, ruso y alemán con colaboradoras\nCeremonia de la arena y de la luz\nTie-the-knot"
+      },
+      {
+        "titolo": "Un destino de ensueño",
+        "sottotitolo": "Destination wedding",
+        "voci": "Para parejas que llegan del extranjero\nElección del lugar en Apulia\nTrámites y documentos\nOrganización a distancia\nCoordinación del día"
+      }
+    ],
+    "finaleTitolo": "Descubrid las propuestas exclusivas",
+    "finaleTesto": "Lugares para bodas, banquetes y ambientaciones personalizadas para que vuestra boda sea magnífica.",
+    "banda": "/immagini/in-auto-verso-la-chiesa.webp"
+  }
+}

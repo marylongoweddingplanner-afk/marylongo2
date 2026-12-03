@@ -1,0 +1,50 @@
+{
+  "it": {
+    "titolo": {
+      "prima": "Guide per",
+      "seconda": "sposarsi in Puglia"
+    },
+    "testata": "/immagini/gli-sposi-al-tramonto-tra-i-vigneti.webp",
+    "introduzione": "Le risposte alle domande che gli sposi mi fanno più spesso, raccolte in dieci anni di matrimoni a Lecce e nel Salento: costi, documenti, cerimonie, stagioni e location.",
+    "homeTitolo": "Prima di iniziare: le guide",
+    "banda": "/immagini/la-chiesa-e-le-palme-sotto-il-cielo-del-salento.webp",
+    "seoTitolo": "Guide per sposarsi in Puglia e nel Salento | Mary Longo Wedding Planner",
+    "seoDescrizione": "Costi, documenti per stranieri, rito simbolico e civile, periodo migliore e location: le guide di Mary Longo, wedding planner a Lecce, per organizzare il matrimonio in Puglia."
+  },
+  "en": {
+    "titolo": {
+      "prima": "Guides to",
+      "seconda": "marrying in Puglia"
+    },
+    "testata": "/immagini/gli-sposi-al-tramonto-tra-i-vigneti.webp",
+    "introduzione": "Answers to the questions couples ask me most often, gathered in ten years of weddings in Lecce and Salento: costs, paperwork, ceremonies, seasons and venues.",
+    "homeTitolo": "Before you start: the guides",
+    "banda": "/immagini/la-chiesa-e-le-palme-sotto-il-cielo-del-salento.webp",
+    "seoTitolo": "Guides to getting married in Puglia and Salento | Mary Longo Wedding Planner",
+    "seoDescrizione": "Costs, legal requirements for foreigners, symbolic and civil ceremonies, the best season and venues: Mary Longo's guides to planning your wedding in Puglia and Salento."
+  },
+  "fr": {
+    "titolo": {
+      "prima": "Guides pour",
+      "seconda": "se marier dans les Pouilles"
+    },
+    "testata": "/immagini/gli-sposi-al-tramonto-tra-i-vigneti.webp",
+    "introduzione": "Les réponses aux questions que les couples me posent le plus souvent, réunies en dix ans de mariages à Lecce et dans le Salento : coûts, démarches, cérémonies, saisons et lieux.",
+    "homeTitolo": "Avant de commencer : les guides",
+    "banda": "/immagini/la-chiesa-e-le-palme-sotto-il-cielo-del-salento.webp",
+    "seoTitolo": "Guides pour se marier dans les Pouilles et le Salento | Mary Longo Wedding Planner",
+    "seoDescrizione": "Coûts, documents pour les étrangers, cérémonie symbolique et civile, meilleure saison et lieux : les guides de Mary Longo pour organiser votre mariage dans les Pouilles."
+  },
+  "es": {
+    "titolo": {
+      "prima": "Guías para",
+      "seconda": "casarse en Apulia"
+    },
+    "testata": "/immagini/gli-sposi-al-tramonto-tra-i-vigneti.webp",
+    "introduzione": "Las respuestas a las preguntas que más me hacen los novios, reunidas en diez años de bodas en Lecce y el Salento: costes, trámites, ceremonias, estaciones y lugares.",
+    "homeTitolo": "Antes de empezar: las guías",
+    "banda": "/immagini/la-chiesa-e-le-palme-sotto-il-cielo-del-salento.webp",
+    "seoTitolo": "Guías para casarse en Apulia y el Salento | Mary Longo Wedding Planner",
+    "seoDescrizione": "Costes, documentos para extranjeros, ceremonia simbólica y civil, mejor época y lugares: las guías de Mary Longo para organizar vuestra boda en Apulia."
+  }
+}

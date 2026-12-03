@@ -1,8 +1,20 @@
 [build]
   publish = "site"
+  # genera le 92 pagine e le immagini dai contenuti in content/ (anche dopo ogni salvataggio dal pannello /admin)
   command = "node build.js"
+
+[build.environment]
+  # sharp (immagini) e i moduli del build richiedono un Node recente
+  NODE_VERSION = "22"
 
 [[headers]]
   for = "/assets/*"
   [headers.values]
     Cache-Control = "public, max-age=604800"
+
+# il pannello deve caricare sempre la configurazione aggiornata
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    Cache-Control = "no-cache"
+    X-Robots-Tag = "noindex, nofollow"

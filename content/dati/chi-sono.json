@@ -1,0 +1,78 @@
+{
+  "it": {
+    "titolo": {
+      "prima": "Una passione romantica,",
+      "seconda": "diventata professione"
+    },
+    "testata": "/immagini/un-abbraccio-tra-fichi-dindia-e-muretti-a-secco.webp",
+    "ritratto": "/immagini/mary-longo-ritratto.webp",
+    "occhiello": "La mia storia",
+    "paragrafo1": "Porto la mia passione romantica nell'organizzazione delle nozze e degli eventi creati su misura. Ogni coppia è unica: il mio compito è ascoltare e dare forma al vostro racconto.",
+    "paragrafo2": "Svolgo l'attività di organizzazione eventi e party da 25 anni. Da 10 anni sono wedding planner e celebrante di riti civili a Lecce.",
+    "paragrafo3": "Vi seguo in ogni fase — dalle idee al fatidico scambio degli anelli — con dedizione e amore, senza stress né ansie.",
+    "anniEventi": 25,
+    "anniEventiTesto": "anni di eventi",
+    "anniMatrimoni": 10,
+    "anniMatrimoniTesto": "anni di matrimoni",
+    "lingue": 3,
+    "lingueTesto": "lingue per la vostra cerimonia",
+    "banda": "/immagini/la-chiesa-e-le-palme-sotto-il-cielo-del-salento.webp"
+  },
+  "en": {
+    "titolo": {
+      "prima": "A romantic passion,",
+      "seconda": "turned into a profession"
+    },
+    "testata": "/immagini/un-abbraccio-tra-fichi-dindia-e-muretti-a-secco.webp",
+    "ritratto": "/immagini/mary-longo-ritratto.webp",
+    "occhiello": "My story",
+    "paragrafo1": "I bring my romantic passion to planning weddings and bespoke events. Every couple is unique: my role is to listen and give shape to your story.",
+    "paragrafo2": "I have been organising events and parties for 25 years. For the past 10 years I have been a wedding planner and civil ceremony celebrant in Lecce.",
+    "paragrafo3": "I guide you through every stage — from the first ideas to the long-awaited exchange of rings — with dedication and love, free of stress and worry.",
+    "anniEventi": 25,
+    "anniEventiTesto": "years of events",
+    "anniMatrimoni": 10,
+    "anniMatrimoniTesto": "years of weddings",
+    "lingue": 3,
+    "lingueTesto": "languages for your ceremony",
+    "banda": "/immagini/la-chiesa-e-le-palme-sotto-il-cielo-del-salento.webp"
+  },
+  "fr": {
+    "titolo": {
+      "prima": "Une passion romantique,",
+      "seconda": "devenue profession"
+    },
+    "testata": "/immagini/un-abbraccio-tra-fichi-dindia-e-muretti-a-secco.webp",
+    "ritratto": "/immagini/mary-longo-ritratto.webp",
+    "occhiello": "Mon histoire",
+    "paragrafo1": "J'apporte ma passion romantique à l'organisation de mariages et d'événements sur mesure. Chaque couple est unique : mon rôle est d'écouter et de donner forme à votre histoire.",
+    "paragrafo2": "J'organise des événements et des fêtes depuis 25 ans. Depuis 10 ans, je suis wedding planner et officiante de cérémonies civiles à Lecce.",
+    "paragrafo3": "Je vous accompagne à chaque étape — des premières idées jusqu'au tant attendu échange des alliances — avec dévouement et amour, sans stress ni angoisse.",
+    "anniEventi": 25,
+    "anniEventiTesto": "ans d'événements",
+    "anniMatrimoni": 10,
+    "anniMatrimoniTesto": "ans de mariages",
+    "lingue": 3,
+    "lingueTesto": "langues pour votre cérémonie",
+    "banda": "/immagini/la-chiesa-e-le-palme-sotto-il-cielo-del-salento.webp"
+  },
+  "es": {
+    "titolo": {
+      "prima": "Una pasión romántica,",
+      "seconda": "convertida en profesión"
+    },
+    "testata": "/immagini/un-abbraccio-tra-fichi-dindia-e-muretti-a-secco.webp",
+    "ritratto": "/immagini/mary-longo-ritratto.webp",
+    "occhiello": "Mi historia",
+    "paragrafo1": "Llevo mi pasión romántica a la organización de bodas y eventos a medida. Cada pareja es única: mi trabajo es escuchar y dar forma a vuestra historia.",
+    "paragrafo2": "Me dedico a la organización de eventos y fiestas desde hace 25 años. Desde hace 10 años soy wedding planner y oficiante de ceremonias civiles en Lecce.",
+    "paragrafo3": "Os acompaño en cada etapa — desde las primeras ideas hasta el esperado intercambio de anillos — con dedicación y amor, sin estrés ni preocupaciones.",
+    "anniEventi": 25,
+    "anniEventiTesto": "años de eventos",
+    "anniMatrimoni": 10,
+    "anniMatrimoniTesto": "años de bodas",
+    "lingue": 3,
+    "lingueTesto": "idiomas para vuestra ceremonia",
+    "banda": "/immagini/la-chiesa-e-le-palme-sotto-il-cielo-del-salento.webp"
+  }
+}

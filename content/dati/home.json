@@ -1,0 +1,246 @@
+{
+  "it": {
+    "heroOcchiello": "Wedding planner a Lecce e nel Salento · Puglia",
+    "heroTitolo": "Il matrimonio dei vostri sogni",
+    "heroSottotitolo": "Raccontatemi il vostro sogno: lo realizzeremo insieme, con dedizione e amore per il dettaglio.",
+    "heroImmagine": "/immagini/fiori-del-ricevimento.webp",
+    "benvenutoOcchiello": "Benvenuti",
+    "benvenutoTesto": "Wedding & event planner e celebrante di riti simbolici a Lecce. Organizzo matrimoni, destination wedding ed eventi su misura in Puglia e nel Salento.",
+    "colonne": [
+      {
+        "titolo": "Real Wedding",
+        "testo": "Scoprirai le emozioni che può dare un matrimonio organizzato a regola d'arte: la tranquillità di arrivare alla data fatidica, senza stress né ansie.",
+        "pulsante": "Guarda i miei lavori"
+      },
+      {
+        "titolo": "Wedding",
+        "testo": "Consulenza a 360°: location, decorazioni, allestimenti, menù, intrattenimento, bomboniere, catering.",
+        "pulsante": "Servizi wedding"
+      },
+      {
+        "titolo": "Eventi",
+        "testo": "Feste private, ricevimenti, anniversari e serate di gala: curo ogni dettaglio con lo stesso amore che dedico ai matrimoni.",
+        "pulsante": "Servizi eventi"
+      }
+    ],
+    "ultimiOcchiello": "Appena sposati",
+    "ultimiTitolo": "I miei ultimi matrimoni",
+    "ultimiTesto": "Due storie diversissime, raccontate nei loro momenti più belli: un matrimonio intimo tra le rose di una masseria e un sì tradizionale in una chiesa barocca, seguito da una notte di luci.",
+    "citazioneOcchiello": "Il vostro sogno",
+    "citazioneTitolo": "La vostra wedding planner",
+    "citazioneTesto": "“Ogni coppia è unica: il mio compito è ascoltare e dare forma al vostro racconto.”",
+    "citazioneImmagine": "/immagini/fiori-bianchi-al-portale-della-chiesa.webp",
+    "chiSonoFoto": "/immagini/mary-longo-ritratto.webp",
+    "chiSonoFotoPiccola": "/immagini/fiori-bianchi-al-portale-della-chiesa.webp",
+    "chiSonoPulsante": "Scopri chi sono",
+    "portfolioOcchiello": "Portfolio",
+    "portfolioTitolo": "I miei ultimi lavori",
+    "serviziOcchiello": "Servizi",
+    "serviziTitolo": "Tutto ciò che serve",
+    "eventiImmagine": "/immagini/la-cerimonia-sul-mare-tra-le-palme.webp",
+    "instagramOcchiello": "Seguimi su Instagram",
+    "instagram": [
+      {
+        "src": "/immagini/le-damigelle-in-rosa-cipria.webp"
+      },
+      {
+        "src": "/immagini/la-chiesa-e-le-palme-sotto-il-cielo-del-salento.webp"
+      },
+      {
+        "src": "/immagini/il-paggetto-apre-il-corteo.webp"
+      },
+      {
+        "src": "/immagini/la-torre-costiera-e-lerba-dorata.webp"
+      },
+      {
+        "src": "/immagini/la-scritta-love-tra-le-candele.webp"
+      },
+      {
+        "src": "/immagini/fronte-contro-fronte-con-il-mare-alle-spalle.webp"
+      }
+    ]
+  },
+  "en": {
+    "heroOcchiello": "Wedding planner in Lecce & Salento · Puglia",
+    "heroTitolo": "Your dream wedding",
+    "heroSottotitolo": "Tell me about your dream: we will make it come true together, with dedication and love for every detail.",
+    "heroImmagine": "/immagini/fiori-del-ricevimento.webp",
+    "benvenutoOcchiello": "Welcome",
+    "benvenutoTesto": "Wedding & event planner and celebrant of symbolic ceremonies in Lecce. I organise weddings, destination weddings and bespoke events in Puglia and Salento.",
+    "colonne": [
+      {
+        "titolo": "Real Wedding",
+        "testo": "Discover the emotions a perfectly organised wedding can bring: the peace of mind of reaching the big day without stress or worry.",
+        "pulsante": "See my work"
+      },
+      {
+        "titolo": "Weddings",
+        "testo": "360° consultancy: venue, decorations, styling, menu, entertainment, wedding favours and catering.",
+        "pulsante": "Wedding services"
+      },
+      {
+        "titolo": "Events",
+        "testo": "Private parties, receptions, anniversaries and gala evenings: I take care of every detail with the same love I devote to weddings.",
+        "pulsante": "Event services"
+      }
+    ],
+    "ultimiOcchiello": "Just married",
+    "ultimiTitolo": "My latest weddings",
+    "ultimiTesto": "Two very different stories, told through their most beautiful moments: an intimate wedding among the roses of a masseria and a traditional “I do” in a Baroque church, followed by a night of lights.",
+    "citazioneOcchiello": "Your dream",
+    "citazioneTitolo": "Your wedding planner",
+    "citazioneTesto": "“Every couple is unique: my role is to listen and give shape to your story.”",
+    "citazioneImmagine": "/immagini/fiori-bianchi-al-portale-della-chiesa.webp",
+    "chiSonoFoto": "/immagini/mary-longo-ritratto.webp",
+    "chiSonoFotoPiccola": "/immagini/fiori-bianchi-al-portale-della-chiesa.webp",
+    "chiSonoPulsante": "More about me",
+    "portfolioOcchiello": "Portfolio",
+    "portfolioTitolo": "My latest work",
+    "serviziOcchiello": "Services",
+    "serviziTitolo": "Everything you need",
+    "eventiImmagine": "/immagini/la-cerimonia-sul-mare-tra-le-palme.webp",
+    "instagramOcchiello": "Follow me on Instagram",
+    "instagram": [
+      {
+        "src": "/immagini/le-damigelle-in-rosa-cipria.webp"
+      },
+      {
+        "src": "/immagini/la-chiesa-e-le-palme-sotto-il-cielo-del-salento.webp"
+      },
+      {
+        "src": "/immagini/il-paggetto-apre-il-corteo.webp"
+      },
+      {
+        "src": "/immagini/la-torre-costiera-e-lerba-dorata.webp"
+      },
+      {
+        "src": "/immagini/la-scritta-love-tra-le-candele.webp"
+      },
+      {
+        "src": "/immagini/fronte-contro-fronte-con-il-mare-alle-spalle.webp"
+      }
+    ]
+  },
+  "fr": {
+    "heroOcchiello": "Wedding planner à Lecce et dans le Salento · Pouilles",
+    "heroTitolo": "Le mariage de vos rêves",
+    "heroSottotitolo": "Racontez-moi votre rêve : nous le réaliserons ensemble, avec dévouement et amour du détail.",
+    "heroImmagine": "/immagini/fiori-del-ricevimento.webp",
+    "benvenutoOcchiello": "Bienvenue",
+    "benvenutoTesto": "Wedding & event planner et officiante de cérémonies symboliques à Lecce. J'organise des mariages, des destination weddings et des événements sur mesure dans les Pouilles et le Salento.",
+    "colonne": [
+      {
+        "titolo": "Real Wedding",
+        "testo": "Découvrez les émotions que peut offrir un mariage organisé dans les règles de l'art : la sérénité d'arriver au grand jour sans stress ni angoisse.",
+        "pulsante": "Voir mes réalisations"
+      },
+      {
+        "titolo": "Mariages",
+        "testo": "Un accompagnement à 360° : lieu, décoration, mise en scène, menu, animation, dragées et traiteur.",
+        "pulsante": "Services mariage"
+      },
+      {
+        "titolo": "Événements",
+        "testo": "Fêtes privées, réceptions, anniversaires de mariage et soirées de gala : je soigne chaque détail avec le même amour que je consacre aux mariages.",
+        "pulsante": "Services événements"
+      }
+    ],
+    "ultimiOcchiello": "Tout juste mariés",
+    "ultimiTitolo": "Mes derniers mariages",
+    "ultimiTesto": "Deux histoires très différentes, racontées à travers leurs plus beaux moments : un mariage intime parmi les roses d'une masseria et un « oui » traditionnel dans une église baroque, suivi d'une nuit de lumières.",
+    "citazioneOcchiello": "Votre rêve",
+    "citazioneTitolo": "Votre wedding planner",
+    "citazioneTesto": "« Chaque couple est unique : mon rôle est d'écouter et de donner forme à votre histoire. »",
+    "citazioneImmagine": "/immagini/fiori-bianchi-al-portale-della-chiesa.webp",
+    "chiSonoFoto": "/immagini/mary-longo-ritratto.webp",
+    "chiSonoFotoPiccola": "/immagini/fiori-bianchi-al-portale-della-chiesa.webp",
+    "chiSonoPulsante": "En savoir plus",
+    "portfolioOcchiello": "Portfolio",
+    "portfolioTitolo": "Mes dernières réalisations",
+    "serviziOcchiello": "Services",
+    "serviziTitolo": "Tout ce qu'il vous faut",
+    "eventiImmagine": "/immagini/la-cerimonia-sul-mare-tra-le-palme.webp",
+    "instagramOcchiello": "Suivez-moi sur Instagram",
+    "instagram": [
+      {
+        "src": "/immagini/le-damigelle-in-rosa-cipria.webp"
+      },
+      {
+        "src": "/immagini/la-chiesa-e-le-palme-sotto-il-cielo-del-salento.webp"
+      },
+      {
+        "src": "/immagini/il-paggetto-apre-il-corteo.webp"
+      },
+      {
+        "src": "/immagini/la-torre-costiera-e-lerba-dorata.webp"
+      },
+      {
+        "src": "/immagini/la-scritta-love-tra-le-candele.webp"
+      },
+      {
+        "src": "/immagini/fronte-contro-fronte-con-il-mare-alle-spalle.webp"
+      }
+    ]
+  },
+  "es": {
+    "heroOcchiello": "Wedding planner en Lecce y el Salento · Apulia",
+    "heroTitolo": "La boda de vuestros sueños",
+    "heroSottotitolo": "Contadme vuestro sueño: lo haremos realidad juntos, con dedicación y amor por cada detalle.",
+    "heroImmagine": "/immagini/fiori-del-ricevimento.webp",
+    "benvenutoOcchiello": "Bienvenidos",
+    "benvenutoTesto": "Wedding & event planner y oficiante de ceremonias simbólicas en Lecce. Organizo bodas, destination weddings y eventos a medida en Apulia y el Salento.",
+    "colonne": [
+      {
+        "titolo": "Real Wedding",
+        "testo": "Descubrid las emociones que puede regalar una boda organizada a la perfección: la tranquilidad de llegar al gran día sin estrés ni preocupaciones.",
+        "pulsante": "Ver mis trabajos"
+      },
+      {
+        "titolo": "Bodas",
+        "testo": "Asesoramiento integral: lugar, decoración, ambientación, menú, entretenimiento, detalles para los invitados y catering.",
+        "pulsante": "Servicios de boda"
+      },
+      {
+        "titolo": "Eventos",
+        "testo": "Fiestas privadas, recepciones, aniversarios y cenas de gala: cuido cada detalle con el mismo amor que dedico a las bodas.",
+        "pulsante": "Servicios de eventos"
+      }
+    ],
+    "ultimiOcchiello": "Recién casados",
+    "ultimiTitolo": "Mis últimas bodas",
+    "ultimiTesto": "Dos historias muy distintas, contadas en sus momentos más bonitos: una boda íntima entre las rosas de una masseria y un «sí» tradicional en una iglesia barroca, seguido de una noche de luces.",
+    "citazioneOcchiello": "Vuestro sueño",
+    "citazioneTitolo": "Vuestra wedding planner",
+    "citazioneTesto": "“Cada pareja es única: mi trabajo es escuchar y dar forma a vuestra historia.”",
+    "citazioneImmagine": "/immagini/fiori-bianchi-al-portale-della-chiesa.webp",
+    "chiSonoFoto": "/immagini/mary-longo-ritratto.webp",
+    "chiSonoFotoPiccola": "/immagini/fiori-bianchi-al-portale-della-chiesa.webp",
+    "chiSonoPulsante": "Conóceme",
+    "portfolioOcchiello": "Portfolio",
+    "portfolioTitolo": "Mis últimos trabajos",
+    "serviziOcchiello": "Servicios",
+    "serviziTitolo": "Todo lo que necesitáis",
+    "eventiImmagine": "/immagini/la-cerimonia-sul-mare-tra-le-palme.webp",
+    "instagramOcchiello": "Sígueme en Instagram",
+    "instagram": [
+      {
+        "src": "/immagini/le-damigelle-in-rosa-cipria.webp"
+      },
+      {
+        "src": "/immagini/la-chiesa-e-le-palme-sotto-il-cielo-del-salento.webp"
+      },
+      {
+        "src": "/immagini/il-paggetto-apre-il-corteo.webp"
+      },
+      {
+        "src": "/immagini/la-torre-costiera-e-lerba-dorata.webp"
+      },
+      {
+        "src": "/immagini/la-scritta-love-tra-le-candele.webp"
+      },
+      {
+        "src": "/immagini/fronte-contro-fronte-con-il-mare-alle-spalle.webp"
+      }
+    ]
+  }
+}

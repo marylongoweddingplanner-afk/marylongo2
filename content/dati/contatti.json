@@ -1,0 +1,42 @@
+{
+  "it": {
+    "titolo": {
+      "prima": "Raccontatemi",
+      "seconda": "il vostro sogno"
+    },
+    "testata": "/immagini/fiori-del-ricevimento.webp",
+    "occhiello": "Restiamo in contatto",
+    "testo": "Lo realizzeremo insieme, con dedizione e amore per il dettaglio.",
+    "vieni": "Vieni a trovarmi"
+  },
+  "en": {
+    "titolo": {
+      "prima": "Tell me",
+      "seconda": "about your dream"
+    },
+    "testata": "/immagini/fiori-del-ricevimento.webp",
+    "occhiello": "Let's keep in touch",
+    "testo": "We will make it come true together, with dedication and love for every detail.",
+    "vieni": "Come and meet me"
+  },
+  "fr": {
+    "titolo": {
+      "prima": "Racontez-moi",
+      "seconda": "votre rêve"
+    },
+    "testata": "/immagini/fiori-del-ricevimento.webp",
+    "occhiello": "Restons en contact",
+    "testo": "Nous le réaliserons ensemble, avec dévouement et amour du détail.",
+    "vieni": "Venez me rencontrer"
+  },
+  "es": {
+    "titolo": {
+      "prima": "Contadme",
+      "seconda": "vuestro sueño"
+    },
+    "testata": "/immagini/fiori-del-ricevimento.webp",
+    "occhiello": "Sigamos en contacto",
+    "testo": "Lo haremos realidad juntos, con dedicación y amor por cada detalle.",
+    "vieni": "Ven a conocerme"
+  }
+}
