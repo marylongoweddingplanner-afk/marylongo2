@@ -199,6 +199,16 @@ const config = {
   collections: [matrimoni, guide, dati],
 };
 
+/* i campi da tradurre sono obbligatori solo in italiano: Mary può salvare anche senza traduzioni
+   (dove una lingua è vuota il sito mostra il testo italiano, vedi lib/contenuti.js) */
+const soloItaliano = (fields) => {
+  for (const f of fields || []) {
+    if (f.i18n === true && f.required !== false) f.required = ["it"];
+    soloItaliano(f.fields);
+  }
+};
+for (const c of config.collections) { soloItaliano(c.fields); for (const file of c.files || []) soloItaliano(file.fields); }
+
 let out = yaml.safeDump(config, { lineWidth: -1, noRefs: true, quotingType: '"' });
 const comment = (find, text) => { out = out.replace(find, text + "\n" + find); };
 comment("backend:", `# Pannello contenuti del sito di Mary Longo Wedding Planner (Sveltia CMS, compatibile Decap).

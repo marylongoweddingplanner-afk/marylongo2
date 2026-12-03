@@ -75,6 +75,8 @@ collections:
         widget: string
         i18n: true
         hint: 'Breve ed evocativo, con il tipo di location o il luogo. Es. Nozze in masseria'
+        required:
+          - it
       - label: Numero nell'indirizzo
         name: numero
         widget: hidden
@@ -85,6 +87,8 @@ collections:
         widget: text
         i18n: true
         hint: 'Due o tre frasi: chi erano gli sposi, dove, cosa hai creato. Compare sotto il titolo e su Google.'
+        required:
+          - it
       - label: Luogo
         name: luogo
         widget: string
@@ -234,6 +238,8 @@ collections:
             widget: string
             i18n: true
             hint: 'Es. Fotografia, Fiori, Location'
+            required:
+              - it
           - label: Nome
             name: nome
             widget: string
@@ -281,6 +287,8 @@ collections:
         widget: string
         i18n: true
         hint: Meglio come una domanda o una risposta. Es. Quanto costa sposarsi in Puglia
+        required:
+          - it
       - label: Indirizzo della pagina
         name: indirizzo
         widget: string
@@ -292,11 +300,15 @@ collections:
         widget: text
         i18n: true
         hint: Una frase di circa 150 caratteri.
+        required:
+          - it
       - label: In breve
         name: inBreve
         widget: text
         i18n: true
         hint: 'La risposta in 3 o 4 frasi, nel riquadro rosa in cima. Per il grassetto scrivi le parole tra due asterischi, es. **maggio e settembre**.'
+        required:
+          - it
       - label: Foto
         name: foto
         widget: image
@@ -349,6 +361,8 @@ collections:
         widget: markdown
         i18n: true
         hint: Usa i titoli (H2) per le domande. Per le tabelle e i link usa i pulsanti dell'editor.
+        required:
+          - it
   # ---------------------------------------------------------------- TESTI E DATI DEL SITO
   - name: dati
     label: Testi e dati del sito
@@ -366,18 +380,21 @@ collections:
             hint: 'È il titolo che legge Google: tieni dentro le parole wedding planner, Lecce e Salento. Es. Wedding planner a Lecce e nel Salento · Puglia'
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: Titolo grande sulla foto
             name: heroTitolo
             hint: Es. Il matrimonio dei vostri sogni
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: Frase sotto il titolo
             name: heroSottotitolo
             widget: text
             i18n: true
-            required: true
+            required:
+              - it
           - label: Foto grande in alto
             name: heroImmagine
             hint: 'Orizzontale e luminosa: è la prima cosa che si vede del sito. Se la togli, il sito usa un''altra foto al suo posto.'
@@ -389,13 +406,15 @@ collections:
             hint: Es. Benvenuti
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Benvenuto: testo di presentazione'
             name: benvenutoTesto
             hint: Due righe su chi sei e dove lavori.
             widget: text
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Le tre colonne (Real Wedding, Wedding, Eventi)'
             name: colonne
             hint: 'Sono sempre tre: ogni colonna porta alla sua pagina.'
@@ -410,50 +429,59 @@ collections:
                 name: titolo
                 widget: string
                 i18n: true
-                required: true
+                required:
+                  - it
               - label: Testo
                 name: testo
                 widget: text
                 i18n: true
-                required: true
+                required:
+                  - it
               - label: Testo del pulsante
                 name: pulsante
                 widget: string
                 i18n: true
-                required: true
+                required:
+                  - it
           - label: 'Ultimi matrimoni: scritta piccola'
             name: ultimiOcchiello
             hint: Es. Appena sposati
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Ultimi matrimoni: titolo'
             name: ultimiTitolo
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Ultimi matrimoni: introduzione'
             name: ultimiTesto
             hint: I matrimoni mostrati qui sono quelli con la spunta Novità nella sezione Matrimoni.
             widget: text
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Citazione: scritta piccola'
             name: citazioneOcchiello
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Citazione: titolo'
             name: citazioneTitolo
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Citazione: testo'
             name: citazioneTesto
             hint: 'Le virgolette scrivile tu, es. “Ogni coppia è unica...”'
             widget: text
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Citazione: foto di sfondo'
             name: citazioneImmagine
             hint: 'Se la togli, il sito usa un''altra foto al suo posto.'
@@ -476,28 +504,33 @@ collections:
             name: chiSonoPulsante
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Portfolio: scritta piccola'
             name: portfolioOcchiello
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Portfolio: titolo'
             name: portfolioTitolo
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Servizi: scritta piccola'
             name: serviziOcchiello
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Servizi: titolo'
             name: serviziTitolo
             hint: Le tre schede dei servizi si modificano in Wedding e servizi.
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Fascia Eventi: foto di sfondo'
             name: eventiImmagine
             hint: 'Il testo della fascia si modifica nella pagina Eventi (titolo e testo finali). Se la togli, il sito usa un''altra foto al suo posto.'
@@ -508,7 +541,8 @@ collections:
             name: instagramOcchiello
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Instagram: le sei foto'
             name: instagram
             hint: 'Sei foto quadrate o quasi: cliccandole si apre il tuo profilo Instagram.'
@@ -538,11 +572,15 @@ collections:
                 name: prima
                 widget: string
                 i18n: true
+                required:
+                  - it
               - label: Seconda riga (in corsivo)
                 name: seconda
                 widget: string
                 i18n: true
                 required: false
+            required:
+              - it
           - label: Foto in alto
             name: testata
             hint: 'Se la togli, il sito usa un''altra foto al suo posto.'
@@ -560,22 +598,26 @@ collections:
             hint: Es. La mia storia
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: Primo paragrafo
             name: paragrafo1
             widget: text
             i18n: true
-            required: true
+            required:
+              - it
           - label: Secondo paragrafo
             name: paragrafo2
             widget: text
             i18n: true
-            required: true
+            required:
+              - it
           - label: Terzo paragrafo
             name: paragrafo3
             widget: text
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Numero: anni di eventi'
             name: anniEventi
             hint: 'Compare grande, con la scritta qui sotto. Es. 25'
@@ -589,7 +631,8 @@ collections:
             hint: Es. anni di eventi
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Numero: anni di matrimoni'
             name: anniMatrimoni
             hint: Es. 10
@@ -602,7 +645,8 @@ collections:
             name: anniMatrimoniTesto
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Numero: lingue'
             name: lingue
             hint: Es. 3
@@ -615,7 +659,8 @@ collections:
             name: lingueTesto
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: Foto della fascia finale
             name: banda
             hint: 'Se la togli, il sito usa un''altra foto al suo posto.'
@@ -638,11 +683,15 @@ collections:
                 name: prima
                 widget: string
                 i18n: true
+                required:
+                  - it
               - label: Seconda riga (in corsivo)
                 name: seconda
                 widget: string
                 i18n: true
                 required: false
+            required:
+              - it
           - label: Foto in alto
             name: testata
             hint: 'Se la togli, il sito usa un''altra foto al suo posto.'
@@ -660,17 +709,20 @@ collections:
             hint: Es. 10 anni di esperienza
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: Testo di presentazione
             name: esperienzaTesto
             widget: text
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Servizi: scritta piccola'
             name: serviziOcchiello
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: I quattro servizi
             name: servizi
             widget: list
@@ -684,18 +736,21 @@ collections:
                 name: titolo
                 widget: string
                 i18n: true
-                required: true
+                required:
+                  - it
               - label: Testo
                 name: testo
                 widget: text
                 i18n: true
-                required: true
+                required:
+                  - it
               - label: Etichetta piccola
                 name: etichetta
                 hint: Es. Full planning
                 widget: string
                 i18n: true
-                required: true
+                required:
+                  - it
           - label: Le tre schede dei servizi (anche in home)
             name: schede
             widget: list
@@ -709,27 +764,33 @@ collections:
                 name: titolo
                 widget: string
                 i18n: true
-                required: true
+                required:
+                  - it
               - label: Sottotitolo
                 name: sottotitolo
                 widget: string
                 i18n: true
-                required: true
+                required:
+                  - it
               - label: Voci dell'elenco (una per riga)
                 name: voci
                 widget: text
                 i18n: true
                 hint: 'Scrivi una voce per riga, andando a capo. Es. Menù e catering'
+                required:
+                  - it
           - label: 'Fascia finale: titolo'
             name: finaleTitolo
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Fascia finale: testo'
             name: finaleTesto
             widget: text
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Fascia finale: foto di sfondo'
             name: banda
             hint: 'Se la togli, il sito usa un''altra foto al suo posto.'
@@ -751,11 +812,15 @@ collections:
                 name: prima
                 widget: string
                 i18n: true
+                required:
+                  - it
               - label: Seconda riga (in corsivo)
                 name: seconda
                 widget: string
                 i18n: true
                 required: false
+            required:
+              - it
           - label: Foto in alto
             name: testata
             hint: 'Se la togli, il sito usa un''altra foto al suo posto.'
@@ -772,22 +837,26 @@ collections:
             name: introOcchiello
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: Testo di presentazione
             name: introTesto
             widget: text
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Servizi: scritta piccola'
             name: serviziOcchiello
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Servizi: titolo'
             name: serviziTitolo
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: I quattro servizi
             name: servizi
             widget: list
@@ -801,27 +870,32 @@ collections:
                 name: titolo
                 widget: string
                 i18n: true
-                required: true
+                required:
+                  - it
               - label: Testo
                 name: testo
                 widget: text
                 i18n: true
-                required: true
+                required:
+                  - it
               - label: Etichetta piccola
                 name: etichetta
                 widget: string
                 i18n: true
-                required: true
+                required:
+                  - it
           - label: Titolo della fascia (qui e in home)
             name: finaleTitolo
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: Testo della fascia (qui e in home)
             name: finaleTesto
             widget: text
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Fascia finale: foto di sfondo'
             name: banda
             hint: 'Se la togli, il sito usa un''altra foto al suo posto.'
@@ -843,11 +917,15 @@ collections:
                 name: prima
                 widget: string
                 i18n: true
+                required:
+                  - it
               - label: Seconda riga (in corsivo)
                 name: seconda
                 widget: string
                 i18n: true
                 required: false
+            required:
+              - it
           - label: Foto in alto
             name: testata
             hint: 'Se la togli, il sito usa un''altra foto al suo posto.'
@@ -858,7 +936,8 @@ collections:
             name: testo
             widget: text
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Fascia finale: foto di sfondo'
             name: banda
             hint: 'Se la togli, il sito usa un''altra foto al suo posto.'
@@ -880,11 +959,15 @@ collections:
                 name: prima
                 widget: string
                 i18n: true
+                required:
+                  - it
               - label: Seconda riga (in corsivo)
                 name: seconda
                 widget: string
                 i18n: true
                 required: false
+            required:
+              - it
           - label: Foto in alto
             name: testata
             hint: 'Se la togli, il sito usa un''altra foto al suo posto.'
@@ -895,13 +978,15 @@ collections:
             name: introduzione
             widget: text
             i18n: true
-            required: true
+            required:
+              - it
           - label: Frase in fondo alla pagina
             name: altreDomande
             hint: Es. Hai altre domande?
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: Domande
             name: domande
             hint: 'Puoi aggiungere, togliere e riordinare le domande. Se la risposta è vuota la domanda non compare.'
@@ -929,6 +1014,8 @@ collections:
                 name: domanda
                 widget: string
                 i18n: true
+                required:
+                  - it
               - label: Risposta
                 name: risposta
                 widget: text
@@ -945,12 +1032,14 @@ collections:
             name: occhiello
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: Titolo
             name: titolo
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: Recensioni
             name: recensioni
             hint: 'Ne servono tre: in home se ne vedono tre affiancate.'
@@ -966,11 +1055,15 @@ collections:
                 name: testo
                 widget: text
                 i18n: true
+                required:
+                  - it
               - label: Chi l'ha scritta
                 name: chi
                 widget: string
                 i18n: true
                 hint: 'Nome e iniziale del cognome, e che evento era. Es. Nunzia P. · matrimonio nel Salento'
+                required:
+                  - it
           - label: Link alle recensioni su Matrimonio.com
             name: link
             hint: 'Es. https://www.matrimonio.com/wedding-planner/love-is-love--e167505/opinioni'
@@ -981,7 +1074,8 @@ collections:
             name: linkTesto
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
       - name: contatti
         label: Pagina Contatti
         file: content/dati/contatti.json
@@ -996,11 +1090,15 @@ collections:
                 name: prima
                 widget: string
                 i18n: true
+                required:
+                  - it
               - label: Seconda riga (in corsivo)
                 name: seconda
                 widget: string
                 i18n: true
                 required: false
+            required:
+              - it
           - label: Foto in alto
             name: testata
             hint: 'Se la togli, il sito usa un''altra foto al suo posto.'
@@ -1011,18 +1109,21 @@ collections:
             name: occhiello
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: Testo
             name: testo
             widget: text
             i18n: true
-            required: true
+            required:
+              - it
           - label: Scritta sopra la mappa
             name: vieni
             hint: Es. Vieni a trovarmi
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
       - name: attivita
         label: 'Contatti, orari e social'
         file: content/dati/attivita.json
@@ -1076,13 +1177,15 @@ collections:
             hint: 'Es. Lunedì – Venerdì · 9:00 – 18:30'
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Orari: sabato'
             name: orariSabato
             hint: 'Es. Sabato · 9:00 – 13:30'
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: Link Instagram
             name: instagram
             hint: 'Es. https://www.instagram.com/mary_longo_wp/'
@@ -1116,11 +1219,15 @@ collections:
                 name: prima
                 widget: string
                 i18n: true
+                required:
+                  - it
               - label: Seconda riga (in corsivo)
                 name: seconda
                 widget: string
                 i18n: true
                 required: false
+            required:
+              - it
           - label: Foto in alto
             name: testata
             hint: 'Se la togli, il sito usa un''altra foto al suo posto.'
@@ -1131,13 +1238,15 @@ collections:
             name: introduzione
             widget: text
             i18n: true
-            required: true
+            required:
+              - it
           - label: Titolo della sezione guide in home
             name: homeTitolo
             hint: 'Es. Prima di iniziare: le guide'
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Fascia finale: foto di sfondo'
             name: banda
             hint: 'Se la togli, il sito usa un''altra foto al suo posto.'
@@ -1148,12 +1257,14 @@ collections:
             name: seoTitolo
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: Descrizione per Google (massimo 155 caratteri)
             name: seoDescrizione
             widget: text
             i18n: true
-            required: true
+            required:
+              - it
       - name: seo
         label: Titoli e descrizioni per Google
         file: content/dati/seo.json
@@ -1164,72 +1275,86 @@ collections:
             name: homeTitolo
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Home: descrizione per Google'
             name: homeDescrizione
             widget: text
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Chi sono: titolo per Google'
             name: aboutTitolo
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Chi sono: descrizione per Google'
             name: aboutDescrizione
             widget: text
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Wedding: titolo per Google'
             name: wedTitolo
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Wedding: descrizione per Google'
             name: wedDescrizione
             widget: text
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Eventi: titolo per Google'
             name: evTitolo
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Eventi: descrizione per Google'
             name: evDescrizione
             widget: text
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Real Wedding: titolo per Google'
             name: pfTitolo
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Real Wedding: descrizione per Google'
             name: pfDescrizione
             widget: text
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Domande frequenti: titolo per Google'
             name: faqTitolo
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Domande frequenti: descrizione per Google'
             name: faqDescrizione
             widget: text
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Contatti: titolo per Google'
             name: ctTitolo
             widget: string
             i18n: true
-            required: true
+            required:
+              - it
           - label: 'Contatti: descrizione per Google'
             name: ctDescrizione
             widget: text
             i18n: true
-            required: true
+            required:
+              - it
           - label: Immagine per i social
             name: social
             hint: 'Compare quando qualcuno condivide il sito su WhatsApp o Facebook. Orizzontale. Se la togli, il sito usa un''altra foto al suo posto.'
