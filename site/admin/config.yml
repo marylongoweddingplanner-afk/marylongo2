@@ -1144,7 +1144,7 @@ collections:
             required: false
           - label: Email
             name: email
-            hint: Es. info@marylongoweddingplanner.it
+            hint: Es. marylongoweddingplanner@gmail.com
             widget: string
             i18n: duplicate
             required: false

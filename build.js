@@ -1161,7 +1161,7 @@ async function main() {
   const A = C.SITE.attivita;
   PHONE = A.telefono || "+39 338 7441562";
   TEL = "tel:" + PHONE.replace(/[^+\d]/g, "");
-  MAIL = A.email || "info@marylongoweddingplanner.it";
+  MAIL = A.email || "marylongoweddingplanner@gmail.com";
   WA = "https://api.whatsapp.com/send?phone=" + String(A.whatsapp || PHONE).replace(/\D/g, "");
   IG = A.instagram || "https://www.instagram.com/mary_longo_wp/";
   FB = A.facebook || "https://www.facebook.com/marylongowp";
