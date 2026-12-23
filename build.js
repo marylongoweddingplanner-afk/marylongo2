@@ -362,7 +362,7 @@ const quickContacts = () => `
           <ul class="quick">
             <li>${ICON.phone}<div>${tag("span", "contact.phone", 'class="k"')}<a class="v" href="${TEL}">${PHONE}</a></div></li>
             <li>${ICON.wa}<div><span class="k">WhatsApp</span><a class="v" href="${WA}" target="_blank" rel="noopener" data-i18n="contact.wa">${t("contact.wa")}</a></div></li>
-            <li>${ICON.mail}<div>${tag("span", "contact.email", 'class="k"')}<a class="v" href="mailto:${MAIL}">${MAIL}</a></div></li>
+            <li>${ICON.mail}<div>${tag("span", "contact.email", 'class="k"')}<a class="v" href="mailto:${MAIL}">${MAIL.replace("@", "<wbr>@")}</a></div></li>
             <li>${ICON.pin}<div>${tag("span", "contact.address", 'class="k"')}<span class="v">${ADDRESS}</span></div></li>
           </ul>`;
 
