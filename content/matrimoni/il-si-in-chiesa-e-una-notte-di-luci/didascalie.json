@@ -1,0 +1,148 @@
+{
+  "home": [
+    "lo-scambio-degli-anelli.webp",
+    "la-banda-accoglie-gli-sposi.webp",
+    "un-bacio-controluce.webp",
+    "il-ballo-sotto-il-lampadario-di-cristallo.webp"
+  ],
+  "didascalie": {
+    "gli-sposi-al-tramonto-tra-i-vigneti.webp": {
+      "it": "Gli sposi al tramonto tra i vigneti",
+      "en": "The couple at sunset among the vineyards",
+      "fr": "Les mariés au coucher du soleil dans les vignes",
+      "es": "Los novios al atardecer entre viñedos"
+    },
+    "la-sposa-pronta-per-la-cerimonia.webp": {
+      "it": "La sposa, pronta per la cerimonia",
+      "en": "The bride, ready for the ceremony",
+      "fr": "La mariée, prête pour la cérémonie",
+      "es": "La novia, lista para la ceremonia"
+    },
+    "lo-sposo-e-i-testimoni-entrano-in-chiesa.webp": {
+      "it": "Lo sposo e i testimoni entrano in chiesa",
+      "en": "The groom and his best men entering the church",
+      "fr": "Le marié et ses témoins entrent dans l'église",
+      "es": "El novio y sus testigos entran en la iglesia"
+    },
+    "la-navata-barocca-e-il-velo-della-sposa.webp": {
+      "it": "La navata barocca e il velo della sposa",
+      "en": "The Baroque nave and the bride's veil",
+      "fr": "La nef baroque et le voile de la mariée",
+      "es": "La nave barroca y el velo de la novia"
+    },
+    "lo-scambio-degli-anelli.webp": {
+      "it": "Lo scambio degli anelli",
+      "en": "The exchange of rings",
+      "fr": "L'échange des alliances",
+      "es": "El intercambio de anillos"
+    },
+    "luscita-dalla-chiesa-finalmente-sposati.webp": {
+      "it": "L'uscita dalla chiesa, finalmente sposati",
+      "en": "Leaving the church, finally married",
+      "fr": "La sortie de l'église, enfin mariés",
+      "es": "La salida de la iglesia, por fin casados"
+    },
+    "la-piazza-in-festa-davanti-alla-chiesa.webp": {
+      "it": "La piazza in festa davanti alla chiesa",
+      "en": "The square celebrating in front of the church",
+      "fr": "La place en fête devant l'église",
+      "es": "La plaza en fiesta frente a la iglesia"
+    },
+    "la-banda-accoglie-gli-sposi.webp": {
+      "it": "La banda accoglie gli sposi",
+      "en": "The band welcoming the newlyweds",
+      "fr": "La fanfare accueille les mariés",
+      "es": "La banda recibe a los novios"
+    },
+    "si-balla-in-piazza-al-suono-della-banda.webp": {
+      "it": "Si balla in piazza al suono della banda",
+      "en": "Dancing in the square to the band",
+      "fr": "On danse sur la place au son de la fanfare",
+      "es": "Se baila en la plaza al ritmo de la banda"
+    },
+    "abbracci-e-auguri-alluscita.webp": {
+      "it": "Abbracci e auguri all'uscita",
+      "en": "Hugs and best wishes outside the church",
+      "fr": "Embrassades et vœux à la sortie",
+      "es": "Abrazos y felicitaciones a la salida"
+    },
+    "in-auto-verso-la-festa.webp": {
+      "it": "In auto, verso la festa",
+      "en": "In the car, on the way to the party",
+      "fr": "En voiture, vers la fête",
+      "es": "En coche, camino de la fiesta"
+    },
+    "la-sposa-nella-luce-dorata-del-tramonto.webp": {
+      "it": "La sposa nella luce dorata del tramonto",
+      "en": "The bride in the golden light of sunset",
+      "fr": "La mariée dans la lumière dorée du couchant",
+      "es": "La novia en la luz dorada del atardecer"
+    },
+    "un-bacio-controluce.webp": {
+      "it": "Un bacio controluce",
+      "en": "A kiss against the light",
+      "fr": "Un baiser à contre-jour",
+      "es": "Un beso a contraluz"
+    },
+    "gli-sposi-alla-tavola-sotto-il-lampadario.webp": {
+      "it": "Gli sposi alla tavola sotto il lampadario",
+      "en": "The couple at the table beneath the chandelier",
+      "fr": "Les mariés à table sous le lustre",
+      "es": "Los novios en la mesa bajo la lámpara"
+    },
+    "il-ballo-sotto-il-lampadario-di-cristallo.webp": {
+      "it": "Il ballo sotto il lampadario di cristallo",
+      "en": "Dancing beneath the crystal chandelier",
+      "fr": "La danse sous le lustre de cristal",
+      "es": "El baile bajo la lámpara de cristal"
+    },
+    "il-ballo-tra-i-tavoli-degli-ospiti.webp": {
+      "it": "Il ballo tra i tavoli degli ospiti",
+      "en": "Dancing among the guests' tables",
+      "fr": "La danse entre les tables des invités",
+      "es": "El baile entre las mesas de los invitados"
+    },
+    "un-brindisi-con-gli-amici.webp": {
+      "it": "Un brindisi con gli amici",
+      "en": "A toast with friends",
+      "fr": "Un toast avec les amis",
+      "es": "Un brindis con los amigos"
+    },
+    "lo-sposo-brinda-con-gli-ospiti.webp": {
+      "it": "Lo sposo brinda con gli ospiti",
+      "en": "The groom toasting with the guests",
+      "fr": "Le marié trinque avec les invités",
+      "es": "El novio brinda con los invitados"
+    },
+    "un-selfie-con-gli-amici-piu-cari.webp": {
+      "it": "Un selfie con gli amici più cari",
+      "en": "A selfie with their closest friends",
+      "fr": "Un selfie avec les amis les plus proches",
+      "es": "Un selfie con los amigos más queridos"
+    },
+    "le-stelline-scintillanti-degli-ospiti.webp": {
+      "it": "Le stelline scintillanti degli ospiti",
+      "en": "Guests waving sparklers",
+      "fr": "Les cierges magiques des invités",
+      "es": "Las bengalas de los invitados"
+    },
+    "il-cambio-dabito-tra-due-ali-di-luce.webp": {
+      "it": "Il cambio d'abito, tra due ali di luce",
+      "en": "The outfit change, between two rows of sparklers",
+      "fr": "Le changement de tenue, entre deux haies de lumière",
+      "es": "El cambio de vestuario, entre dos filas de luz"
+    },
+    "il-taglio-della-torta-davanti-alle-antiche-mura.webp": {
+      "it": "Il taglio della torta davanti alle antiche mura",
+      "en": "Cutting the cake by the ancient stone walls",
+      "fr": "La découpe du gâteau devant les murs anciens",
+      "es": "El corte de la tarta junto a los muros antiguos"
+    },
+    "la-festa-continua-fino-a-notte-fonda.webp": {
+      "it": "La festa continua fino a notte fonda",
+      "en": "The party goes on late into the night",
+      "fr": "La fête continue jusque tard dans la nuit",
+      "es": "La fiesta sigue hasta bien entrada la noche"
+    }
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "home": [
+    "il-primo-bacio-sotto-larco-fiorito.webp",
+    "sposati-la-gioia-dopo-la-cerimonia.webp",
+    "la-tavolata-imperiale-sotto-le-luci.webp",
+    "il-taglio-della-torta-tra-le-fontane-di-luce.webp"
+  ],
+  "didascalie": {
+    "la-navata-sotto-il-pergolato-di-rose-rosse.webp": {
+      "it": "La navata sotto il pergolato di rose rosse",
+      "en": "The aisle beneath the pergola of red roses",
+      "fr": "L'allée sous la pergola de roses rouges",
+      "es": "El pasillo bajo la pérgola de rosas rojas"
+    },
+    "rose-rampicanti-avvolte-ai-pali-del-pergolato.webp": {
+      "it": "Rose rampicanti avvolte ai pali del pergolato",
+      "en": "Climbing roses wrapped around the pergola posts",
+      "fr": "Roses grimpantes enroulées aux poteaux de la pergola",
+      "es": "Rosas trepadoras enredadas en los postes de la pérgola"
+    },
+    "gli-ultimi-ritocchi-al-trucco-della-sposa.webp": {
+      "it": "Gli ultimi ritocchi al trucco della sposa",
+      "en": "The final touches to the bride's make-up",
+      "fr": "Les dernières retouches du maquillage de la mariée",
+      "es": "Los últimos retoques al maquillaje de la novia"
+    },
+    "la-sposa-si-prepara-tra-luce-e-silenzio.webp": {
+      "it": "La sposa si prepara, tra luce e silenzio",
+      "en": "The bride getting ready, in light and silence",
+      "fr": "La mariée se prépare, entre lumière et silence",
+      "es": "La novia se prepara, entre luz y silencio"
+    },
+    "un-sorriso-contro-la-pietra-della-masseria.webp": {
+      "it": "Un sorriso contro la pietra della masseria",
+      "en": "A smile against the masseria's stone walls",
+      "fr": "Un sourire contre la pierre de la masseria",
+      "es": "Una sonrisa contra la piedra de la masseria"
+    },
+    "un-momento-di-attesa-prima-del-si.webp": {
+      "it": "Un momento di attesa prima del sì",
+      "en": "A quiet moment before the “I do”",
+      "fr": "Un instant d'attente avant le « oui »",
+      "es": "Un momento de espera antes del «sí»"
+    },
+    "lo-sposo-indossa-la-giacca.webp": {
+      "it": "Lo sposo indossa la giacca",
+      "en": "The groom putting on his jacket",
+      "fr": "Le marié enfile sa veste",
+      "es": "El novio se pone la chaqueta"
+    },
+    "gli-ultimi-preparativi-dello-sposo.webp": {
+      "it": "Gli ultimi preparativi dello sposo",
+      "en": "The groom's final preparations",
+      "fr": "Les derniers préparatifs du marié",
+      "es": "Los últimos preparativos del novio"
+    },
+    "il-bouquet-bianco-e-la-pietra-leccese.webp": {
+      "it": "Il bouquet bianco e la pietra leccese",
+      "en": "The white bouquet and Lecce stone",
+      "fr": "Le bouquet blanc et la pierre de Lecce",
+      "es": "El ramo blanco y la piedra de Lecce"
+    },
+    "la-sposa-sulla-terrazza-della-masseria.webp": {
+      "it": "La sposa sulla terrazza della masseria",
+      "en": "The bride on the masseria terrace",
+      "fr": "La mariée sur la terrasse de la masseria",
+      "es": "La novia en la terraza de la masseria"
+    },
+    "sotto-il-pergolato-poco-prima-della-cerimonia.webp": {
+      "it": "Sotto il pergolato, poco prima della cerimonia",
+      "en": "Under the pergola, just before the ceremony",
+      "fr": "Sous la pergola, juste avant la cérémonie",
+      "es": "Bajo la pérgola, justo antes de la ceremonia"
+    },
+    "il-rito-allaperto-tra-vigneti-e-rose.webp": {
+      "it": "Il rito all'aperto tra vigneti e rose",
+      "en": "The outdoor ceremony among vineyards and roses",
+      "fr": "La cérémonie en plein air entre vignes et roses",
+      "es": "La ceremonia al aire libre entre viñedos y rosas"
+    },
+    "gli-ospiti-prendono-posto-lungo-la-navata.webp": {
+      "it": "Gli ospiti prendono posto lungo la navata",
+      "en": "Guests taking their seats along the aisle",
+      "fr": "Les invités prennent place le long de l'allée",
+      "es": "Los invitados ocupan su lugar a lo largo del pasillo"
+    },
+    "lingresso-della-sposa.webp": {
+      "it": "L'ingresso della sposa",
+      "en": "The bride's entrance",
+      "fr": "L'entrée de la mariée",
+      "es": "La entrada de la novia"
+    },
+    "le-promesse-e-la-prima-emozione.webp": {
+      "it": "Le promesse e la prima emozione",
+      "en": "The vows and the first tears of joy",
+      "fr": "Les vœux et la première émotion",
+      "es": "Las promesas y la primera emoción"
+    },
+    "il-primo-bacio-sotto-larco-fiorito.webp": {
+      "it": "Il primo bacio sotto l'arco fiorito",
+      "en": "The first kiss under the floral arch",
+      "fr": "Le premier baiser sous l'arche fleurie",
+      "es": "El primer beso bajo el arco de flores"
+    },
+    "gli-applausi-degli-ospiti-dopo-il-si.webp": {
+      "it": "Gli applausi degli ospiti dopo il sì",
+      "en": "Guests applauding after the “I do”",
+      "fr": "Les applaudissements des invités après le « oui »",
+      "es": "Los aplausos de los invitados tras el «sí»"
+    },
+    "sposati-la-gioia-dopo-la-cerimonia.webp": {
+      "it": "Sposati! La gioia dopo la cerimonia",
+      "en": "Just married! Joy after the ceremony",
+      "fr": "Mariés ! La joie après la cérémonie",
+      "es": "¡Casados! La alegría tras la ceremonia"
+    },
+    "gli-sposi-tra-i-muri-in-pietra.webp": {
+      "it": "Gli sposi tra i muri in pietra",
+      "en": "The couple among the stone walls",
+      "fr": "Les mariés entre les murs de pierre",
+      "es": "Los novios entre los muros de piedra"
+    },
+    "un-abbraccio-tra-pietra-e-verde.webp": {
+      "it": "Un abbraccio tra pietra e verde",
+      "en": "An embrace between stone and greenery",
+      "fr": "Une étreinte entre pierre et verdure",
+      "es": "Un abrazo entre piedra y verde"
+    },
+    "passeggiata-degli-sposi-nella-masseria.webp": {
+      "it": "Passeggiata degli sposi nella masseria",
+      "en": "The newlyweds strolling through the masseria",
+      "fr": "Promenade des mariés dans la masseria",
+      "es": "Paseo de los novios por la masseria"
+    },
+    "la-tavolata-imperiale-sotto-le-luci.webp": {
+      "it": "La tavolata imperiale sotto le luci",
+      "en": "The long imperial table under strings of lights",
+      "fr": "La grande table impériale sous les guirlandes",
+      "es": "La mesa imperial bajo las guirnaldas de luces"
+    },
+    "fiori-bianchi-e-verde-sulla-tavola.webp": {
+      "it": "Fiori bianchi e verde sulla tavola",
+      "en": "White flowers and greenery on the table",
+      "fr": "Fleurs blanches et verdure sur la table",
+      "es": "Flores blancas y verde sobre la mesa"
+    },
+    "la-cena-allaperto-pronta-per-gli-ospiti.webp": {
+      "it": "La cena all'aperto pronta per gli ospiti",
+      "en": "The outdoor dinner ready for the guests",
+      "fr": "Le dîner en plein air prêt pour les invités",
+      "es": "La cena al aire libre lista para los invitados"
+    },
+    "segnaposto-con-il-nome-e-un-rametto-di-rosmarino.webp": {
+      "it": "Segnaposto con il nome e un rametto di rosmarino",
+      "en": "Name cards with a sprig of rosemary",
+      "fr": "Marque-places avec un brin de romarin",
+      "es": "Marcasitios con el nombre y una ramita de romero"
+    },
+    "il-taglio-della-torta-tra-le-fontane-di-luce.webp": {
+      "it": "Il taglio della torta tra le fontane di luce",
+      "en": "Cutting the cake among sparkling fountains",
+      "fr": "La découpe du gâteau entre les fontaines lumineuses",
+      "es": "El corte de la tarta entre fuentes de luz"
+    }
+  }
+}

@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Come si fa · Il sito di Mary Longo</title>
+  <style>
+    @font-face { font-family: 'Jost Mary'; src: url('/assets/fonts/jost-400-latin.woff2') format('woff2'); font-weight: 100 450; font-display: swap; }
+    @font-face { font-family: 'Jost Mary'; src: url('/assets/fonts/jost-500-latin.woff2') format('woff2'); font-weight: 451 900; font-display: swap; }
+    :root { --rosa: #a4695a; --rosa-scuro: #844f42; --testo: #2b2523; --grigio: #685e5a; --riga: #e3d9d5; --velo: #f8f1ee; --giallo: #fff6d6; }
+    * { box-sizing: border-box; }
+    html { background: #fff; scroll-behavior: smooth; }
+    body { margin: 0; font-family: 'Jost Mary', system-ui, sans-serif; color: var(--testo); font-size: 19px; line-height: 1.55; }
+    main { max-width: 820px; margin: 0 auto; padding: 28px 20px 64px; }
+    h1, h2 { font-weight: 500; line-height: 1.15; }
+    h1 { font-size: 34px; margin: 0 0 6px; }
+    h2 { font-size: 28px; margin: 0 0 4px; }
+    b { font-weight: 500; }
+    .intro { color: var(--grigio); margin: 0 0 14px; }
+    .regole { display: grid; gap: 10px; margin: 18px 0 0; padding: 0; list-style: none; }
+    .regole li { background: var(--velo); border-radius: 12px; padding: 14px 18px; }
+    .regole b { color: var(--rosa-scuro); }
+    nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; margin: 26px 0 30px; }
+    nav a { display: block; border: 2px solid var(--riga); border-radius: 14px; padding: 14px 18px; text-decoration: none; color: var(--testo); font-weight: 500; }
+    nav a:hover, nav a:focus { border-color: var(--rosa); color: var(--rosa-scuro); }
+    nav small { display: block; font-weight: 400; color: var(--grigio); font-size: 16px; }
+    section { border-top: 2px solid var(--rosa); padding-top: 18px; margin-top: 38px; }
+    .passi { list-style: none; counter-reset: p; margin: 0; padding: 0; }
+    .passi > li { counter-increment: p; display: grid; grid-template-columns: 40px 1fr; gap: 14px; padding: 13px 0; border-bottom: 1px solid var(--riga); }
+    .passi > li::before { content: counter(p); width: 38px; height: 38px; border-radius: 50%; background: var(--rosa); color: #fff; font-weight: 500; display: flex; align-items: center; justify-content: center; }
+    .passi b { display: block; }
+    .btn { display: inline-block; background: var(--rosa); color: #fff; border-radius: 6px; padding: 0 10px; font-weight: 500; font-size: 17px; white-space: nowrap; }
+    .btn.chiaro { background: #fff; color: var(--rosa-scuro); border: 1.5px solid var(--rosa); }
+    .nota, .attenzione { border-radius: 12px; padding: 14px 18px; margin: 16px 0; background: var(--velo); }
+    .attenzione { background: var(--giallo); }
+    .nota p, .attenzione p { margin: 0; }
+    .su { display: inline-block; margin-top: 12px; color: var(--rosa-scuro); }
+  </style>
+</head>
+<body>
+<main id="inizio">
+  <h1>Cosa vuoi fare?</h1>
+  <p class="intro">Premi su quello che vuoi fare e segui i passi, uno alla volta.</p>
+
+  <ul class="regole">
+    <li><b>Si salva solo premendo <span class="btn">Salva</span></b>, in alto a destra. Se esci senza premerlo, sul sito non cambia niente.</li>
+    <li><b>Dopo aver salvato aspetta 2 minuti.</b> Il sito si aggiorna da solo.</li>
+    <li><b>Non puoi rompere niente.</b> Se sbagli, scrivici e rimettiamo tutto com’era.</li>
+  </ul>
+
+  <nav aria-label="Cosa vuoi fare">
+    <a href="#matrimonio">Aggiungere un matrimonio<small>con le foto</small></a>
+    <a href="#modifica">Correggere un matrimonio<small>testo o foto</small></a>
+    <a href="#ordine">Cambiare l’ordine<small>quale si vede per primo</small></a>
+    <a href="#nascondi">Nascondere un matrimonio<small>senza cancellarlo</small></a>
+    <a href="#recensione">Aggiungere una recensione<small>degli sposi</small></a>
+    <a href="#telefono">Cambiare telefono o orari<small>anche l’email</small></a>
+    <a href="#domande">Domande frequenti<small>aggiungere o correggere</small></a>
+    <a href="#pagine">Cambiare una pagina<small>testi e foto</small></a>
+    <a href="#guida">Scrivere una guida<small>consigli per gli sposi</small></a>
+    <a href="#aiuto">Qualcosa non va<small>cosa fare</small></a>
+  </nav>
+
+  <section id="matrimonio">
+    <h2>Aggiungere un matrimonio</h2>
+    <p class="intro">Tieni pronte le foto sul telefono o in una cartella del computer.</p>
+    <ol class="passi">
+      <li><div><b>Premi «Matrimoni» e poi <span class="btn">Nuovo</span>.</b>Si apre una scheda vuota.</div></li>
+      <li><div><b>Scrivi il nome del matrimonio.</b>Breve, per esempio: Nozze in masseria.</div></li>
+      <li><div><b>Racconta il matrimonio in 2 o 3 frasi.</b>Chi erano gli sposi, dove, cosa hai preparato per loro.</div></li>
+      <li><div><b>In «Tutte le foto» premi <span class="btn chiaro">Sfoglia</span> e poi <span class="btn">Carica</span>.</b>Scegli le foto, anche tante insieme. Quando le vedi con la spunta premi <span class="btn">Inserisci</span>.</div></li>
+      <li><div><b>In «La foto più bella» premi <span class="btn chiaro">Sfoglia</span>.</b>Trovi le foto che hai appena caricato: premi su una, meglio se orizzontale, e poi <span class="btn">Inserisci</span>.</div></li>
+      <li><div><b>Premi <span class="btn">Salva</span> in alto a destra.</b>Aspetta 2 minuti: il matrimonio nuovo è il primo dell’elenco e si vede anche nella prima pagina del sito.</div></li>
+    </ol>
+    <div class="nota"><p><b>Non salva?</b> Manca qualcosa: il nome, le frasi o le foto. Il pannello ti segna in rosso cosa completare.</p></div>
+    <a class="su" href="#inizio">Torna all’elenco</a>
+  </section>
+
+  <section id="modifica">
+    <h2>Correggere un matrimonio</h2>
+    <ol class="passi">
+      <li><div><b>Premi «Matrimoni» e poi il matrimonio da correggere.</b></div></li>
+      <li><div><b>Cambia quello che vuoi.</b>Per togliere una foto premi <span class="btn chiaro">Rimuovi</span>, per cambiarla <span class="btn chiaro">Sostituisci</span>. Per aggiungerne altre scendi in fondo alle foto e premi <span class="btn chiaro">Sfoglia</span>.</div></li>
+      <li><div><b>Premi <span class="btn">Salva</span> in alto a destra.</b>Aspetta 2 minuti e guarda il sito.</div></li>
+    </ol>
+    <div class="attenzione"><p><b>Hai cambiato qualcosa per sbaglio?</b> Non salvare e torna indietro con la freccia in alto a sinistra. Se quando riapri la scheda il pannello parla di una bozza, premi «Scarta».</p></div>
+    <a class="su" href="#inizio">Torna all’elenco</a>
+  </section>
+
+  <section id="ordine">
+    <h2>Cambiare l’ordine dei matrimoni</h2>
+    <p class="intro">I primi due dell’elenco sono quelli che si vedono nella prima pagina del sito.</p>
+    <ol class="passi">
+      <li><div><b>Premi «Matrimoni» e poi <span class="btn chiaro">Riordina</span>.</b></div></li>
+      <li><div><b>Sposta il matrimonio con le frecce su e giù.</b></div></li>
+      <li><div><b>Premi <span class="btn">Fatto</span>.</b>Aspetta 2 minuti e guarda il sito.</div></li>
+    </ol>
+    <a class="su" href="#inizio">Torna all’elenco</a>
+  </section>
+
+  <section id="nascondi">
+    <h2>Nascondere un matrimonio</h2>
+    <p class="intro">Meglio che cancellarlo: puoi rimetterlo quando vuoi.</p>
+    <ol class="passi">
+      <li><div><b>Premi «Matrimoni» e apri il matrimonio.</b></div></li>
+      <li><div><b>Scendi in fondo e accendi «Nascondi dal sito».</b></div></li>
+      <li><div><b>Premi <span class="btn">Salva</span> in alto a destra.</b>Per farlo tornare, spegni «Nascondi dal sito» e salva.</div></li>
+    </ol>
+    <a class="su" href="#inizio">Torna all’elenco</a>
+  </section>
+
+  <section id="recensione">
+    <h2>Aggiungere una recensione</h2>
+    <p class="intro">Solo recensioni vere, copiate senza cambiare niente.</p>
+    <ol class="passi">
+      <li><div><b>Premi «Recensioni».</b></div></li>
+      <li><div><b>Premi <span class="btn chiaro">Aggiungi recensione</span>.</b>La nuova compare in cima all’elenco.</div></li>
+      <li><div><b>Scrivi chi l’ha scritta e incolla il testo.</b>Per il nome basta l’iniziale del cognome, per esempio: Nunzia P. · matrimonio nel Salento.</div></li>
+      <li><div><b>Premi <span class="btn">Salva</span> in alto a destra.</b>Aspetta 2 minuti e guarda il sito.</div></li>
+    </ol>
+    <div class="nota"><p>Ce ne stanno al massimo sei. Per toglierne una premi la X sulla sua barretta grigia.</p></div>
+    <a class="su" href="#inizio">Torna all’elenco</a>
+  </section>
+
+  <section id="telefono">
+    <h2>Cambiare telefono, email o orari</h2>
+    <p class="intro">Li scrivi una volta sola e cambiano in tutto il sito, anche nel pulsante di WhatsApp.</p>
+    <ol class="passi">
+      <li><div><b>Premi «Telefono e orari».</b></div></li>
+      <li><div><b>Cambia quello che serve.</b>Per gli orari scrivi solo l’ora, per esempio 9 oppure 9:30. Se il sabato non lavori, spegni «Lavoro anche il sabato».</div></li>
+      <li><div><b>Premi <span class="btn">Salva</span> in alto a destra.</b>Aspetta 2 minuti e guarda il sito.</div></li>
+    </ol>
+    <div class="attenzione"><p><b>Attenzione all’email:</b> qui cambi quella che si legge sul sito. Le richieste del modulo continuano ad arrivare a quella di prima: se vuoi cambiare anche quella, scrivici.</p></div>
+    <a class="su" href="#inizio">Torna all’elenco</a>
+  </section>
+
+  <section id="domande">
+    <h2>Domande frequenti</h2>
+    <ol class="passi">
+      <li><div><b>Premi «Domande frequenti».</b></div></li>
+      <li><div><b>Per correggerne una, premi sulla domanda.</b>Si apre e puoi cambiare domanda e risposta.</div></li>
+      <li><div><b>Per aggiungerne una premi <span class="btn chiaro">Aggiungi domanda</span>.</b>Scrivi la domanda, la risposta e scegli l’argomento.</div></li>
+      <li><div><b>Premi <span class="btn">Salva</span> in alto a destra.</b>Aspetta 2 minuti e guarda il sito.</div></li>
+    </ol>
+    <a class="su" href="#inizio">Torna all’elenco</a>
+  </section>
+
+  <section id="pagine">
+    <h2>Cambiare i testi o le foto di una pagina</h2>
+    <ol class="passi">
+      <li><div><b>Premi «Pagine del sito» e scegli la pagina.</b>Home, Chi sono, Wedding, Eventi e le altre.</div></li>
+      <li><div><b>Cambia il testo o la foto.</b>Sopra ogni riquadro c’è scritto dove si trova sul sito.</div></li>
+      <li><div><b>Premi <span class="btn">Salva</span> in alto a destra.</b>Aspetta 2 minuti e guarda il sito.</div></li>
+    </ol>
+    <a class="su" href="#inizio">Torna all’elenco</a>
+  </section>
+
+  <section id="guida">
+    <h2>Scrivere una guida per gli sposi</h2>
+    <p class="intro">Sono gli articoli con i consigli: aiutano anche a farti trovare su Google.</p>
+    <ol class="passi">
+      <li><div><b>Premi «Guide per gli sposi» e poi <span class="btn">Nuovo</span>.</b></div></li>
+      <li><div><b>Compila i campi da 1 a 5.</b>Titolo, di cosa parla, la risposta in breve, il testo e una foto.</div></li>
+      <li><div><b>Premi <span class="btn">Salva</span> in alto a destra.</b>Aspetta 2 minuti e guarda il sito.</div></li>
+    </ol>
+    <a class="su" href="#inizio">Torna all’elenco</a>
+  </section>
+
+  <section id="aiuto">
+    <h2>Qualcosa non va</h2>
+    <ol class="passi">
+      <li><div><b>Il pannello ti chiede di nuovo di entrare.</b>È normale, ogni tanto succede. Premi «Accedi con GitHub».</div></li>
+      <li><div><b>Hai salvato ma sul sito non vedi la modifica.</b>Aspetta 2 minuti e ricarica la pagina. Se dopo 10 minuti non c’è ancora, scrivici.</div></li>
+      <li><div><b>Hai cancellato o cambiato qualcosa per sbaglio.</b>Niente paura: scrivici e lo rimettiamo com’era.</div></li>
+      <li><div><b>Hai scritto qualcosa di nuovo e in inglese, francese o spagnolo è ancora in italiano.</b>È giusto così: tu scrivi solo in italiano, alle altre lingue pensiamo noi.</div></li>
+    </ol>
+    <a class="su" href="#inizio">Torna all’elenco</a>
+  </section>
+</main>
+</body>
+</html>

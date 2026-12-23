@@ -601,7 +601,7 @@ const latestWeddings = () => `
             <h3 class="lt__title reveal d1">${t(p.key)}</h3>
             <p class="reveal d2">${t(p.text)}</p>
             <div class="lt__strip">${(p.strip.length ? p.strip.slice(0, 4) : p.photos.slice(1, 5)).map((id, j) => `
-              <a class="lt__ph reveal d${(j % 3) + 1}" href="/real-wedding-${p.n}"><img src="${sm(id)}" alt="${attr(cap(id))}" loading="lazy" decoding="async"><span>${cap(id)}</span></a>`).join("")}
+              <a class="lt__ph reveal d${(j % 3) + 1}" href="/real-wedding-${p.n}"><img src="${sm(id)}" alt="${attr(cap(id) || t(p.key))}" loading="lazy" decoding="async">${cap(id) ? `<span>${cap(id)}</span>` : ""}</a>`).join("")}
             </div>
             <a class="btn btn--dark btn--shine reveal" href="/real-wedding-${p.n}">${t("rw.see")} ${ICON.arrow}</a>
           </div>
@@ -636,10 +636,7 @@ const ORG = () => ({
   geo: { "@type": "GeoCoordinates", latitude: 40.3529, longitude: 18.1743 },
   areaServed: [...AREAS.map((n) => ({ "@type": "Place", name: n })), { "@type": "Country", name: "Italia" }],
   knowsLanguage: ["it", "en", "fr"],
-  openingHoursSpecification: [
-    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "09:00", closes: "18:30" },
-    { "@type": "OpeningHoursSpecification", dayOfWeek: "Saturday", opens: "09:00", closes: "13:30" },
-  ],
+  openingHoursSpecification: C.SITE.attivita.orari.google,
   sameAs: [FB, IG, MC],
   founder: { "@id": MARY_ID },
   hasOfferCatalog: {
@@ -1160,9 +1157,12 @@ async function main() {
   C = await loadAll(I18N);
   const A = C.SITE.attivita;
   PHONE = A.telefono || "+39 338 7441562";
-  TEL = "tel:" + PHONE.replace(/[^+\d]/g, "");
   MAIL = A.email || "marylongoweddingplanner@gmail.com";
-  WA = "https://api.whatsapp.com/send?phone=" + String(A.whatsapp || PHONE).replace(/\D/g, "");
+  // un solo numero per telefono e WhatsApp; senza prefisso si intende italiano
+  const cifre = PHONE.replace(/[^+\d]/g, "").replace(/^00/, "+");
+  const intl = cifre[0] === "+" ? cifre.slice(1) : /^39\d{9,10}$/.test(cifre) ? cifre : "39" + cifre;
+  TEL = "tel:+" + intl;
+  WA = "https://api.whatsapp.com/send?phone=" + intl;
   IG = A.instagram || "https://www.instagram.com/mary_longo_wp/";
   FB = A.facebook || "https://www.facebook.com/marylongowp";
   MC = A.matrimoniocom || "https://www.matrimonio.com/wedding-planner/love-is-love--e167505";

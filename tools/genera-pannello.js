@@ -4,14 +4,11 @@
 const fs = require("fs");
 const path = require("path");
 const yaml = require("js-yaml");
-const { FILES, IMAGES_DIR, IMAGES_PUBLIC } = require("../lib/testi.js");
-const { TIPI } = require("../lib/contenuti.js");
+const { FILES, NASCOSTI, IMAGES_DIR, IMAGES_PUBLIC } = require("../lib/testi.js");
 
 const REPO = "marylongoweddingplanner-afk/marylongo2";
 const SITE_URL = "https://marylongo2.netlify.app"; // da cambiare in https://www.marylongoweddingplanner.it quando il dominio punta a Netlify
 
-const MESI = ["Gennaio", "Febbraio", "Marzo", "Aprile", "Maggio", "Giugno", "Luglio", "Agosto", "Settembre", "Ottobre", "Novembre", "Dicembre"];
-const TIPO_LABEL = { masseria: "Masseria", chiesa: "Chiesa", mare: "Mare e spiaggia", piazza: "Piazza di paese", giardino: "Giardino o villa", cava: "Cava", tensostruttura: "Tensostruttura", altro: "Altro" };
 const GRUPPI = [
   { label: "Mary Longo, servizi e costi", value: "costi" },
   { label: "Destination wedding e coppie dall'estero", value: "estero" },
@@ -21,44 +18,57 @@ const GRUPPI = [
 const clean = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined && v !== null && v !== ""));
 
 /* ---------- campi dei "Testi e dati" dalla mappa ---------- */
-function field(f) {
+const strategia = (f) => (f.same || ["img", "num", "orari", "imglist"].includes(f.type) ? "duplicate" : true);
+function field(f, nascosti = [], dentro = "") {
+  if (nascosti.includes(dentro + f.name)) return { label: f.label, name: f.name, widget: "hidden", i18n: strategia(f) };
   const base = { label: f.label, name: f.name, hint: f.hint };
   switch (f.type) {
     case "s": return clean({ ...base, widget: "string", i18n: f.same ? "duplicate" : true, required: !f.same });
     case "tx": return clean({ ...base, widget: "text", i18n: true, required: true });
+    case "orari": {
+      const ora = (label, name, es) => ({ label, name, widget: "string", i18n: "duplicate", required: false, hint: "Esempio: " + es });
+      return clean({ ...base, widget: "object", i18n: "duplicate", fields: [
+        ora("Da lunedì a venerdì, apro alle", "apre", "9:00"),
+        ora("Da lunedì a venerdì, chiudo alle", "chiude", "18:30"),
+        { label: "Lavoro anche il sabato", name: "sabato", widget: "boolean", default: true, i18n: "duplicate", required: false, hint: "Spento: sul sito si legge «Sabato chiuso»." },
+        ora("Sabato, apro alle", "sabatoApre", "9:00"),
+        ora("Sabato, chiudo alle", "sabatoChiude", "13:30"),
+      ] });
+    }
     case "t2": return clean({ ...base, widget: "object", i18n: true, fields: [
       { label: "Prima riga", name: "prima", widget: "string", i18n: true },
       { label: "Seconda riga (in corsivo)", name: "seconda", widget: "string", i18n: true, required: false },
     ] });
-    case "img": return clean({ ...base, widget: "image", i18n: "duplicate", required: false, hint: [f.hint, "Se la togli, il sito usa un'altra foto al suo posto."].filter(Boolean).join(" ") });
+    case "img": return clean({ ...base, widget: "image", i18n: "duplicate", required: false, });
     case "num": return clean({ ...base, widget: "number", value_type: "int", min: 0, i18n: "duplicate", required: false });
-    case "imglist": return clean({ ...base, widget: "list", i18n: "duplicate", min: f.fixed, max: f.fixed, allow_add: false, allow_remove: false, summary: "{{src}}",
+    case "imglist": return clean({ ...base, widget: "list", i18n: "duplicate", min: f.fixed, max: f.fixed, allow_add: false, allow_remove: false, collapsed: true, thumbnail: "src", summary: "Foto",
       fields: [{ label: "Foto", name: "src", widget: "image" }] });
-    case "list": return clean({ ...base, widget: "list", i18n: "duplicate", allow_add: false, allow_remove: false, collapsed: true, summary: "{{titolo}}",
+    case "list": return clean({ ...base, widget: "list", i18n: "duplicate", allow_add: false, allow_remove: false, allow_reorder: false, collapsed: true, summary: "{{titolo}}",
       fields: f.item(1).map((sf) => (sf.type === "voci"
         ? clean({ label: sf.label, name: sf.name, widget: "text", i18n: true, hint: sf.hint })
-        : field(sf))) });
+        : field(sf, nascosti, f.name + "."))) });
     case "faq": return clean({ ...base, widget: "list", i18n: "duplicate", collapsed: true, summary: "{{domanda}}", label_singular: "domanda",
       fields: [
-        { label: "Tema", name: "gruppo", widget: "select", options: GRUPPI, default: "costi", hint: "La domanda compare sotto questo titolo nella pagina FAQ." },
         { label: "Domanda", name: "domanda", widget: "string", i18n: true },
-        { label: "Risposta", name: "risposta", widget: "text", i18n: true, required: false, hint: "La prima frase deve già rispondere (es. Sì, ... / Circa 1.200 €...): è quella che Google e le AI riprendono." },
+        { label: "Risposta", name: "risposta", widget: "text", i18n: true, required: false, hint: "Scrivila come la diresti a una sposa. Rispondi già nella prima frase." },
+        { label: "Argomento", name: "gruppo", widget: "select", options: GRUPPI, default: "costi", hint: "La domanda compare sotto questo titolo." },
       ] });
-    case "recensioni": return clean({ ...base, widget: "list", i18n: "duplicate", collapsed: true, summary: "{{chi}}", label_singular: "recensione", min: 1, max: 6,
+    case "recensioni": return clean({ ...base, widget: "list", i18n: "duplicate", collapsed: true, summary: "{{chi}}", label_singular: "recensione", min: 1, max: 6, add_to_top: true,
       fields: [
-        { label: "Testo della recensione", name: "testo", widget: "text", i18n: true },
-        { label: "Chi l'ha scritta", name: "chi", widget: "string", i18n: true, hint: "Nome e iniziale del cognome, e che evento era. Es. Nunzia P. · matrimonio nel Salento" },
+        { label: "Chi l'ha scritta", name: "chi", widget: "string", i18n: true, hint: "Nome, iniziale del cognome e che evento era. Esempio: Nunzia P. · matrimonio nel Salento" },
+        { label: "Cosa ha scritto", name: "testo", widget: "text", i18n: true, hint: "Copia la recensione così com'è, senza cambiarla." },
       ] });
     default: throw new Error("tipo " + f.type);
   }
 }
 
-/* ---------- Matrimoni ---------- */
+/* ---------- Matrimoni: quattro cose da compilare, il resto lo fa il sito ---------- */
 const matrimoni = {
   name: "matrimoni",
   label: "Matrimoni",
-  label_singular: "Matrimonio",
-  description: "I Real Wedding del portfolio. Ogni matrimonio ha la sua cartella con testo e foto: le foto caricate qui vengono ridotte e ottimizzate automaticamente.",
+  label_singular: "matrimonio",
+  icon: "favorite",
+  description: "Premi «Nuovo» per aggiungerne uno.",
   folder: "content/matrimoni",
   path: "{{slug}}/index",
   extension: "md",
@@ -66,58 +76,36 @@ const matrimoni = {
   media_folder: "",
   public_folder: "",
   create: true,
+  delete: true,
+  duplicate: false,
+  reorder: { key: "posizione" },
+  thumbnail: "copertina",
   i18n: true,
   slug: "{{titolo}}",
   identifier_field: "titolo",
   summary: "{{titolo}}",
-  sortable_fields: ["posizione", "anno", "titolo"],
+  sortable_fields: { fields: ["posizione", "titolo"], default: { field: "posizione", direction: "ascending" } },
   fields: [
-    { label: "Titolo", name: "titolo", widget: "string", i18n: true, hint: "Breve ed evocativo, con il tipo di location o il luogo. Es. Nozze in masseria" },
-    { label: "Numero nell'indirizzo", name: "numero", widget: "hidden", i18n: "duplicate", required: false },
-    { label: "Descrizione", name: "descrizione", widget: "text", i18n: true, hint: "Due o tre frasi: chi erano gli sposi, dove, cosa hai creato. Compare sotto il titolo e su Google." },
-    { label: "Luogo", name: "luogo", widget: "string", i18n: "duplicate", required: false, hint: "Facoltativo. Es. Lecce oppure Masseria nel Salento" },
-    { label: "Tipo di location", name: "tipo", widget: "select", i18n: "duplicate", required: false, options: TIPI.map((v) => ({ label: TIPO_LABEL[v], value: v })) },
-    { label: "Anno", name: "anno", widget: "number", value_type: "int", min: 2000, max: 2100, i18n: "duplicate", required: false },
-    { label: "Mese", name: "mese", widget: "select", i18n: "duplicate", required: false, options: MESI.map((m, i) => ({ label: m, value: i + 1 })),
-      hint: "Facoltativo. Con l'anno mette in ordine i matrimoni dal più recente, se non indichi una posizione." },
-    { label: "Posizione nel portfolio", name: "posizione", widget: "number", value_type: "int", min: 1, max: 99, i18n: "duplicate", required: false,
-      hint: "Facoltativa. 1 = primo (copertina grande in alto), 2 = secondo... Senza numero il matrimonio va dopo quelli numerati, dal più recente." },
-    { label: "Novità (in evidenza in home)", name: "novita", widget: "boolean", default: false, i18n: "duplicate", required: false,
-      hint: "Compare nella sezione Ultimi matrimoni della home e ha l'etichetta Novità nel portfolio. Meglio averne due." },
-    { label: "Bozza (non pubblicato)", name: "bozza", widget: "boolean", default: false, i18n: "duplicate", required: false,
-      hint: "Il matrimonio sparisce dal sito, dal portfolio e dalla sitemap finché non togli la spunta." },
-    { label: "Copertina", name: "copertina", widget: "image", i18n: "duplicate", hint: "La foto più bella, orizzontale. Compare grande nel portfolio e in cima alla pagina." },
-    { label: "Descrizione della copertina (per Google e accessibilità)", name: "copertinaAlt", widget: "string", i18n: true, required: false, hint: "Cosa si vede nella foto. Es. La navata sotto il pergolato di rose rosse" },
-    { label: "Inquadratura della copertina", name: "inquadratura", widget: "number", value_type: "int", min: 0, max: 100, default: 50, i18n: "duplicate", required: false,
-      hint: "Quale parte della foto tenere in vista quando viene ritagliata: 0 = la parte alta, 50 = il centro, 100 = la parte bassa." },
-    { label: "Foto della galleria", name: "foto", widget: "list", i18n: "duplicate", label_singular: "foto", summary: "{{didascalia}}", collapsed: true,
-      hint: "Trascina per cambiare l'ordine. Le foto caricate vengono ridotte e convertite in WebP in automatico.",
-      fields: [
-        { label: "Foto", name: "src", widget: "image" },
-        { label: "Didascalia (per Google e accessibilità)", name: "didascalia", widget: "string", i18n: true, required: false, hint: "Poche parole su cosa si vede. Compare sulla foto e a schermo intero. Es. Lo scambio degli anelli" },
-        { label: "Mostra nella home", name: "home", widget: "boolean", default: false, required: false, hint: "Per i matrimoni Novità: fino a quattro foto nella striscia sotto la descrizione in home." },
-      ] },
-    { label: "Crediti", name: "crediti", widget: "list", i18n: "duplicate", required: false, label_singular: "credito", summary: "{{ruolo}}: {{nome}}",
-      hint: "Facoltativi. Compaiono sotto la descrizione. Es. Fotografia: Nome Cognome",
-      fields: [
-        { label: "Ruolo", name: "ruolo", widget: "string", i18n: true, hint: "Es. Fotografia, Fiori, Location" },
-        { label: "Nome", name: "nome", widget: "string" },
-      ] },
-    { label: "Google (titolo e descrizione nei risultati di ricerca)", name: "seo", widget: "object", i18n: true, required: false, collapsed: true,
-      hint: "Se lasci vuoto, il sito usa il titolo e la descrizione del matrimonio.",
-      fields: [
-        { label: "Titolo per Google (massimo 60 caratteri)", name: "titolo", widget: "string", i18n: true, required: false },
-        { label: "Descrizione per Google (massimo 155 caratteri)", name: "descrizione", widget: "text", i18n: true, required: false },
-      ] },
+    { label: "1. Nome del matrimonio", name: "titolo", widget: "string", i18n: true, hint: "Breve. Esempio: Nozze in masseria" },
+    { label: "2. Racconta il matrimonio in 2 o 3 frasi", name: "descrizione", widget: "text", i18n: true, hint: "Chi erano gli sposi, dove, cosa hai preparato per loro." },
+    { label: "3. Tutte le foto", name: "foto", widget: "image", multiple: true, min: 1, i18n: "duplicate",
+      hint: "Premi «Sfoglia», poi «Carica»: puoi sceglierne tante insieme. Vanno bene anche quelle del telefono." },
+    { label: "4. La foto più bella", name: "copertina", widget: "image", i18n: "duplicate", hint: "Premi «Sfoglia» e scegline una di quelle caricate, meglio se orizzontale. È quella grande in cima alla pagina." },
+    { label: "Nascondi dal sito", name: "bozza", widget: "boolean", default: false, i18n: "duplicate", required: false,
+      hint: "Acceso: il matrimonio resta salvato qui, ma sul sito non si vede." },
+    // campi tecnici: non si vedono, ma i valori già salvati restano
+    { label: "Indirizzo storico", name: "numero", widget: "hidden", i18n: "duplicate" },
+    { label: "Inquadratura della copertina", name: "inquadratura", widget: "hidden", i18n: "duplicate" },
   ],
 };
 
 /* ---------- Guide ---------- */
 const guide = {
   name: "guide",
-  label: "Guide",
-  label_singular: "Guida",
-  description: "Le guide rispondono alle domande che le coppie fanno a Google e agli assistenti AI. Scrivi in modo diretto, con fatti e numeri.",
+  label: "Guide per gli sposi",
+  label_singular: "guida",
+  icon: "menu_book",
+  description: "Gli articoli con i consigli.",
   folder: "content/guide",
   path: "{{slug}}/index",
   extension: "md",
@@ -125,53 +113,59 @@ const guide = {
   media_folder: "",
   public_folder: "",
   create: true,
+  delete: true,
+  duplicate: false,
+  reorder: { key: "posizione" },
+  thumbnail: "foto",
   i18n: true,
   slug: "{{titolo}}",
   identifier_field: "titolo",
   summary: "{{titolo}}",
-  sortable_fields: ["posizione", "aggiornato", "titolo"],
+  sortable_fields: { fields: ["posizione", "titolo"], default: { field: "posizione", direction: "ascending" } },
   fields: [
-    { label: "Titolo", name: "titolo", widget: "string", i18n: true, hint: "Meglio come una domanda o una risposta. Es. Quanto costa sposarsi in Puglia" },
-    { label: "Indirizzo della pagina", name: "indirizzo", widget: "string", i18n: true, required: false,
-      hint: "Parte finale dell'indirizzo, solo lettere minuscole e trattini. Es. quanto-costa-sposarsi-in-puglia. Non cambiarlo dopo la pubblicazione. Se lo lasci vuoto si crea dal nome della cartella." },
-    { label: "Descrizione (per Google e per la scheda della guida)", name: "descrizione", widget: "text", i18n: true, hint: "Una frase di circa 150 caratteri." },
-    { label: "In breve", name: "inBreve", widget: "text", i18n: true,
-      hint: "La risposta in 3 o 4 frasi, nel riquadro rosa in cima. Per il grassetto scrivi le parole tra due asterischi, es. **maggio e settembre**." },
-    { label: "Foto", name: "foto", widget: "image", i18n: "duplicate", required: false },
-    { label: "Descrizione della foto", name: "fotoAlt", widget: "string", i18n: true, required: false },
-    { label: "Matrimoni collegati", name: "matrimoni", widget: "relation", collection: "matrimoni", value_field: "{{slug}}", search_fields: ["titolo"], display_fields: ["titolo"],
-      multiple: true, i18n: "duplicate", required: false, hint: "Compaiono in fondo alla guida come esempi. Meglio due." },
-    { label: "Data di aggiornamento", name: "aggiornato", widget: "datetime", time_format: false, date_format: "DD/MM/YYYY", format: "YYYY-MM-DD", i18n: "duplicate", required: false,
-      hint: "Aggiornala quando cambi qualcosa di importante: compare sotto il titolo." },
-    { label: "Posizione nell'elenco", name: "posizione", widget: "number", value_type: "int", min: 1, max: 99, i18n: "duplicate", required: false, hint: "Facoltativa. 1 = prima. Le prime tre compaiono anche in home." },
-    { label: "Bozza (non pubblicata)", name: "bozza", widget: "boolean", default: false, i18n: "duplicate", required: false },
-    { label: "Testo", name: "testo", widget: "markdown", i18n: true,
-      hint: "Usa i titoli (H2) per le domande. Per le tabelle e i link usa i pulsanti dell'editor." },
+    { label: "1. Titolo", name: "titolo", widget: "string", i18n: true, hint: "Esempio: Quanto costa sposarsi in Puglia" },
+    { label: "2. Di cosa parla, in una frase", name: "descrizione", widget: "text", i18n: true, hint: "È la frase che si legge anche su Google." },
+    { label: "3. La risposta in breve", name: "inBreve", widget: "text", i18n: true, hint: "Tre o quattro frasi: compaiono nel riquadro rosa in cima. Le parole tra due asterischi, come `**maggio**`, diventano in grassetto." },
+    { label: "4. Il testo della guida", name: "testo", widget: "markdown", i18n: true, modes: ["rich_text"],
+      buttons: ["bold", "italic", "link", "heading-two", "heading-three", "bulleted-list", "numbered-list", "quote"], editor_components: [] },
+    { label: "5. Foto", name: "foto", widget: "image", i18n: "duplicate", required: false },
+    { label: "Data di oggi", name: "aggiornato", widget: "datetime", time_format: false, date_format: "DD/MM/YYYY", format: "YYYY-MM-DD", default: "{{now}}", i18n: "duplicate", required: false,
+      hint: "Quando cambi la guida metti la data di oggi: si vede sotto il titolo." },
+    { label: "Nascondi dal sito", name: "bozza", widget: "boolean", default: false, i18n: "duplicate", required: false,
+      hint: "Acceso: la guida resta salvata qui, ma sul sito non si vede." },
+    { label: "Indirizzo della pagina", name: "indirizzo", widget: "hidden", i18n: true },
+    { label: "Descrizione della foto", name: "fotoAlt", widget: "hidden", i18n: true },
+    { label: "Matrimoni collegati", name: "matrimoni", widget: "hidden", i18n: "duplicate" },
   ],
 };
 
-/* ---------- Testi e dati del sito ---------- */
-const dati = {
-  name: "dati",
-  label: "Testi e dati del sito",
-  description: "I testi di ogni pagina, i contatti, le FAQ e le recensioni. Dopo il salvataggio il sito si aggiorna in 1-2 minuti.",
-  i18n: true,
-  files: FILES.map((F) => clean({
-    name: F.file,
-    label: F.label,
-    file: `content/dati/${F.file}.json`,
-    description: F.description,
-    i18n: true,
-    fields: F.fields.map(field),
-  })),
-};
+/* ---------- le altre voci: ognuna è uno o più file di lib/testi.js ---------- */
+const voce = (name, label, icon, description, files) => ({
+  name, label, icon, description, i18n: true,
+  files: files.map((id) => {
+    const F = FILES.find((x) => x.file === id);
+    return clean({
+      name: F.file,
+      label: F.label,
+      file: `content/dati/${F.file}.json`,
+      i18n: true,
+      fields: F.fields.map((f) => field(f, NASCOSTI[id] || [])),
+    });
+  }),
+});
+
+/* le voci fatte di una scheda sola si aprono direttamente, senza passare da un elenco con una riga */
+const scheda = (file, label, icon) => ({ ...voce("", "", icon, "", [file]).files[0], label, icon });
 
 const config = {
+  app_title: "Il sito di Mary Longo",
+  logo: { src: "/assets/img/msn-300x300.png", show_in_header: true },
   backend: {
     name: "github",
     repo: REPO,
     branch: "main",
     base_url: "https://api.netlify.com",
+    auth_methods: ["oauth"],
     commit_messages: {
       create: "Nuovo {{collection}}: {{slug}}",
       update: "Aggiornato {{collection}}: {{slug}}",
@@ -183,7 +177,8 @@ const config = {
   output: { omit_empty_optional_fields: true },
   site_url: SITE_URL,
   display_url: SITE_URL,
-  logo_url: "/assets/img/msn-300x300.png",
+  editor: { preview: false, second_pane: false },
+  slug: { encoding: "ascii", clean_accents: true },
   media_folder: IMAGES_DIR,
   public_folder: IMAGES_PUBLIC,
   media_libraries: {
@@ -194,24 +189,46 @@ const config = {
         transformations: { raster_image: { format: "webp", quality: 80, width: 2000, height: 2000 } },
       },
     },
+    stock_assets: false, // solo foto vere di Mary, niente archivi da internet
   },
   i18n: { structure: "single_file", locales: ["it", "en", "fr", "es"], default_locale: "it" },
-  collections: [matrimoni, guide, dati],
+  collections: [
+    matrimoni,
+    guide,
+    voce("pagine", "Pagine del sito", "edit_note", "Premi sulla pagina che vuoi cambiare.", ["home", "chi-sono", "wedding", "eventi", "portfolio", "contatti", "guide-pagina"]),
+  ],
+  singletons: [
+    scheda("recensioni", "Recensioni", "star"),
+    scheda("faq", "Domande frequenti", "help"),
+    scheda("attivita", "Telefono e orari", "call"),
+  ],
 };
 
 /* i campi da tradurre sono obbligatori solo in italiano: Mary può salvare anche senza traduzioni
    (dove una lingua è vuota il sito mostra il testo italiano, vedi lib/contenuti.js) */
 const soloItaliano = (fields) => {
   for (const f of fields || []) {
-    if (f.i18n === true && f.required !== false) f.required = ["it"];
+    if (f.widget !== "hidden" && f.i18n === true && f.required !== false) f.required = ["it"];
     soloItaliano(f.fields);
   }
 };
-for (const c of config.collections) { soloItaliano(c.fields); for (const file of c.files || []) soloItaliano(file.fields); }
+/* la finestra delle foto mostra una cosa sola: matrimoni e guide le foto della scheda, le pagine le foto del sito */
+const sceltaFoto = (fields, cartella) => {
+  for (const f of fields || []) {
+    if (f.widget === "image") { f.choose_url = false; f.media_libraries = { default: { config: { folders: [cartella] } } }; }
+    sceltaFoto(f.fields, cartella);
+  }
+};
+for (const c of config.collections) {
+  soloItaliano(c.fields); sceltaFoto(c.fields, "entry");
+  for (const file of c.files || []) { soloItaliano(file.fields); sceltaFoto(file.fields, "global"); }
+}
+for (const file of config.singletons) { soloItaliano(file.fields); sceltaFoto(file.fields, "global"); }
 
 let out = yaml.safeDump(config, { lineWidth: -1, noRefs: true, quotingType: '"' });
 const comment = (find, text) => { out = out.replace(find, text + "\n" + find); };
-comment("backend:", `# Pannello contenuti del sito di Mary Longo Wedding Planner (Sveltia CMS, compatibile Decap).
+comment("backend:", `# Pannello contenuti del sito di Mary Longo Wedding Planner (Sveltia CMS 5).
+# Pensato per chi usa poco il computer: poche voci, parole semplici, una sola colonna, campi tecnici nascosti.
 # Ogni salvataggio crea un commit su GitHub e Netlify ripubblica il sito in 1-2 minuti.
 # NON modificare a mano: il file è generato da tools/genera-pannello.js partendo da lib/testi.js
 # (campi dei Testi e dati) e dalle definizioni di Matrimoni e Guide nello stesso script.
@@ -222,11 +239,10 @@ comment("media_folder:", "# immagini delle pagine (testate, fasce, Instagram...)
 comment("media_libraries:", `# le immagini caricate vengono ridotte (lato lungo max 2000 px) e convertite in WebP prima dell'invio,
 # con nomi senza spazi né accenti (es. "Foto Sposi.JPG" diventa "foto-sposi.webp");
 # poi il build crea da ognuna tre versioni WebP compresse (2048, 1400 e 900 px) e il sito sceglie quella adatta allo schermo`);
-comment("i18n:", `# quattro lingue in un solo file per contenuto: Mary scrive in italiano e traduce con il pulsante di traduzione
-# (serve una chiave Google Cloud Translation o Gemini nelle impostazioni del pannello)`);
+comment("i18n:", `# quattro lingue in un solo file per contenuto. Mary vede e scrive solo l'italiano (le altre lingue sono nascoste
+# in site/admin/index.html); le traduzioni le aggiorniamo noi: node tools/da-tradurre.js`);
 comment("  - name: matrimoni", "  # ---------------------------------------------------------------- MATRIMONI (Real Wedding)");
 comment("  - name: guide", "  # ---------------------------------------------------------------- GUIDE");
-comment("  - name: dati", "  # ---------------------------------------------------------------- TESTI E DATI DEL SITO");
 
 const dest = path.join(__dirname, "..", "site", "admin", "config.yml");
 fs.mkdirSync(path.dirname(dest), { recursive: true });

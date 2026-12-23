@@ -4,12 +4,111 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>Gestione contenuti · Mary Longo Wedding Planner</title>
+  <title>Il sito di Mary Longo</title>
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/msn-150x150.png" />
   <link rel="apple-touch-icon" href="/assets/img/msn-300x300.png" />
+  <style>
+    /* Pannello nei colori e nel carattere del sito (rosa del logo, Jost), con testi e pulsanti grandi.
+       Solo variabili di Sveltia CMS. */
+    @font-face { font-family: 'Jost Mary'; src: url('/assets/fonts/jost-400-latin.woff2') format('woff2'); font-weight: 100 450; font-display: swap; }
+    @font-face { font-family: 'Jost Mary'; src: url('/assets/fonts/jost-500-latin.woff2') format('woff2'); font-weight: 451 900; font-display: swap; }
+    :root:root,
+    :root:root[data-theme] {
+      --sui-base-hue: 14;
+      --sui-font-family-default: 'Jost Mary', system-ui, sans-serif;
+      --sui-font-size-x-small: 14px;
+      --sui-font-size-small: 16px;
+      --sui-font-size-default: 18px;
+      --sui-font-size-large: 20px;
+      --sui-font-size-x-large: 24px;
+      --sui-control-medium-height: 44px;
+      --sui-checkbox-height: 26px;
+    }
+    /* selettore rinforzato: le regole del tema chiaro di Sveltia arrivano dopo questo stile */
+    :root:root:not([data-theme='dark']) {
+      --sui-primary-accent-color: #a4695a;
+      --sui-primary-accent-color-light: #b87b6b;
+      --sui-primary-accent-color-dark: #844f42;
+      --sui-primary-accent-color-text: #8a5446;
+    }
+
+    /* Vista semplice, quella di Mary: restano solo i comandi che le servono. Le scritte dei pulsanti sono quelle di
+       Sveltia in italiano: se in futuro cambiassero, i comandi tornerebbero soltanto visibili, senza rompere niente.
+       Per vedere tutto (lingue, traduzioni, eliminazione, file) aprire /admin/?completo */
+    .semplice #first-pane-header:has([aria-label='Cambia Lingua']),
+    .semplice .content-editor .sidebar:has([aria-label='Pannelli Laterali']),
+    .semplice [aria-label='Mostra Opzioni Campo'],
+    .semplice section.field > header [aria-label='Traduci'],
+    .semplice section.field :is([data-label='Espandi tutto'], [data-label='Comprimi tutto']),
+    .semplice section.field [aria-label='Rinomina'],
+    .semplice section.field [aria-label='Opzioni Elemento'],
+    .semplice section.field [aria-label='Incolla Elemento'],
+    .semplice [aria-label='Elenco delle Collezioni'] .option-group > .label,
+    .semplice section[data-field-type='object'] > .field-wrapper > .wrapper > .header,
+    .semplice [aria-label='File Multimediali'],
+    .semplice [aria-label='Crea Voce o File Multimediali'],
+    .semplice [aria-label='Elimina Voci Selezionate'],
+    .semplice [role='toolbar'][aria-label='Elenco delle Voci'],
+    .semplice [role='toolbar'][aria-label='Elenco dei File'],
+    .semplice #collection-container [role='row'] [role='gridcell']:has([role='checkbox']),
+    .semplice [aria-label='Elenco delle Collezioni'] .count,
+    .semplice .search-bar,
+    /* finestra delle foto: niente colonna delle cartelle quando ce n'è una sola, niente elenco/griglia */
+    .semplice [role='dialog'] :is([aria-label='Passa alla Vista a Elenco'], [aria-label='Passa alla Vista a Griglia']),
+    .semplice [role='dialog'] .nav:has([aria-label='Posizioni']),
+    .semplice [role='dialog'] [role='radiogroup'][aria-label='Cambia Vista'],
+    .semplice [aria-label='Incolla Immagine'] { display: none !important; }
+    .semplice [role='dialog'] .empty-state { font-size: 0; }
+    .semplice [role='dialog'] .empty-state::after { content: 'Premi «Carica» e scegli le foto.'; font-size: 20px; }
+    .semplice section[data-field-type='object'] > .field-wrapper > .wrapper { border-color: transparent !important; }
+    /* titolo della scheda: solo il suo nome, senza «Matrimoni ›» davanti */
+    .semplice .content-editor h2 .truncated-text:has(bdi ~ bdi) { font-size: 0; }
+    .semplice .content-editor h2 .truncated-text bdi:last-of-type { font-size: var(--sui-font-size-x-large); }
+    /* frecce e X delle liste sempre visibili, non solo passandoci sopra col mouse */
+    .semplice section.field .item .header .end button { opacity: 1 !important; }
+    /* telefono: il pulsante tondo con la matita diventa «Nuovo» */
+    .semplice .floating-action-button-wrapper button.iconic { width: auto !important; aspect-ratio: auto !important; padding: 0 20px !important; gap: 8px; border-radius: 999px !important; }
+    .semplice .floating-action-button-wrapper button.iconic::after { content: 'Nuovo'; font-size: 18px; }
+    /* i due pulsanti in alto hanno la scritta, non solo l'icona */
+    .semplice [aria-label='Cambia Pagina'] button { width: auto !important; aspect-ratio: auto !important; padding: 0 14px !important; gap: 8px; }
+    .semplice [aria-label='Cambia Pagina'] [aria-label='Menu']::after { content: 'Aiuto'; }
+    .semplice [aria-label='Cambia Pagina'] [aria-label='Contenuti']::after { content: 'Modifica'; }
+    .semplice [aria-label='Cambia Pagina'] [aria-label='Come si fa']::after { content: 'Come si fa'; }
+  </style>
 </head>
 <body>
-  <!-- Sveltia CMS (compatibile Decap), versione fissa: legge /admin/config.yml -->
-  <script src="https://unpkg.com/@sveltia/cms@0.256.1/dist/sveltia-cms.js" type="module"></script>
+  <!-- Sveltia CMS 5, versione fissa: legge /admin/config.yml -->
+  <script>
+    if (!/[?&]completo/.test(location.search)) document.documentElement.classList.add('semplice');
+    // sempre chiaro, come il sito, finché non si sceglie altro nelle impostazioni
+    try {
+      const p = JSON.parse(localStorage.getItem('sveltia-cms.prefs') || '{}');
+      if (!p.theme || p.theme === 'auto') localStorage.setItem('sveltia-cms.prefs', JSON.stringify({ ...p, theme: 'light' }));
+    } catch {}
+  </script>
+  <script src="https://unpkg.com/@sveltia/cms@5.9.0/dist/sveltia-cms.js"></script>
+  <script>
+    // spiegazioni passo per passo dentro il pannello, sempre a portata di mano
+    // vista semplice: dal menu coi tre puntini spariscono i comandi tecnici o che svuotano la scheda
+    if (document.documentElement.classList.contains('semplice')) {
+      const via = /^(Modifica Slug|Ripristina Predefiniti|Cancella Tutto)$/;
+      new MutationObserver(() => {
+        for (const m of document.querySelectorAll('[role="menuitem"]')) if (via.test(m.textContent.trim())) m.style.display = 'none';
+      }).observe(document.body, { childList: true, subtree: true });
+    }
+    // un matrimonio o una guida nuovi vanno in cima all'elenco (Sveltia li metterebbe in fondo):
+    // posizione negativa, più bassa a ogni aggiunta; premendo «Riordina» diventa 1, 2, 3...
+    window.CMS?.registerEventListener({
+      name: 'preSave',
+      handler: ({ entry }) => {
+        if (!entry.get('newRecord') || !['matrimoni', 'guide'].includes(entry.get('collection'))) return undefined;
+        const prima = -Math.floor(Date.now() / 60000);
+        let e = entry.setIn(['data', 'posizione'], prima);
+        e.get('i18n').keySeq().forEach((l) => { e = e.setIn(['i18n', l, 'data', 'posizione'], prima); });
+        return e;
+      },
+    });
+    window.CMS?.registerCustomPage({ id: 'aiuto', label: 'Come si fa', icon: 'help_center', url: '/admin/guida.html' });
+  </script>
 </body>
 </html>

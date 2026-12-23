@@ -1,0 +1,29 @@
+{
+  "home": [],
+  "didascalie": {
+    "la-tensostruttura-con-lampadari-di-cristallo.webp": {
+      "it": "La tensostruttura con lampadari di cristallo",
+      "en": "The marquee with crystal chandeliers",
+      "fr": "Le chapiteau aux lustres de cristal",
+      "es": "La carpa con lámparas de cristal"
+    },
+    "gli-ultimi-ritocchi-allabito.webp": {
+      "it": "Gli ultimi ritocchi all'abito",
+      "en": "Final touches to the gown",
+      "fr": "Les dernières retouches à la robe",
+      "es": "Los últimos retoques al vestido"
+    },
+    "il-taglio-della-torta-nel-bosco.webp": {
+      "it": "Il taglio della torta nel bosco",
+      "en": "Cutting the cake in the woods",
+      "fr": "La découpe du gâteau dans les bois",
+      "es": "El corte de la tarta en el bosque"
+    },
+    "il-ballo-degli-sposi-tra-gli-ospiti.webp": {
+      "it": "Il ballo degli sposi tra gli ospiti",
+      "en": "The couple's dance among the guests",
+      "fr": "La danse des mariés parmi les invités",
+      "es": "El baile de los novios entre los invitados"
+    }
+  }
+}

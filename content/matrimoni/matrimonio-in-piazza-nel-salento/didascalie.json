@@ -1,0 +1,383 @@
+{
+  "home": [],
+  "didascalie": {
+    "la-piazza-e-la-chiesa-barocca-dallalto-durante-il-rito.webp": {
+      "it": "La piazza e la chiesa barocca dall'alto, durante il rito",
+      "en": "The square and the Baroque church from above, during the ceremony",
+      "fr": "La place et l'église baroque vues d'en haut, pendant la cérémonie",
+      "es": "La plaza y la iglesia barroca desde lo alto, durante la ceremonia"
+    },
+    "il-mare-del-salento-e-il-paese-bianco.webp": {
+      "it": "Il mare del Salento e il paese bianco",
+      "en": "The Salento sea and the white village",
+      "fr": "La mer du Salento et le village blanc",
+      "es": "El mar del Salento y el pueblo blanco"
+    },
+    "i-dettagli-della-sposa-lettera-occhiali-e-videocamera.webp": {
+      "it": "I dettagli della sposa: lettera, occhiali e videocamera",
+      "en": "The bride's details: a letter, glasses and a camcorder",
+      "fr": "Les détails de la mariée : lettre, lunettes et caméscope",
+      "es": "Los detalles de la novia: carta, gafas y videocámara"
+    },
+    "gli-orecchini-della-sposa.webp": {
+      "it": "Gli orecchini della sposa",
+      "en": "The bride's earrings",
+      "fr": "Les boucles d'oreilles de la mariée",
+      "es": "Los pendientes de la novia"
+    },
+    "la-sposa-allo-specchio.webp": {
+      "it": "La sposa allo specchio",
+      "en": "The bride at the mirror",
+      "fr": "La mariée devant le miroir",
+      "es": "La novia frente al espejo"
+    },
+    "affacciata-sul-paese-e-sul-mare.webp": {
+      "it": "Affacciata sul paese e sul mare",
+      "en": "Looking out over the village and the sea",
+      "fr": "Face au village et à la mer",
+      "es": "Asomada al pueblo y al mar"
+    },
+    "gli-ultimi-ritocchi-al-trucco.webp": {
+      "it": "Gli ultimi ritocchi al trucco",
+      "en": "The final make-up touches",
+      "fr": "Les dernières retouches du maquillage",
+      "es": "Los últimos retoques de maquillaje"
+    },
+    "un-velo-di-cipria-prima-di-vestirsi.webp": {
+      "it": "Un velo di cipria prima di vestirsi",
+      "en": "A touch of powder before getting dressed",
+      "fr": "Un voile de poudre avant de s'habiller",
+      "es": "Un toque de polvos antes de vestirse"
+    },
+    "la-sposa-sfiora-il-suo-abito.webp": {
+      "it": "La sposa sfiora il suo abito",
+      "en": "The bride touching her gown",
+      "fr": "La mariée effleure sa robe",
+      "es": "La novia roza su vestido"
+    },
+    "unamica-filma-i-preparativi.webp": {
+      "it": "Un'amica filma i preparativi",
+      "en": "A friend filming the preparations",
+      "fr": "Une amie filme les préparatifs",
+      "es": "Una amiga graba los preparativos"
+    },
+    "labito-da-sposa-pronto.webp": {
+      "it": "L'abito da sposa, pronto",
+      "en": "The wedding gown, ready",
+      "fr": "La robe de mariée, prête",
+      "es": "El vestido de novia, listo"
+    },
+    "le-donne-di-casa-intorno-allabito.webp": {
+      "it": "Le donne di casa intorno all'abito",
+      "en": "The women of the family around the gown",
+      "fr": "Les femmes de la famille autour de la robe",
+      "es": "Las mujeres de la familia alrededor del vestido"
+    },
+    "le-amiche-aiutano-la-sposa-a-vestirsi.webp": {
+      "it": "Le amiche aiutano la sposa a vestirsi",
+      "en": "Friends helping the bride get dressed",
+      "fr": "Les amies aident la mariée à s'habiller",
+      "es": "Las amigas ayudan a la novia a vestirse"
+    },
+    "un-momento-di-gioia-con-la-damigella.webp": {
+      "it": "Un momento di gioia con la damigella",
+      "en": "A moment of joy with the bridesmaid",
+      "fr": "Un moment de joie avec la demoiselle d'honneur",
+      "es": "Un momento de alegría con la dama de honor"
+    },
+    "un-abbraccio-prima-di-uscire.webp": {
+      "it": "Un abbraccio prima di uscire",
+      "en": "A hug before leaving",
+      "fr": "Une étreinte avant de partir",
+      "es": "Un abrazo antes de salir"
+    },
+    "un-attimo-di-quiete-nella-stanza.webp": {
+      "it": "Un attimo di quiete nella stanza",
+      "en": "A quiet moment in the room",
+      "fr": "Un instant de calme dans la chambre",
+      "es": "Un momento de calma en la habitación"
+    },
+    "la-sposa-e-il-suo-strascico.webp": {
+      "it": "La sposa e il suo strascico",
+      "en": "The bride and her train",
+      "fr": "La mariée et sa traîne",
+      "es": "La novia y su cola"
+    },
+    "un-sorriso-appoggiata-alla-poltrona.webp": {
+      "it": "Un sorriso, appoggiata alla poltrona",
+      "en": "A smile, resting on the armchair",
+      "fr": "Un sourire, appuyée sur le fauteuil",
+      "es": "Una sonrisa, apoyada en el sillón"
+    },
+    "il-velo-e-la-poltrona.webp": {
+      "it": "Il velo e la poltrona",
+      "en": "The veil and the armchair",
+      "fr": "Le voile et le fauteuil",
+      "es": "El velo y el sillón"
+    },
+    "il-bouquet-contro-il-muro-di-pietra.webp": {
+      "it": "Il bouquet contro il muro di pietra",
+      "en": "The bouquet against the stone wall",
+      "fr": "Le bouquet contre le mur de pierre",
+      "es": "El ramo contra el muro de piedra"
+    },
+    "un-ultimo-sguardo-prima-della-cerimonia.webp": {
+      "it": "Un ultimo sguardo prima della cerimonia",
+      "en": "One last look before the ceremony",
+      "fr": "Un dernier regard avant la cérémonie",
+      "es": "Una última mirada antes de la ceremonia"
+    },
+    "seduta-sotto-il-velo.webp": {
+      "it": "Seduta sotto il velo",
+      "en": "Seated beneath the veil",
+      "fr": "Assise sous le voile",
+      "es": "Sentada bajo el velo"
+    },
+    "il-bouquet-di-fiori-di-campo.webp": {
+      "it": "Il bouquet di fiori di campo",
+      "en": "The wildflower bouquet",
+      "fr": "Le bouquet de fleurs des champs",
+      "es": "El ramo de flores silvestres"
+    },
+    "ritratto-della-sposa.webp": {
+      "it": "Ritratto della sposa",
+      "en": "Portrait of the bride",
+      "fr": "Portrait de la mariée",
+      "es": "Retrato de la novia"
+    },
+    "foto-di-gruppo-prima-della-cerimonia.webp": {
+      "it": "Foto di gruppo prima della cerimonia",
+      "en": "Group photo before the ceremony",
+      "fr": "Photo de groupe avant la cérémonie",
+      "es": "Foto de grupo antes de la ceremonia"
+    },
+    "sorrisi-in-famiglia.webp": {
+      "it": "Sorrisi in famiglia",
+      "en": "Family smiles",
+      "fr": "Sourires en famille",
+      "es": "Sonrisas en familia"
+    },
+    "il-ritratto-di-famiglia.webp": {
+      "it": "Il ritratto di famiglia",
+      "en": "The family portrait",
+      "fr": "Le portrait de famille",
+      "es": "El retrato de familia"
+    },
+    "il-ritratto-di-famiglia-a-colori.webp": {
+      "it": "Il ritratto di famiglia, a colori",
+      "en": "The family portrait, in colour",
+      "fr": "Le portrait de famille, en couleur",
+      "es": "El retrato de familia, en color"
+    },
+    "in-attesa-della-sposa.webp": {
+      "it": "In attesa della sposa",
+      "en": "Waiting for the bride",
+      "fr": "En attendant la mariée",
+      "es": "Esperando a la novia"
+    },
+    "un-ritratto-in-bianco-e-nero.webp": {
+      "it": "Un ritratto in bianco e nero",
+      "en": "A black-and-white portrait",
+      "fr": "Un portrait en noir et blanc",
+      "es": "Un retrato en blanco y negro"
+    },
+    "lo-sposo-tra-i-vicoli-del-paese.webp": {
+      "it": "Lo sposo tra i vicoli del paese",
+      "en": "The groom in the village lanes",
+      "fr": "Le marié dans les ruelles du village",
+      "es": "El novio entre las callejuelas del pueblo"
+    },
+    "la-sposa-raggiunge-lo-sposo-in-piazza.webp": {
+      "it": "La sposa raggiunge lo sposo in piazza",
+      "en": "The bride joins the groom in the square",
+      "fr": "La mariée rejoint le marié sur la place",
+      "es": "La novia se reúne con el novio en la plaza"
+    },
+    "lincontro-degli-sposi-nella-piazza.webp": {
+      "it": "L'incontro degli sposi nella piazza",
+      "en": "The couple meeting in the square",
+      "fr": "La rencontre des mariés sur la place",
+      "es": "El encuentro de los novios en la plaza"
+    },
+    "una-lacrima-di-emozione-durante-il-rito.webp": {
+      "it": "Una lacrima di emozione durante il rito",
+      "en": "A tear of emotion during the ceremony",
+      "fr": "Une larme d'émotion pendant la cérémonie",
+      "es": "Una lágrima de emoción durante la ceremonia"
+    },
+    "lo-sguardo-della-sposa-durante-le-promesse.webp": {
+      "it": "Lo sguardo della sposa durante le promesse",
+      "en": "The bride's gaze during the vows",
+      "fr": "Le regard de la mariée pendant les vœux",
+      "es": "La mirada de la novia durante las promesas"
+    },
+    "il-rito-davanti-al-portale-della-chiesa.webp": {
+      "it": "Il rito davanti al portale della chiesa",
+      "en": "The ceremony in front of the church doorway",
+      "fr": "La cérémonie devant le portail de l'église",
+      "es": "La ceremonia ante el portal de la iglesia"
+    },
+    "gli-abbracci-dopo-il-si.webp": {
+      "it": "Gli abbracci dopo il sì",
+      "en": "Hugs after the “I do”",
+      "fr": "Les embrassades après le « oui »",
+      "es": "Los abrazos tras el «sí»"
+    },
+    "il-bacio-tra-gli-applausi.webp": {
+      "it": "Il bacio tra gli applausi",
+      "en": "The kiss amid the applause",
+      "fr": "Le baiser sous les applaudissements",
+      "es": "El beso entre aplausos"
+    },
+    "la-piazza-in-festa-vista-dallalto.webp": {
+      "it": "La piazza in festa, vista dall'alto",
+      "en": "The square celebrating, seen from above",
+      "fr": "La place en fête, vue d'en haut",
+      "es": "La plaza en fiesta, vista desde lo alto"
+    },
+    "gli-sposi-davanti-al-portale-barocco.webp": {
+      "it": "Gli sposi davanti al portale barocco",
+      "en": "The couple in front of the Baroque doorway",
+      "fr": "Les mariés devant le portail baroque",
+      "es": "Los novios ante el portal barroco"
+    },
+    "sulla-scalinata-della-chiesa.webp": {
+      "it": "Sulla scalinata della chiesa",
+      "en": "On the church steps",
+      "fr": "Sur les marches de l'église",
+      "es": "En la escalinata de la iglesia"
+    },
+    "la-sposa-sui-gradini-lo-sposo-al-portale.webp": {
+      "it": "La sposa sui gradini, lo sposo al portale",
+      "en": "The bride on the steps, the groom at the doorway",
+      "fr": "La mariée sur les marches, le marié au portail",
+      "es": "La novia en los escalones, el novio en el portal"
+    },
+    "un-ritratto-sui-gradini-in-bianco-e-nero.webp": {
+      "it": "Un ritratto sui gradini, in bianco e nero",
+      "en": "A portrait on the steps, in black and white",
+      "fr": "Un portrait sur les marches, en noir et blanc",
+      "es": "Un retrato en los escalones, en blanco y negro"
+    },
+    "sorrisi-davanti-alla-chiesa.webp": {
+      "it": "Sorrisi davanti alla chiesa",
+      "en": "Smiles in front of the church",
+      "fr": "Sourires devant l'église",
+      "es": "Sonrisas frente a la iglesia"
+    },
+    "un-bacio-e-il-bouquet-colorato.webp": {
+      "it": "Un bacio e il bouquet colorato",
+      "en": "A kiss and the colourful bouquet",
+      "fr": "Un baiser et le bouquet coloré",
+      "es": "Un beso y el ramo de colores"
+    },
+    "sotto-il-velo-al-calare-della-sera.webp": {
+      "it": "Sotto il velo, al calare della sera",
+      "en": "Under the veil, as evening falls",
+      "fr": "Sous le voile, à la tombée du soir",
+      "es": "Bajo el velo, al caer la tarde"
+    },
+    "un-bacio-sotto-il-velo.webp": {
+      "it": "Un bacio sotto il velo",
+      "en": "A kiss under the veil",
+      "fr": "Un baiser sous le voile",
+      "es": "Un beso bajo el velo"
+    },
+    "abbracciati-sotto-il-velo.webp": {
+      "it": "Abbracciati sotto il velo",
+      "en": "Embracing under the veil",
+      "fr": "Enlacés sous le voile",
+      "es": "Abrazados bajo el velo"
+    },
+    "un-bacio-tra-le-pietre-del-paese.webp": {
+      "it": "Un bacio tra le pietre del paese",
+      "en": "A kiss among the village stones",
+      "fr": "Un baiser entre les pierres du village",
+      "es": "Un beso entre las piedras del pueblo"
+    },
+    "sotto-il-velo-e-le-luci-della-festa.webp": {
+      "it": "Sotto il velo e le luci della festa",
+      "en": "Beneath the veil and the party lights",
+      "fr": "Sous le voile et les lumières de la fête",
+      "es": "Bajo el velo y las luces de la fiesta"
+    },
+    "la-pasta-fatta-a-mano-con-le-signore-del-paese.webp": {
+      "it": "La pasta fatta a mano con le signore del paese",
+      "en": "Handmade pasta with the village ladies",
+      "fr": "Les pâtes faites main avec les dames du village",
+      "es": "La pasta hecha a mano con las señoras del pueblo"
+    },
+    "le-signore-del-paese-festeggiano-gli-sposi.webp": {
+      "it": "Le signore del paese festeggiano gli sposi",
+      "en": "The village ladies celebrating the couple",
+      "fr": "Les dames du village fêtent les mariés",
+      "es": "Las señoras del pueblo celebran a los novios"
+    },
+    "seduti-in-piazza-con-la-gente-del-paese.webp": {
+      "it": "Seduti in piazza con la gente del paese",
+      "en": "Sitting in the square with the villagers",
+      "fr": "Assis sur la place avec les habitants",
+      "es": "Sentados en la plaza con la gente del pueblo"
+    },
+    "la-cena-sotto-il-pergolato-tra-lanterne-e-cactus.webp": {
+      "it": "La cena sotto il pergolato, tra lanterne e cactus",
+      "en": "Dinner under the pergola, among lanterns and cacti",
+      "fr": "Le dîner sous la pergola, entre lanternes et cactus",
+      "es": "La cena bajo la pérgola, entre faroles y cactus"
+    },
+    "la-tavolata-pronta-per-gli-ospiti.webp": {
+      "it": "La tavolata pronta per gli ospiti",
+      "en": "The long table ready for the guests",
+      "fr": "La grande table prête pour les invités",
+      "es": "La mesa larga lista para los invitados"
+    },
+    "la-tavolata-in-piazza.webp": {
+      "it": "La tavolata in piazza",
+      "en": "The long table in the square",
+      "fr": "La grande table sur la place",
+      "es": "La mesa larga en la plaza"
+    },
+    "il-menu-sul-sottopiatto-di-paglia.webp": {
+      "it": "Il menù sul sottopiatto di paglia",
+      "en": "The menu on a woven straw charger",
+      "fr": "Le menu sur le sous-assiette en paille",
+      "es": "El menú sobre el bajoplato de paja"
+    },
+    "gli-sposi-al-bancone-dello-spritz.webp": {
+      "it": "Gli sposi al bancone dello spritz",
+      "en": "The couple at the spritz bar",
+      "fr": "Les mariés au bar à spritz",
+      "es": "Los novios en la barra del spritz"
+    },
+    "la-pizzica-in-piazza.webp": {
+      "it": "La pizzica in piazza",
+      "en": "Pizzica dancing in the square",
+      "fr": "La pizzica sur la place",
+      "es": "La pizzica en la plaza"
+    },
+    "si-balla-con-i-musicisti.webp": {
+      "it": "Si balla con i musicisti",
+      "en": "Dancing with the musicians",
+      "fr": "On danse avec les musiciens",
+      "es": "Se baila con los músicos"
+    },
+    "la-sposa-balla-la-pizzica.webp": {
+      "it": "La sposa balla la pizzica",
+      "en": "The bride dancing the pizzica",
+      "fr": "La mariée danse la pizzica",
+      "es": "La novia baila la pizzica"
+    },
+    "danze-e-tamburelli-fino-a-notte.webp": {
+      "it": "Danze e tamburelli fino a notte",
+      "en": "Dancing and tambourines into the night",
+      "fr": "Danses et tambourins jusque tard",
+      "es": "Bailes y panderetas hasta la noche"
+    },
+    "la-festa-per-le-vie-del-paese.webp": {
+      "it": "La festa per le vie del paese",
+      "en": "The party through the village streets",
+      "fr": "La fête dans les rues du village",
+      "es": "La fiesta por las calles del pueblo"
+    }
+  }
+}
