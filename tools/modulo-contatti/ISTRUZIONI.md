@@ -4,7 +4,7 @@ Ogni richiesta inviata dal modulo del sito:
 - finisce in una riga del foglio **Contatti**;
 - arriva per email a **marylongoweddingplanner@gmail.com**. Rispondendo alla mail si scrive direttamente alla coppia, e ci sono già i pulsanti Chiama e WhatsApp.
 
-Gli invii dei robot vengono scartati senza email e annotati nel foglio **Spam** con il motivo.
+Gli invii dei robot vengono scartati senza email e annotati nel foglio **Spam** con il motivo. I casi dubbi finiscono in **Spam**, ma Mary riceve comunque una email con oggetto "Da controllare".
 
 ## Installazione (10 minuti, una volta sola)
 
@@ -40,7 +40,7 @@ La colonna **WhatsApp** contiene il numero già in formato internazionale (es. +
 | Stessa email: un invio al minuto · massimo 30 richieste l'ora | raffiche di invii |
 | Più di 2 link nel messaggio, o link nel nome | spam pubblicitario |
 
-Al robot il sito risponde comunque "inviato", così non capisce di essere stato bloccato. Se una richiesta vera finisce per errore nel foglio Spam, è lì con il motivo.
+Al robot il sito risponde comunque "inviato", così non capisce di essere stato bloccato. Compilazione troppo rapida, molti link e stessa email entro un minuto sono casi dubbi: Mary riceve una email "Da controllare" e la richiesta è nel foglio Spam con il motivo.
 
 I valori si cambiano in `CONFIG`, all'inizio dello script.
 
