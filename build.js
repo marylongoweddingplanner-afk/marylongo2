@@ -112,7 +112,7 @@ function header(active) {
       <nav class="nav nav--l" aria-label="Menu">
         ${NAV.slice(0, 4).map((n) => navItem(n, active)).join("\n        ")}
       </nav>
-      <a class="brand" href="/" aria-label="Mary Longo Wedding Planner — Home"><img src="${img("logo-maria-longo.jpg")}" srcset="${img("logo-maria-longo.jpg")} 1x, ${img("logo-maria-longo@2x.jpg")} 2x" alt="Mary Longo Wedding Planner" width="281" height="170"></a>
+      <a class="brand" href="/" aria-label="Mary Longo Wedding Planner, Home"><img src="${img("logo-maria-longo.jpg")}" srcset="${img("logo-maria-longo.jpg")} 1x, ${img("logo-maria-longo@2x.jpg")} 2x" alt="Mary Longo Wedding Planner" width="281" height="170"></a>
       <nav class="nav nav--r" aria-label="Menu">
         ${NAV.slice(4).map((n) => navItem(n, active)).join("\n        ")}
       </nav>
@@ -372,7 +372,7 @@ let PROJECTS = [];
 const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV", "XV", "XVI", "XVII", "XVIII", "XIX", "XX"];
 /* didascalia della foto nella lingua della pagina */
 const cap = (o) => (o && o.cap ? o.cap[L] || o.cap.it || "" : "");
-const ALT = "Real Wedding — Mary Longo Wedding Planner";
+const ALT = "Real Wedding | Mary Longo Wedding Planner";
 
 /* Griglia portfolio (3 colonne, la prima copertina occupa 2x2): l'ultima si allarga
    quanto serve per chiudere la riga — nessuna casella vuota */
@@ -382,7 +382,7 @@ const portfolioGrid = () => `
         <div class="pf">
           ${PROJECTS.map((p, i) => `
           <a class="pf__item${pfCls(i)} reveal d${(i % 3) + 1}" href="/real-wedding-${p.n}">
-            <img src="${i === 0 ? ph(p.cover) : sm(p.cover)}" alt="${ALT} — ${t(p.key)}" loading="lazy" decoding="async" style="object-position:${p.pos}">
+            <img src="${i === 0 ? ph(p.cover) : sm(p.cover)}" alt="${ALT}, ${t(p.key)}" loading="lazy" decoding="async" style="object-position:${p.pos}">
             <span class="pf__cap">
               <span class="pf__k">${p.isNew ? `<em class="pf__new">${t("rw.new")}</em>` : ""}Real Wedding · ${p.roman}</span>
               ${tag("span", p.key, 'class="pf__t"')}
@@ -1041,7 +1041,7 @@ pages["contatti.html"] = layout({
 
     <section class="map">
       <div class="map__label">${tag("span", "ct.visit", 'class="kicker"')}<span>${ADDRESS}</span></div>
-      <div class="map__frame" data-map-src="https://www.google.com/maps?q=${encodeURIComponent(ADDRESS)}&output=embed" data-map-title="Mary Longo Wedding Planner — ${ADDRESS}">
+      <div class="map__frame" data-map-src="https://www.google.com/maps?q=${encodeURIComponent(ADDRESS)}&output=embed" data-map-title="Mary Longo Wedding Planner, ${ADDRESS}">
         <div class="map__consent">
           ${tag("p", "cc.mapText")}
           <div class="btn-row">
@@ -1076,7 +1076,7 @@ PROJECTS.forEach((p, idx) => {
   pages[`real-wedding-${p.n}.html`] = layout({
     page: "rw",
     slug: `/real-wedding-${p.n}`,
-    title: p.seo[L].titolo || p.seo.it.titolo || `${name} — Real Wedding ${p.roman} | Mary Longo Wedding Planner`,
+    title: p.seo[L].titolo || p.seo.it.titolo || `${name}, Real Wedding ${p.roman} | Mary Longo Wedding Planner`,
     desc: p.seo[L].descrizione || faqText(t(p.text)),
     image: hd(cover),
     active: "rw",
@@ -1102,14 +1102,14 @@ PROJECTS.forEach((p, idx) => {
         ${p.crediti[L].length ? `<p class="rwh__credits">${p.crediti[L].map((c) => (c.ruolo ? `${c.ruolo}: ` : "") + c.nome).join(" · ")}</p>` : ""}
         <nav class="rwh__nav" aria-label="Real Wedding">${PROJECTS.map((q) => `<a href="/real-wedding-${q.n}"${q.n === p.n ? ' class="is-active" aria-current="page"' : ""}>${q.roman}</a>`).join("")}</nav>
       </div>
-      <div class="rwh__media reveal reveal--img d1"><img src="${hd(cover)}" alt="${attr(p.coverAlt[L] || `${ALT} — ${t(p.key)}`)}" style="object-position:${p.pos}"></div>
+      <div class="rwh__media reveal reveal--img d1"><img src="${hd(cover)}" alt="${attr(p.coverAlt[L] || `${ALT}, ${t(p.key)}`)}" style="object-position:${p.pos}"></div>
     </section>
 
     <section class="sec sec--ivory">
       <div class="wrap">
         <div class="shead reveal"><span class="orn" aria-hidden="true"></span>${tag("span", "rw.gallery", 'class="kicker"')}<h2 class="stitle">${p.photos.length} <span data-i18n="rw.photos">${t("rw.photos")}</span></h2></div>
         <div class="gal">
-          ${p.photos.map((id, i) => `<figure class="gal__item reveal" style="--r:${ratio(id).toFixed(3)}"><img data-lb data-full="${hd(id)}" data-full-m="${id.md}"${cap(id) ? ` data-cap="${attr(cap(id))}"` : ""} src="${sm(id)}" decoding="async" alt="${cap(id) ? attr(cap(id)) + " — " + attr(t(p.key)) : `${ALT} — ${t(p.key)} ${i + 1}`}" loading="lazy">${cap(id) ? `<figcaption>${cap(id)}</figcaption>` : ""}</figure>`).join("\n          ")}
+          ${p.photos.map((id, i) => `<figure class="gal__item reveal" style="--r:${ratio(id).toFixed(3)}"><img data-lb data-full="${hd(id)}" data-full-m="${id.md}"${cap(id) ? ` data-cap="${attr(cap(id))}"` : ""} src="${sm(id)}" decoding="async" alt="${cap(id) ? attr(cap(id)) + ", " + attr(t(p.key)) : `${ALT}, ${t(p.key)} ${i + 1}`}" loading="lazy">${cap(id) ? `<figcaption>${cap(id)}</figcaption>` : ""}</figure>`).join("\n          ")}
         </div>
       </div>
     </section>
@@ -1218,7 +1218,7 @@ async function main() {
   `;
   }
   fs.writeFileSync(path.join(OUT, "sitemap.xml"), sitemap());
-  fs.writeFileSync(path.join(OUT, "robots.txt"), `# Mary Longo Wedding Planner — tutti i motori di ricerca e gli assistenti AI sono benvenuti
+  fs.writeFileSync(path.join(OUT, "robots.txt"), `# Mary Longo Wedding Planner: tutti i motori di ricerca e gli assistenti AI sono benvenuti
   User-agent: *
   Allow: /
   Disallow: /admin/

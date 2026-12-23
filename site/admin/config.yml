@@ -1174,14 +1174,14 @@ collections:
             required: false
           - label: 'Orari: giorni feriali'
             name: orariFeriali
-            hint: 'Es. Lunedì – Venerdì · 9:00 – 18:30'
+            hint: 'Es. Da lunedì a venerdì, dalle 9:00 alle 18:30'
             widget: string
             i18n: true
             required:
               - it
           - label: 'Orari: sabato'
             name: orariSabato
-            hint: 'Es. Sabato · 9:00 – 13:30'
+            hint: 'Es. Sabato, dalle 9:00 alle 13:30'
             widget: string
             i18n: true
             required:

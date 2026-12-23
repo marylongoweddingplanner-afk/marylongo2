@@ -34,7 +34,7 @@
     ],
     "finaleTitolo": "Ogni occasione merita di essere unica",
     "finaleTesto": "Raccontatemi la vostra idea: la trasformeremo in un evento memorabile.",
-    "banda": "/immagini/allestimento-evento.webp"
+    "banda": "/immagini/il-tavolo-dei-dolci.webp"
   },
   "en": {
     "titolo": {
@@ -71,7 +71,7 @@
     ],
     "finaleTitolo": "Every occasion deserves to be unique",
     "finaleTesto": "Tell me your idea: together we will turn it into a memorable event.",
-    "banda": "/immagini/allestimento-evento.webp"
+    "banda": "/immagini/il-tavolo-dei-dolci.webp"
   },
   "fr": {
     "titolo": {
@@ -108,7 +108,7 @@
     ],
     "finaleTitolo": "Chaque occasion mérite d'être unique",
     "finaleTesto": "Racontez-moi votre idée : nous la transformerons en un événement mémorable.",
-    "banda": "/immagini/allestimento-evento.webp"
+    "banda": "/immagini/il-tavolo-dei-dolci.webp"
   },
   "es": {
     "titolo": {
@@ -145,6 +145,6 @@
     ],
     "finaleTitolo": "Cada ocasión merece ser única",
     "finaleTesto": "Contadme vuestra idea: la convertiremos en un evento memorable.",
-    "banda": "/immagini/allestimento-evento.webp"
+    "banda": "/immagini/il-tavolo-dei-dolci.webp"
   }
 }

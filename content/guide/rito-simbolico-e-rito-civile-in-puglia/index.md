@@ -3,7 +3,7 @@ it:
   titolo: 'Rito simbolico e rito civile in Puglia: differenze, luoghi e celebrante in inglese o francese'
   indirizzo: rito-simbolico-e-rito-civile-in-puglia
   descrizione: 'Cos''è il rito simbolico, quando ha valore legale il rito civile, dove si possono celebrare in Puglia e come lavora una celebrante multilingua a Lecce.'
-  inBreve: 'Il **rito civile** ha valore legale ma si celebra solo in municipio o in una location autorizzata dal Comune; il **rito simbolico** non ha effetti legali, quindi si può celebrare ovunque — in spiaggia, in masseria, in giardino — ed è completamente personalizzabile. Io celebro personalmente in **italiano, inglese e francese** (in spagnolo, russo e tedesco con collaboratrici), con riti come la sabbia, la luce e il tie-the-knot.'
+  inBreve: 'Il **rito civile** ha valore legale ma si celebra solo in municipio o in una location autorizzata dal Comune; il **rito simbolico** non ha effetti legali, quindi si può celebrare ovunque (in spiaggia, in masseria, in giardino) ed è completamente personalizzabile. Io celebro personalmente in **italiano, inglese e francese** (in spagnolo, russo e tedesco con collaboratrici), con riti come la sabbia, la luce e il tie-the-knot.'
   foto: la-navata-barocca-e-il-velo-della-sposa.webp
   fotoAlt: La navata barocca e il velo della sposa
   matrimoni:
@@ -41,7 +41,7 @@ en:
   titolo: 'Symbolic vs civil ceremony in Puglia: differences, venues and an English- or French-speaking celebrant'
   indirizzo: symbolic-ceremony-puglia
   descrizione: 'What a symbolic ceremony is, when a civil ceremony is legally binding, where they can take place in Puglia and how a multilingual celebrant in Lecce works.'
-  inBreve: 'A **civil ceremony** is legally binding but can only take place at the town hall or at a venue authorised by the town; a **symbolic ceremony** has no legal effect, so it can be held anywhere — on the beach, in a masseria, in a garden — and fully personalised. I personally officiate in **Italian, English and French** (Spanish, Russian and German with trusted partners), with rituals such as sand, light and tie-the-knot.'
+  inBreve: 'A **civil ceremony** is legally binding but can only take place at the town hall or at a venue authorised by the town; a **symbolic ceremony** has no legal effect, so it can be held anywhere (on the beach, in a masseria, in a garden) and fully personalised. I personally officiate in **Italian, English and French** (Spanish, Russian and German with trusted partners), with rituals such as sand, light and tie-the-knot.'
   foto: la-navata-barocca-e-il-velo-della-sposa.webp
   fotoAlt: The Baroque nave and the bride's veil
   matrimoni:
@@ -79,7 +79,7 @@ fr:
   titolo: 'Cérémonie symbolique ou civile dans les Pouilles : différences, lieux et officiante francophone'
   indirizzo: ceremonie-symbolique-pouilles
   descrizione: 'Qu''est-ce qu''une cérémonie symbolique, quand le mariage civil a une valeur légale, où les célébrer dans les Pouilles et comment travaille une officiante multilingue à Lecce.'
-  inBreve: 'La **cérémonie civile** a une valeur légale mais se célèbre uniquement à la mairie ou dans un lieu autorisé par la commune ; la **cérémonie symbolique** n''a pas d''effet légal, elle peut donc avoir lieu partout — plage, masseria, jardin — et être entièrement personnalisée. J''officie personnellement en **français, anglais et italien** (espagnol, russe et allemand avec des collaboratrices), avec des rituels comme le sable, la lumière et le tie-the-knot.'
+  inBreve: 'La **cérémonie civile** a une valeur légale mais se célèbre uniquement à la mairie ou dans un lieu autorisé par la commune ; la **cérémonie symbolique** n''a pas d''effet légal, elle peut donc avoir lieu partout (plage, masseria, jardin) et être entièrement personnalisée. J''officie personnellement en **français, anglais et italien** (espagnol, russe et allemand avec des collaboratrices), avec des rituels comme le sable, la lumière et le tie-the-knot.'
   foto: la-navata-barocca-e-il-velo-della-sposa.webp
   fotoAlt: La nef baroque et le voile de la mariée
   matrimoni:
@@ -117,7 +117,7 @@ es:
   titolo: 'Ceremonia simbólica o civil en Apulia: diferencias, lugares y oficiante en inglés o francés'
   indirizzo: ceremonia-simbolica-apulia
   descrizione: 'Qué es una ceremonia simbólica, cuándo tiene validez legal la civil, dónde se pueden celebrar en Apulia y cómo trabaja una oficiante multilingüe en Lecce.'
-  inBreve: 'La **ceremonia civil** tiene validez legal pero solo se celebra en el ayuntamiento o en un lugar autorizado por él; la **ceremonia simbólica** no tiene efectos legales, así que puede celebrarse en cualquier lugar — playa, masseria, jardín — y personalizarse por completo. Oficio personalmente en **italiano, inglés y francés** (español, ruso y alemán con colaboradoras), con rituales como la arena, la luz y el tie-the-knot.'
+  inBreve: 'La **ceremonia civil** tiene validez legal pero solo se celebra en el ayuntamiento o en un lugar autorizado por él; la **ceremonia simbólica** no tiene efectos legales, así que puede celebrarse en cualquier lugar (playa, masseria, jardín) y personalizarse por completo. Oficio personalmente en **italiano, inglés y francés** (español, ruso y alemán con colaboradoras), con rituales como la arena, la luz y el tie-the-knot.'
   foto: la-navata-barocca-e-il-velo-della-sposa.webp
   fotoAlt: La nave barroca y el velo de la novia
   matrimoni:

@@ -17,22 +17,22 @@ it:
 
     | Mese | Clima indicativo a Lecce | Per il matrimonio |
     | --- | --- | --- |
-    | Aprile | Massime intorno ai 19–20 °C, qualche pioggia | Primavera in fiore, serve sempre un piano B al coperto |
-    | Maggio | Massime intorno ai 22–24 °C, tra i mesi più asciutti | Ottimo per riti all'aperto e foto nei campi |
-    | Giugno | Massime intorno ai 27–28 °C, giornate lunghissime | Il mese più richiesto: prenotate presto |
+    | Aprile | Massime tra 19 e 20 °C, qualche pioggia | Primavera in fiore, serve sempre un piano B al coperto |
+    | Maggio | Massime tra 22 e 24 °C, tra i mesi più asciutti | Ottimo per riti all'aperto e foto nei campi |
+    | Giugno | Massime tra 27 e 28 °C, giornate lunghissime | Il mese più richiesto: prenotate presto |
     | Luglio e agosto | Massime spesso oltre i 30 °C | Feste serali sul mare; cerimonia nel tardo pomeriggio |
-    | Settembre | Massime intorno ai 26–27 °C, serate miti | Il mio preferito: luce dorata e mare ancora caldo |
-    | Ottobre | Massime intorno ai 22–23 °C, piogge in aumento | Matrimoni intimi, prezzi più morbidi, piano B obbligatorio |
+    | Settembre | Massime tra 26 e 27 °C, serate miti | Il mio preferito: luce dorata e mare ancora caldo |
+    | Ottobre | Massime tra 22 e 23 °C, piogge in aumento | Matrimoni intimi, prezzi più morbidi, piano B obbligatorio |
 
     Valori medi indicativi: il meteo di un singolo giorno può essere diverso.
 
     ## A che ora fare la cerimonia?
 
-    In estate il sole tramonta intorno alle 20:15 a giugno e verso le 19:00 a metà settembre. Per luce morbida e meno caldo consiglio una cerimonia all'aperto 2–3 ore prima del tramonto, con l'aperitivo all'ora d'oro. Sulla costa ionica (Gallipoli, Porto Cesareo) il sole tramonta sul mare; su quella adriatica (Otranto) è perfetta l'alba.
+    In estate il sole tramonta intorno alle 20:15 a giugno e verso le 19:00 a metà settembre. Per luce morbida e meno caldo consiglio una cerimonia all'aperto 2 o 3 ore prima del tramonto, con l'aperitivo all'ora d'oro. Sulla costa ionica (Gallipoli, Porto Cesareo) il sole tramonta sul mare; su quella adriatica (Otranto) è perfetta l'alba.
 
     ## Alta stagione o bassa stagione?
 
-    -   **Maggio, giugno e settembre**: massima disponibilità di bel tempo, ma location e alberghi vanno prenotati anche 12–18 mesi prima.
+    -   **Maggio, giugno e settembre**: massima disponibilità di bel tempo, ma location e alberghi vanno prenotati anche da 12 a 18 mesi prima.
     -   **Agosto**: intorno a Ferragosto (15 agosto) strade, spiagge e alberghi sono pienissimi; ottimo per una festa, più complesso per gli ospiti.
     -   **Aprile e ottobre**: prezzi più morbidi e più scelta di date, anche nei giorni feriali.
 
@@ -55,22 +55,22 @@ en:
 
     | Month | Typical weather in Lecce | For your wedding |
     | --- | --- | --- |
-    | April | Highs around 19–20 °C, some rain | Spring in bloom; always plan an indoor option |
-    | May | Highs around 22–24 °C, among the driest months | Great for outdoor ceremonies and countryside photos |
-    | June | Highs around 27–28 °C, very long days | The most requested month: book early |
+    | April | Highs between 19 and 20 °C, some rain | Spring in bloom; always plan an indoor option |
+    | May | Highs between 22 and 24 °C, among the driest months | Great for outdoor ceremonies and countryside photos |
+    | June | Highs between 27 and 28 °C, very long days | The most requested month: book early |
     | July and August | Highs often above 30 °C | Evening parties by the sea; late-afternoon ceremony |
-    | September | Highs around 26–27 °C, mild evenings | My favourite: golden light and a still-warm sea |
-    | October | Highs around 22–23 °C, more rain | Intimate weddings, gentler prices, plan B essential |
+    | September | Highs between 26 and 27 °C, mild evenings | My favourite: golden light and a still-warm sea |
+    | October | Highs between 22 and 23 °C, more rain | Intimate weddings, gentler prices, plan B essential |
 
     Indicative averages: the weather on a single day can differ.
 
     ## What time should the ceremony be?
 
-    The sun sets around 8:15 pm in June and around 7:00 pm in mid-September. For soft light and less heat I suggest an outdoor ceremony 2–3 hours before sunset, with the aperitif at golden hour. On the Ionian coast (Gallipoli, Porto Cesareo) the sun sets over the sea; on the Adriatic side (Otranto) sunrise is the magic moment.
+    The sun sets around 8:15 pm in June and around 7:00 pm in mid-September. For soft light and less heat I suggest an outdoor ceremony 2 to 3 hours before sunset, with the aperitif at golden hour. On the Ionian coast (Gallipoli, Porto Cesareo) the sun sets over the sea; on the Adriatic side (Otranto) sunrise is the magic moment.
 
     ## High season or shoulder season?
 
-    -   **May, June and September**: the best chance of good weather, but venues and hotels should be booked 12–18 months ahead.
+    -   **May, June and September**: the best chance of good weather, but venues and hotels should be booked 12 to 18 months ahead.
     -   **August**: around Ferragosto (15 August) roads, beaches and hotels are packed; great for a party, harder for guests.
     -   **April and October**: gentler prices and more choice of dates, weekdays included.
 
@@ -93,12 +93,12 @@ fr:
 
     | Mois | Climat indicatif à Lecce | Pour le mariage |
     | --- | --- | --- |
-    | Avril | Maximales vers 19–20 °C, quelques pluies | Printemps fleuri ; prévoir une solution couverte |
-    | Mai | Maximales vers 22–24 °C, parmi les mois les plus secs | Idéal pour les cérémonies en plein air |
-    | Juin | Maximales vers 27–28 °C, journées très longues | Le mois le plus demandé : réservez tôt |
+    | Avril | Maximales entre 19 et 20 °C, quelques pluies | Printemps fleuri ; prévoir une solution couverte |
+    | Mai | Maximales entre 22 et 24 °C, parmi les mois les plus secs | Idéal pour les cérémonies en plein air |
+    | Juin | Maximales entre 27 et 28 °C, journées très longues | Le mois le plus demandé : réservez tôt |
     | Juillet et août | Maximales souvent au-delà de 30 °C | Fêtes du soir au bord de la mer ; cérémonie en fin d'après-midi |
-    | Septembre | Maximales vers 26–27 °C, soirées douces | Mon préféré : lumière dorée et mer encore chaude |
-    | Octobre | Maximales vers 22–23 °C, pluies en hausse | Mariages intimes, prix plus doux, plan B indispensable |
+    | Septembre | Maximales entre 26 et 27 °C, soirées douces | Mon préféré : lumière dorée et mer encore chaude |
+    | Octobre | Maximales entre 22 et 23 °C, pluies en hausse | Mariages intimes, prix plus doux, plan B indispensable |
 
     Moyennes indicatives : la météo d'un jour donné peut être différente.
 
@@ -131,22 +131,22 @@ es:
 
     | Mes | Clima orientativo en Lecce | Para la boda |
     | --- | --- | --- |
-    | Abril | Máximas de unos 19–20 °C, algo de lluvia | Primavera en flor; prever siempre un espacio cubierto |
-    | Mayo | Máximas de unos 22–24 °C, de los meses más secos | Ideal para ceremonias al aire libre |
-    | Junio | Máximas de unos 27–28 °C, días larguísimos | El mes más solicitado: reservad pronto |
+    | Abril | Máximas de entre 19 y 20 °C, algo de lluvia | Primavera en flor; prever siempre un espacio cubierto |
+    | Mayo | Máximas de entre 22 y 24 °C, de los meses más secos | Ideal para ceremonias al aire libre |
+    | Junio | Máximas de entre 27 y 28 °C, días larguísimos | El mes más solicitado: reservad pronto |
     | Julio y agosto | Máximas a menudo por encima de 30 °C | Fiestas nocturnas junto al mar; ceremonia al final de la tarde |
-    | Septiembre | Máximas de unos 26–27 °C, noches templadas | Mi favorito: luz dorada y mar aún cálido |
-    | Octubre | Máximas de unos 22–23 °C, más lluvia | Bodas íntimas, precios más suaves, plan B imprescindible |
+    | Septiembre | Máximas de entre 26 y 27 °C, noches templadas | Mi favorito: luz dorada y mar aún cálido |
+    | Octubre | Máximas de entre 22 y 23 °C, más lluvia | Bodas íntimas, precios más suaves, plan B imprescindible |
 
     Medias orientativas: el tiempo de un día concreto puede ser distinto.
 
     ## ¿A qué hora hacer la ceremonia?
 
-    El sol se pone hacia las 20:15 en junio y hacia las 19:00 a mediados de septiembre. Para una luz suave y menos calor aconsejo una ceremonia al aire libre 2–3 horas antes del atardecer. En la costa jónica (Gallipoli, Porto Cesareo) el sol se pone sobre el mar; en la adriática (Otranto) lo mágico es el amanecer.
+    El sol se pone hacia las 20:15 en junio y hacia las 19:00 a mediados de septiembre. Para una luz suave y menos calor aconsejo una ceremonia al aire libre 2 o 3 horas antes del atardecer. En la costa jónica (Gallipoli, Porto Cesareo) el sol se pone sobre el mar; en la adriática (Otranto) lo mágico es el amanecer.
 
     ## ¿Temporada alta o media?
 
-    -   **Mayo, junio y septiembre**: más probabilidades de buen tiempo, pero lugares y hoteles se reservan con 12–18 meses de antelación.
+    -   **Mayo, junio y septiembre**: más probabilidades de buen tiempo, pero lugares y hoteles se reservan con entre 12 y 18 meses de antelación.
     -   **Agosto**: en torno a Ferragosto (15 de agosto) carreteras, playas y hoteles están llenos.
     -   **Abril y octubre**: precios más suaves y más fechas disponibles, también entre semana.
 

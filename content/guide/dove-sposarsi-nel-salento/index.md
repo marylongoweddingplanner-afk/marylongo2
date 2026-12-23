@@ -3,7 +3,7 @@ it:
   titolo: 'Dove sposarsi nel Salento: masserie, Lecce barocca, mare, piazze e cave'
   indirizzo: dove-sposarsi-nel-salento
   descrizione: 'Le location più belle per un matrimonio nel Salento spiegate da una wedding planner di Lecce: masserie, chiese barocche, mare ionico e adriatico, piazze e cave, con distanze e consigli.'
-  inBreve: 'Nel Salento potete sposarvi in **masseria** (la scelta più amata, tra ulivi e pietra), in una **chiesa barocca di Lecce**, **sul mare** — tramonti sullo Ionio a Gallipoli, scogliere adriatiche a Otranto e Santa Maria di Leuca — in una **piazza di paese** o persino in una **cava di pietra**. Lecce è il punto di partenza ideale: l''aeroporto di Brindisi è a circa 40 km.'
+  inBreve: 'Nel Salento potete sposarvi in **masseria** (la scelta più amata, tra ulivi e pietra), in una **chiesa barocca di Lecce**, **sul mare** (tramonti sullo Ionio a Gallipoli, scogliere adriatiche a Otranto e Santa Maria di Leuca), in una **piazza di paese** o persino in una **cava di pietra**. Lecce è il punto di partenza ideale: l''aeroporto di Brindisi è a circa 40 km.'
   foto: la-navata-sotto-il-pergolato-di-rose-rosse.webp
   fotoAlt: La navata sotto il pergolato di rose rosse
   matrimoni:
@@ -43,7 +43,7 @@ en:
   titolo: 'Where to get married in Salento: masserie, Baroque Lecce, the sea, town squares and quarries'
   indirizzo: where-to-get-married-in-salento
   descrizione: 'The most beautiful wedding settings in Salento explained by a Lecce wedding planner: masserie, Baroque churches, the Ionian and Adriatic sea, town squares and quarries, with distances and tips.'
-  inBreve: 'In Salento you can marry in a **masseria** (the favourite choice, among olive trees and stone), in a **Baroque church in Lecce**, **by the sea** — Ionian sunsets in Gallipoli, Adriatic cliffs in Otranto and Santa Maria di Leuca — in a **town square** or even in a **stone quarry**. Lecce is the ideal base: Brindisi airport is about 40 km away.'
+  inBreve: 'In Salento you can marry in a **masseria** (the favourite choice, among olive trees and stone), in a **Baroque church in Lecce**, **by the sea** (Ionian sunsets in Gallipoli, Adriatic cliffs in Otranto and Santa Maria di Leuca), in a **town square** or even in a **stone quarry**. Lecce is the ideal base: Brindisi airport is about 40 km away.'
   foto: la-navata-sotto-il-pergolato-di-rose-rosse.webp
   fotoAlt: The aisle beneath the pergola of red roses
   matrimoni:
@@ -83,7 +83,7 @@ fr:
   titolo: 'Où se marier dans le Salento : masserie, Lecce baroque, mer, places et carrières'
   indirizzo: ou-se-marier-dans-le-salento
   descrizione: 'Les plus beaux cadres de mariage dans le Salento expliqués par une wedding planner de Lecce : masserie, églises baroques, mers Ionienne et Adriatique, places et carrières.'
-  inBreve: 'Dans le Salento, vous pouvez vous marier dans une **masseria** (le choix préféré, entre oliviers et pierre), dans une **église baroque de Lecce**, **au bord de la mer** — couchers de soleil sur la mer Ionienne à Gallipoli, falaises adriatiques à Otranto et Santa Maria di Leuca — sur une **place de village** ou même dans une **carrière de pierre**. Lecce est la base idéale : l''aéroport de Brindisi est à environ 40 km.'
+  inBreve: 'Dans le Salento, vous pouvez vous marier dans une **masseria** (le choix préféré, entre oliviers et pierre), dans une **église baroque de Lecce**, **au bord de la mer** (couchers de soleil sur la mer Ionienne à Gallipoli, falaises adriatiques à Otranto et Santa Maria di Leuca), sur une **place de village** ou même dans une **carrière de pierre**. Lecce est la base idéale : l''aéroport de Brindisi est à environ 40 km.'
   foto: la-navata-sotto-il-pergolato-di-rose-rosse.webp
   fotoAlt: L'allée sous la pergola de roses rouges
   matrimoni:
@@ -122,7 +122,7 @@ es:
   titolo: 'Dónde casarse en el Salento: masserie, la Lecce barroca, el mar, plazas y canteras'
   indirizzo: donde-casarse-en-el-salento
   descrizione: 'Los escenarios más bonitos para una boda en el Salento explicados por una wedding planner de Lecce: masserie, iglesias barrocas, mar Jónico y Adriático, plazas y canteras.'
-  inBreve: 'En el Salento podéis casaros en una **masseria** (la opción favorita, entre olivos y piedra), en una **iglesia barroca de Lecce**, **junto al mar** — atardeceres en el Jónico en Gallipoli, acantilados adriáticos en Otranto y Santa Maria di Leuca — en una **plaza de pueblo** o incluso en una **cantera de piedra**. Lecce es la base ideal: el aeropuerto de Brindisi está a unos 40 km.'
+  inBreve: 'En el Salento podéis casaros en una **masseria** (la opción favorita, entre olivos y piedra), en una **iglesia barroca de Lecce**, **junto al mar** (atardeceres en el Jónico en Gallipoli, acantilados adriáticos en Otranto y Santa Maria di Leuca), en una **plaza de pueblo** o incluso en una **cantera de piedra**. Lecce es la base ideal: el aeropuerto de Brindisi está a unos 40 km.'
   foto: la-navata-sotto-il-pergolato-di-rose-rosse.webp
   fotoAlt: El pasillo bajo la pérgola de rosas rojas
   matrimoni:

@@ -3,7 +3,7 @@ it:
   titolo: 'Sposarsi in Italia da stranieri: documenti, tempi e tipi di cerimonia'
   indirizzo: sposarsi-in-italia-da-stranieri
   descrizione: 'Rito civile, religioso o simbolico: quali documenti servono agli stranieri per sposarsi in Puglia (nulla osta, apostille, traduzioni), i passaggi in Comune e come vi aiuta una wedding planner.'
-  inBreve: 'Gli stranieri possono sposarsi in Italia con **rito civile** (valido per legge), **religioso** o **simbolico** (senza valore legale). Per il rito civile ogni sposo presenta al Comune il **nulla osta** al matrimonio o il documento equivalente del proprio Paese, insieme al passaporto e, se richiesti, a certificati con **apostille** e **traduzione ufficiale**. I requisiti cambiano secondo nazionalità e Comune: conviene iniziare almeno 3–4 mesi prima.'
+  inBreve: 'Gli stranieri possono sposarsi in Italia con **rito civile** (valido per legge), **religioso** o **simbolico** (senza valore legale). Per il rito civile ogni sposo presenta al Comune il **nulla osta** al matrimonio o il documento equivalente del proprio Paese, insieme al passaporto e, se richiesti, a certificati con **apostille** e **traduzione ufficiale**. I requisiti cambiano secondo nazionalità e Comune: conviene iniziare almeno 3 o 4 mesi prima.'
   foto: lo-sposo-e-i-testimoni-entrano-in-chiesa.webp
   fotoAlt: Lo sposo e i testimoni entrano in chiesa
   matrimoni:
@@ -29,8 +29,8 @@ it:
 
     ## Quali sono i passaggi e i tempi?
 
-    1.  **6–12 mesi prima**: scelta della data, del Comune e della location (se volete il rito civile fuori dal municipio, deve essere una sede autorizzata dal Comune).
-    2.  **3–4 mesi prima**: richiesta dei documenti nel vostro Paese, apostille e traduzioni.
+    1.  **Da 6 a 12 mesi prima**: scelta della data, del Comune e della location (se volete il rito civile fuori dal municipio, deve essere una sede autorizzata dal Comune).
+    2.  **3 o 4 mesi prima**: richiesta dei documenti nel vostro Paese, apostille e traduzioni.
     3.  **Qualche giorno prima del matrimonio**: appuntamento in Comune per la verifica dei documenti e la dichiarazione di matrimonio, con testimoni ed eventuale interprete. Se nessuno dei due risiede in Italia, di solito non servono pubblicazioni in Italia; il Comune vi indicherà la procedura esatta.
     4.  **Il giorno delle nozze**: rito civile con due testimoni maggiorenni e, se non parlate italiano, un interprete.
 
@@ -43,7 +43,7 @@ en:
   titolo: 'Getting married in Italy as a foreigner: documents, timing and types of ceremony'
   indirizzo: getting-married-in-italy-as-a-foreigner
   descrizione: 'Civil, religious or symbolic: which documents foreigners need to marry in Puglia (nulla osta, apostille, translations), the town hall steps and how a wedding planner helps.'
-  inBreve: 'Foreigners can marry in Italy with a **civil** ceremony (legally binding), a **religious** one or a **symbolic** one (no legal effect). For a civil wedding each partner gives the town hall a **nulla osta** — a declaration that there is no impediment to the marriage — or the equivalent document from their country, plus a passport and, where required, certificates with an **apostille** and an **official Italian translation**. Requirements vary by nationality and town hall: start at least 3–4 months ahead.'
+  inBreve: 'Foreigners can marry in Italy with a **civil** ceremony (legally binding), a **religious** one or a **symbolic** one (no legal effect). For a civil wedding each partner gives the town hall a **nulla osta** (a declaration that there is no impediment to the marriage) or the equivalent document from their country, plus a passport and, where required, certificates with an **apostille** and an **official Italian translation**. Requirements vary by nationality and town hall: start at least 3 to 4 months ahead.'
   foto: lo-sposo-e-i-testimoni-entrano-in-chiesa.webp
   fotoAlt: The groom and his best men entering the church
   matrimoni:
@@ -69,8 +69,8 @@ en:
 
     ## What are the steps and the timeline?
 
-    1.  **6–12 months before**: choose the date, the town and the venue (for a civil ceremony outside the town hall, it must be a venue authorised by the town).
-    2.  **3–4 months before**: request the documents in your country, apostilles and translations.
+    1.  **6 to 12 months before**: choose the date, the town and the venue (for a civil ceremony outside the town hall, it must be a venue authorised by the town).
+    2.  **3 to 4 months before**: request the documents in your country, apostilles and translations.
     3.  **A few days before the wedding**: appointment at the town hall to check the documents and make the declaration of intent to marry, with witnesses and, if needed, an interpreter. If neither of you lives in Italy, banns are usually not required in Italy; the town hall will confirm the exact procedure.
     4.  **The wedding day**: civil ceremony with two adult witnesses and, if you do not speak Italian, an interpreter.
 
@@ -83,7 +83,7 @@ fr:
   titolo: 'Se marier en Italie quand on est étranger : documents, délais et types de cérémonie'
   indirizzo: se-marier-en-italie-etrangers
   descrizione: 'Civil, religieux ou symbolique : les documents nécessaires aux étrangers pour se marier dans les Pouilles (nulla osta, apostille, traductions), les étapes en mairie et l''aide d''une wedding planner.'
-  inBreve: 'Les étrangers peuvent se marier en Italie civilement (**valeur légale**), religieusement ou par une **cérémonie symbolique** (sans effet légal). Pour le mariage civil, chaque époux remet à la mairie le **nulla osta** — l''attestation d''absence d''empêchement — ou le document équivalent de son pays, avec son passeport et, si demandé, des actes **apostillés** et **traduits officiellement** en italien. Les exigences varient selon la nationalité et la commune : commencez au moins 3 à 4 mois avant.'
+  inBreve: 'Les étrangers peuvent se marier en Italie civilement (**valeur légale**), religieusement ou par une **cérémonie symbolique** (sans effet légal). Pour le mariage civil, chaque époux remet à la mairie le **nulla osta** (l''attestation d''absence d''empêchement) ou le document équivalent de son pays, avec son passeport et, si demandé, des actes **apostillés** et **traduits officiellement** en italien. Les exigences varient selon la nationalité et la commune : commencez au moins 3 à 4 mois avant.'
   foto: lo-sposo-e-i-testimoni-entrano-in-chiesa.webp
   fotoAlt: Le marié et ses témoins entrent dans l'église
   matrimoni:
@@ -123,7 +123,7 @@ es:
   titolo: 'Casarse en Italia siendo extranjero: documentos, plazos y tipos de ceremonia'
   indirizzo: casarse-en-italia-extranjeros
   descrizione: 'Civil, religiosa o simbólica: qué documentos necesitan los extranjeros para casarse en Apulia (nulla osta, apostilla, traducciones), los pasos en el ayuntamiento y cómo ayuda una wedding planner.'
-  inBreve: 'Los extranjeros pueden casarse en Italia por lo **civil** (con validez legal), por la **iglesia** o con una **ceremonia simbólica** (sin efectos legales). Para la boda civil cada contrayente presenta en el ayuntamiento el **nulla osta** — la declaración de que no existen impedimentos — o el documento equivalente de su país, junto al pasaporte y, si se piden, actas con **apostilla** y **traducción oficial** al italiano. Los requisitos cambian según nacionalidad y ayuntamiento: empezad al menos 3–4 meses antes.'
+  inBreve: 'Los extranjeros pueden casarse en Italia por lo **civil** (con validez legal), por la **iglesia** o con una **ceremonia simbólica** (sin efectos legales). Para la boda civil cada contrayente presenta en el ayuntamiento el **nulla osta** (la declaración de que no existen impedimentos) o el documento equivalente de su país, junto al pasaporte y, si se piden, actas con **apostilla** y **traducción oficial** al italiano. Los requisitos cambian según nacionalidad y ayuntamiento: empezad al menos 3 o 4 meses antes.'
   foto: lo-sposo-e-i-testimoni-entrano-in-chiesa.webp
   fotoAlt: El novio y sus testigos entran en la iglesia
   matrimoni:
@@ -149,8 +149,8 @@ es:
 
     ## ¿Cuáles son los pasos y los plazos?
 
-    1.  **6–12 meses antes**: elección de la fecha, del municipio y del lugar (para una boda civil fuera del ayuntamiento, el lugar debe estar autorizado).
-    2.  **3–4 meses antes**: solicitud de los documentos en vuestro país, apostillas y traducciones.
+    1.  **De 6 a 12 meses antes**: elección de la fecha, del municipio y del lugar (para una boda civil fuera del ayuntamiento, el lugar debe estar autorizado).
+    2.  **3 o 4 meses antes**: solicitud de los documentos en vuestro país, apostillas y traducciones.
     3.  **Unos días antes**: cita en el ayuntamiento para revisar los documentos y hacer la declaración de matrimonio, con testigos y, si hace falta, intérprete. Si ninguno de los dos reside en Italia, normalmente no se publican amonestaciones en Italia; el ayuntamiento os indicará el procedimiento exacto.
     4.  **El día de la boda**: ceremonia civil con dos testigos mayores de edad y, si no habláis italiano, un intérprete.
 

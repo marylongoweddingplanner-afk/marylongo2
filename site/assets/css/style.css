@@ -55,7 +55,6 @@ p { margin: 0 0 1.1em; }
   font: 400 .7rem/1.4 var(--sans); text-transform: uppercase; letter-spacing: .34em;
   color: var(--rose-ink); margin-bottom: 8px;
 }
-.shead .kicker::before, .shead .kicker::after { content: ""; width: 28px; height: 1px; background: var(--rose); }
 .kicker--light { color: #fff; }
 .stitle {
   font: 300 clamp(1.7rem, 3vw, 2.45rem)/1.25 var(--upright);
@@ -841,9 +840,6 @@ p { margin: 0 0 1.1em; }
 }
 /* testi: l'occhiello si stringe tra due linee, il titolo sale parola per parola */
 .hero__kicker { display: flex; align-items: center; justify-content: center; gap: 16px; }
-.hero__kicker::before, .hero__kicker::after { content: ""; width: 38px; height: 1px; background: currentColor; opacity: .8; transform: scaleX(0); transition: transform 1.2s var(--ease) .7s; }
-.hero__kicker::before { transform-origin: right; } .hero__kicker::after { transform-origin: left; }
-.hero-go .hero__kicker::before, .hero-go .hero__kicker::after { transform: scaleX(1); }
 .js .hero [data-a] { opacity: 0; transform: translateY(16px); transition: opacity 1s var(--ease), transform 1.1s var(--ease); }
 .hero-go .hero [data-a] { opacity: 1; transform: none; }
 .hero-go .hero [data-a="1"] { animation: track 1.7s var(--ease) both; }
@@ -927,7 +923,6 @@ p { margin: 0 0 1.1em; }
 }
 @media (max-width: 560px) {
   .lt__strip { grid-template-columns: repeat(2, 1fr); }
-  .hero__kicker::before, .hero__kicker::after { display: none; }
   .mq { padding: 14px 0; }
 }
 @media (hover: none) {
