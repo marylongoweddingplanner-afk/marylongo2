@@ -937,3 +937,8 @@ p { margin: 0 0 1.1em; }
   .mq__track { animation-duration: 140s; }
   .btn--shine::after, .lt__badge { animation: none; }
 }
+
+/* Finche' Netlify mostra il suo bollino in basso a destra, i pulsanti e l'avviso privacy stanno sopra.
+   Tolto il bollino dalle impostazioni di Netlify, tutto torna al posto normale da solo. */
+html:has(#nl-badge-frame) .floaters { bottom: 72px; }
+html:has(#nl-badge-frame) .cc { padding-bottom: 68px; }
