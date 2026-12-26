@@ -25,8 +25,8 @@ backend:
 # non scrivere nei file i campi facoltativi lasciati vuoti
 output:
   omit_empty_optional_fields: true
-site_url: 'https://marylongo2.netlify.app'
-display_url: 'https://marylongo2.netlify.app'
+site_url: 'https://www.marylongoweddingplanner.it'
+display_url: 'https://www.marylongoweddingplanner.it'
 editor:
   preview: false
   second_pane: false

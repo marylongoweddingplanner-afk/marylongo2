@@ -7,7 +7,7 @@ const yaml = require("js-yaml");
 const { FILES, NASCOSTI, IMAGES_DIR, IMAGES_PUBLIC } = require("../lib/testi.js");
 
 const REPO = "marylongoweddingplanner-afk/marylongo2";
-const SITE_URL = "https://marylongo2.netlify.app"; // da cambiare in https://www.marylongoweddingplanner.it quando il dominio punta a Netlify
+const SITE_URL = "https://www.marylongoweddingplanner.it";
 
 const GRUPPI = [
   { label: "Mary Longo, servizi e costi", value: "costi" },

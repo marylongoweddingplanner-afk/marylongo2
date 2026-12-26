@@ -7,6 +7,13 @@
   # sharp (immagini) e i moduli del build richiedono un Node recente
   NODE_VERSION = "22"
 
+# l'indirizzo provvisorio porta al dominio vero, pannello compreso
+[[redirects]]
+  from = "https://marylongo2.netlify.app/*"
+  to = "https://www.marylongoweddingplanner.it/:splat"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/assets/*"
   [headers.values]
